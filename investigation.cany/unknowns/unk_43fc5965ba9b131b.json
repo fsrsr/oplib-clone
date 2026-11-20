@@ -1,0 +1,15 @@
+{
+  "id": "unk_43fc5965ba9b131b",
+  "revision": 2,
+  "question": "What do the phone menu (hamburger) panel, the nav dropdowns and the \"Fasilitas Perpustakaan\" tab on Services look like when opened?",
+  "severity": "low",
+  "domain": "ui-states",
+  "status": "open",
+  "probes": [
+    "Capture opened states of the hamburger menu at 390px",
+    "Capture Services page after clicking the Fasilitas Perpustakaan tab"
+  ],
+  "evidence_for": [],
+  "evidence_against": [],
+  "resolution": "Partly estimated: the Facilities tab uses the three hidden heading names found in the capture text (Ruang Belajar & Diskusi, Area Digital & Tematik, Fasilitas Penunjang) with invented links; the phone menu opens as a red drop-down list and the nav dropdowns as white panels — both are estimates, not captured."
+}

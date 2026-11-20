@@ -1,0 +1,485 @@
+{
+  "id": "ev_dcb975daa68263526c162f94ce167570dc1079e829ef0d4d885320101213ca2b",
+  "subject": {
+    "kind": "website",
+    "name": "https://openlibrary.telkomuniversity.ac.id/home/infografis.html"
+  },
+  "operation": "web_site_capture",
+  "params": {
+    "include_html": false,
+    "max_height": 12000,
+    "noise_pass": true,
+    "visitor_view": true,
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  "result": {
+    "counts": {
+      "forms": 2,
+      "headings": 11,
+      "images": 24,
+      "links": 95,
+      "outline": 117
+    },
+    "design": {
+      "backgrounds": [
+        {
+          "count": 17,
+          "value": "#ffffff"
+        },
+        {
+          "count": 10,
+          "value": "#fef2f2"
+        },
+        {
+          "count": 10,
+          "value": "#fff1f2"
+        },
+        {
+          "count": 9,
+          "value": "#ffffff08"
+        },
+        {
+          "count": 4,
+          "value": "#24a1de1a"
+        },
+        {
+          "count": 2,
+          "value": "#dc2626"
+        },
+        {
+          "count": 1,
+          "value": "#e2dcc5"
+        },
+        {
+          "count": 1,
+          "value": "#5cb85c"
+        },
+        {
+          "count": 1,
+          "value": "#337ab7"
+        },
+        {
+          "count": 1,
+          "value": "#ffffff26"
+        },
+        {
+          "count": 1,
+          "value": "#fdfdfc"
+        },
+        {
+          "count": 1,
+          "value": "#e0e7ff"
+        },
+        {
+          "count": 1,
+          "value": "#a29e8d"
+        },
+        {
+          "count": 1,
+          "value": "#1a1a1a"
+        },
+        {
+          "count": 1,
+          "value": "#c9302c"
+        },
+        {
+          "count": 1,
+          "value": "#ffffff33"
+        }
+      ],
+      "font_sizes": [
+        {
+          "count": 75,
+          "value": "13px"
+        },
+        {
+          "count": 31,
+          "value": "10px"
+        },
+        {
+          "count": 23,
+          "value": "12px"
+        },
+        {
+          "count": 10,
+          "value": "15px"
+        },
+        {
+          "count": 9,
+          "value": "17px"
+        },
+        {
+          "count": 3,
+          "value": "14px"
+        },
+        {
+          "count": 3,
+          "value": "13.3333px"
+        },
+        {
+          "count": 2,
+          "value": "11px"
+        },
+        {
+          "count": 1,
+          "value": "24px"
+        },
+        {
+          "count": 1,
+          "value": "20px"
+        },
+        {
+          "count": 1,
+          "value": "18px"
+        }
+      ],
+      "font_weights": [
+        {
+          "count": 61,
+          "value": "600"
+        },
+        {
+          "count": 51,
+          "value": "400"
+        },
+        {
+          "count": 35,
+          "value": "700"
+        },
+        {
+          "count": 12,
+          "value": "800"
+        }
+      ],
+      "fonts": [
+        {
+          "count": 88,
+          "value": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif"
+        },
+        {
+          "count": 54,
+          "value": "\"Plus Jakarta Sans\", sans-serif"
+        },
+        {
+          "count": 14,
+          "value": "\"Plus Jakarta Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif"
+        },
+        {
+          "count": 3,
+          "value": "arial"
+        }
+      ],
+      "max_widths": [],
+      "radii": [
+        {
+          "count": 42,
+          "value": "8px"
+        },
+        {
+          "count": 20,
+          "value": "16px"
+        },
+        {
+          "count": 11,
+          "value": "6px"
+        },
+        {
+          "count": 10,
+          "value": "10px"
+        },
+        {
+          "count": 5,
+          "value": "12px"
+        },
+        {
+          "count": 4,
+          "value": "20px"
+        },
+        {
+          "count": 3,
+          "value": "50%"
+        },
+        {
+          "count": 1,
+          "value": "2px"
+        }
+      ],
+      "shadows": [
+        {
+          "count": 10,
+          "value": "rgba(0, 0, 0, 0.02) 0px 2px 12px 0px"
+        },
+        {
+          "count": 2,
+          "value": "rgba(0, 0, 0, 0.1) 0px 3px 8px 0px"
+        },
+        {
+          "count": 1,
+          "value": "rgba(201, 48, 44, 0.15) 0px 4px 12px 0px"
+        },
+        {
+          "count": 1,
+          "value": "rgba(0, 0, 0, 0.04) 0px 4px 20px 0px"
+        },
+        {
+          "count": 1,
+          "value": "rgba(0, 0, 0, 0.02) 0px 2px 10px 0px"
+        },
+        {
+          "count": 1,
+          "value": "rgba(99, 102, 241, 0.08) 0px 2px 8px 0px"
+        },
+        {
+          "count": 1,
+          "value": "rgba(0, 0, 0, 0.1) 0px 2px 6px 0px"
+        },
+        {
+          "count": 1,
+          "value": "rgba(11, 81, 197, 0.4) 0px 4px 12px 0px"
+        }
+      ],
+      "spacing": [
+        {
+          "count": 166,
+          "value": "8px"
+        },
+        {
+          "count": 132,
+          "value": "12px"
+        },
+        {
+          "count": 128,
+          "value": "10px"
+        },
+        {
+          "count": 53,
+          "value": "6px"
+        },
+        {
+          "count": 45,
+          "value": "15px"
+        },
+        {
+          "count": 44,
+          "value": "5px"
+        },
+        {
+          "count": 38,
+          "value": "24px"
+        },
+        {
+          "count": 34,
+          "value": "4px"
+        },
+        {
+          "count": 27,
+          "value": "20px"
+        },
+        {
+          "count": 27,
+          "value": "18px"
+        },
+        {
+          "count": 21,
+          "value": "30px"
+        },
+        {
+          "count": 20,
+          "value": "22px"
+        },
+        {
+          "count": 16,
+          "value": "14px"
+        },
+        {
+          "count": 10,
+          "value": "16px"
+        },
+        {
+          "count": 9,
+          "value": "3px"
+        },
+        {
+          "count": 7,
+          "value": "2px"
+        },
+        {
+          "count": 7,
+          "value": "1px"
+        },
+        {
+          "count": 3,
+          "value": "25px"
+        },
+        {
+          "count": 3,
+          "value": "15.2812px"
+        },
+        {
+          "count": 2,
+          "value": "50px"
+        },
+        {
+          "count": 2,
+          "value": "41.5938px"
+        },
+        {
+          "count": 1,
+          "value": "35px"
+        },
+        {
+          "count": 1,
+          "value": "116.609px"
+        },
+        {
+          "count": 1,
+          "value": "40px"
+        }
+      ],
+      "text_colors": [
+        {
+          "count": 56,
+          "value": "#ffffff"
+        },
+        {
+          "count": 28,
+          "value": "#334155"
+        },
+        {
+          "count": 10,
+          "value": "#0f172a"
+        },
+        {
+          "count": 10,
+          "value": "#b31217"
+        },
+        {
+          "count": 10,
+          "value": "#888888"
+        },
+        {
+          "count": 10,
+          "value": "#e0e0e0"
+        },
+        {
+          "count": 10,
+          "value": "#aaaaaa"
+        },
+        {
+          "count": 9,
+          "value": "#999999"
+        },
+        {
+          "count": 3,
+          "value": "#cccccc"
+        },
+        {
+          "count": 2,
+          "value": "#dc2626"
+        },
+        {
+          "count": 2,
+          "value": "#1a202c"
+        },
+        {
+          "count": 2,
+          "value": "#000000"
+        },
+        {
+          "count": 1,
+          "value": "#718096"
+        },
+        {
+          "count": 1,
+          "value": "#64748b"
+        },
+        {
+          "count": 1,
+          "value": "#1e1b4b"
+        },
+        {
+          "count": 1,
+          "value": "#4338ca"
+        }
+      ]
+    },
+    "files": [
+      "README.md",
+      "capture.json"
+    ],
+    "html_bytes": 0,
+    "output_directory": "C:\\Users\\ASUS\\Documents\\Craft Anything\\openlibrary-telkomuniversity-ac-id\\capture\\routes\\home-infografis-html",
+    "screenshots": [
+      {
+        "css_width": 1440,
+        "cut": false,
+        "file": "screenshot-1440.png",
+        "height": 3227,
+        "noise_file": "noise-1440.png",
+        "noise_tiles": 144,
+        "sha256": "589b5216909b85b84ae6a7d3acf7e206d3c16552b69702386346e14ccaa78fbc",
+        "width": 1440
+      },
+      {
+        "css_width": 768,
+        "cut": false,
+        "file": "screenshot-768.png",
+        "height": 5795,
+        "noise_file": "noise-768.png",
+        "noise_tiles": 136,
+        "sha256": "e23d924b053b1b09c6087fee9bb4ffe5a5b893e3a779597069d868821b6d9273",
+        "width": 768
+      },
+      {
+        "css_width": 390,
+        "cut": false,
+        "file": "screenshot-390.png",
+        "height": 7580,
+        "noise_tiles": 0,
+        "sha256": "4821d3df8ea6308c81f8752f8a9248859acf665fa7f78392deadd6c8960e3ea8",
+        "width": 390
+      }
+    ],
+    "title": "Open Library - Library Guides",
+    "url": "https://openlibrary.telkomuniversity.ac.id/home/infografis.html"
+  },
+  "summary": "Captured https://openlibrary.telkomuniversity.ac.id/home/infografis.html: 3 screenshot(s), 117 outline items, 11 headings, 24 images, 95 links, 2 forms → C:\\Users\\ASUS\\Documents\\Craft Anything\\openlibrary-telkomuniversity-ac-id\\capture\\routes\\home-infografis-html.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": true,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "one_state",
+      "message": "One state of the page: menus, dialogs and content behind interactions are not opened."
+    },
+    {
+      "code": "visitor_view",
+      "message": "Clean room: only what a visitor sees was kept (screenshots, visible text, measured layout and styles); not the page's HTML, CSS rules, scripts, requests or errors."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://openlibrary.telkomuniversity.ac.id/home/infografis.html"
+    },
+    {
+      "kind": "path",
+      "value": "C:\\Users\\ASUS\\Documents\\Craft Anything\\openlibrary-telkomuniversity-ac-id\\capture\\routes\\home-infografis-html"
+    }
+  ],
+  "links": []
+}

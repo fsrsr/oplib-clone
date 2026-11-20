@@ -1,0 +1,57 @@
+{
+  "id": "ev_a0c1da676da9a8884668c3b0e2aeb3be801065eddf66b5702276b905d690c699",
+  "subject": {
+    "kind": "website",
+    "name": "https://openlibrary.telkomuniversity.ac.id/home/infografis.html"
+  },
+  "operation": "web_site_open",
+  "params": {
+    "height": 900,
+    "url": "https://openlibrary.telkomuniversity.ac.id/home/infografis.html",
+    "width": 1440
+  },
+  "result": {
+    "browser": "Chrome/158.0.8127.36",
+    "facts": {
+      "forms": 2,
+      "height": 3227,
+      "images": 24,
+      "lang": "id",
+      "links": 95,
+      "ready": "complete",
+      "title": "Open Library - Library Guides",
+      "url": "https://openlibrary.telkomuniversity.ac.id/home/infografis.html",
+      "width": 1425
+    },
+    "health": null,
+    "title": "Open Library - Library Guides",
+    "url": "https://openlibrary.telkomuniversity.ac.id/home/infografis.html"
+  },
+  "summary": "Opened https://openlibrary.telkomuniversity.ac.id/home/infografis.html: \"Open Library - Library Guides\".",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": true,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "private_profile",
+      "message": "A fresh private browser: pages behind a login show their signed-out state."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://openlibrary.telkomuniversity.ac.id/home/infografis.html"
+    }
+  ],
+  "links": []
+}

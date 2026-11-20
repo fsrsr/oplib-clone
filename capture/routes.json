@@ -1,0 +1,22 @@
+[
+  {
+    "path": "/home/catalog.html",
+    "slug": "home-catalog-html",
+    "url": "https://openlibrary.telkomuniversity.ac.id/home/catalog.html"
+  },
+  {
+    "path": "/home/servicesandfacilities.html",
+    "slug": "home-servicesandfacilities-html",
+    "url": "https://openlibrary.telkomuniversity.ac.id/home/servicesandfacilities.html"
+  },
+  {
+    "path": "/home/infografis.html",
+    "slug": "home-infografis-html",
+    "url": "https://openlibrary.telkomuniversity.ac.id/home/infografis.html"
+  },
+  {
+    "path": "/home/gallery.html",
+    "slug": "home-gallery-html",
+    "url": "https://openlibrary.telkomuniversity.ac.id/home/gallery.html"
+  }
+]

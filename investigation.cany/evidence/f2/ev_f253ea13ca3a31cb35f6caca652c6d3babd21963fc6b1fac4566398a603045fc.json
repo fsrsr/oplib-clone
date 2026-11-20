@@ -1,0 +1,57 @@
+{
+  "id": "ev_f253ea13ca3a31cb35f6caca652c6d3babd21963fc6b1fac4566398a603045fc",
+  "subject": {
+    "kind": "website",
+    "name": "http://127.0.0.1:65222/"
+  },
+  "operation": "web_site_open",
+  "params": {
+    "height": 900,
+    "url": "http://127.0.0.1:65222/",
+    "width": 1440
+  },
+  "result": {
+    "browser": "Chrome/158.0.8127.36",
+    "facts": {
+      "forms": 1,
+      "height": 4891,
+      "images": 45,
+      "lang": "id",
+      "links": 141,
+      "ready": "complete",
+      "title": "Open Library - University",
+      "url": "http://127.0.0.1:65222/",
+      "width": 1425
+    },
+    "health": null,
+    "title": "Open Library - University",
+    "url": "http://127.0.0.1:65222/"
+  },
+  "summary": "Opened http://127.0.0.1:65222/: \"Open Library - University\".",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": true,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "private_profile",
+      "message": "A fresh private browser: pages behind a login show their signed-out state."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:65222/"
+    }
+  ],
+  "links": []
+}

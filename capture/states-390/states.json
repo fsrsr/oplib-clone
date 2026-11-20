@@ -1,0 +1,14 @@
+{
+  "states": [
+    {
+      "changed": [
+        "address changed"
+      ],
+      "index": 0,
+      "kind": "menu",
+      "label": "Pilih Bahasa​▼"
+    }
+  ],
+  "url": "https://openlibrary.telkomuniversity.ac.id/",
+  "width": 390
+}

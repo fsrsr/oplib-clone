@@ -1,0 +1,14 @@
+{
+  "id": "unk_0ec737de350b6eb7",
+  "revision": 2,
+  "question": "Real logos, photos, banner art and content can't be reused; which placeholders stand in?",
+  "severity": "medium",
+  "domain": "content",
+  "status": "blocked",
+  "probes": [
+    "Person confirms ownership/permission for the original artwork and text"
+  ],
+  "evidence_for": [],
+  "evidence_against": [],
+  "resolution": "Per the request, all content uses dummy data: drawn placeholder logos, CSS-gradient photo collages, a generated QR-like pattern, styled-text journal tiles and invented campus names/addresses. Real artwork would need the person's permission or AI-generated stand-ins."
+}

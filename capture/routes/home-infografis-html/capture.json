@@ -1,0 +1,2678 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {},
+    "lang": "id",
+    "unnamed_controls": 1,
+    "unnamed_examples": [
+      "button"
+    ]
+  },
+  "assets": {
+    "images": [
+      {
+        "h": 50,
+        "w": 213
+      },
+      {
+        "h": 1131,
+        "w": 1600
+      },
+      {
+        "h": 1131,
+        "w": 1600
+      },
+      {
+        "h": 1131,
+        "w": 1600
+      },
+      {
+        "h": 1131,
+        "w": 1600
+      },
+      {
+        "h": 744,
+        "w": 1053
+      },
+      {
+        "h": 1053,
+        "w": 1489
+      },
+      {
+        "h": 1587,
+        "w": 2245
+      },
+      {
+        "h": 1131,
+        "w": 1600
+      },
+      {
+        "h": 1587,
+        "w": 2245
+      },
+      {
+        "h": 1053,
+        "w": 1489
+      },
+      {
+        "h": 1587,
+        "w": 2245
+      },
+      {
+        "h": 744,
+        "w": 1053
+      },
+      {
+        "h": 1131,
+        "w": 1600
+      },
+      {
+        "h": 1587,
+        "w": 2245
+      },
+      {
+        "h": 1587,
+        "w": 2245
+      },
+      {
+        "h": 70,
+        "w": 200
+      },
+      {
+        "h": 50,
+        "w": 213
+      },
+      {
+        "h": 0,
+        "w": 0
+      },
+      {
+        "h": 31,
+        "w": 88
+      },
+      {
+        "h": 1,
+        "w": 1
+      },
+      {
+        "h": 1,
+        "w": 1
+      },
+      {
+        "h": 1,
+        "w": 1
+      },
+      {
+        "h": 24,
+        "w": 24
+      }
+    ]
+  },
+  "design": {
+    "backgrounds": [
+      {
+        "count": 17,
+        "value": "#ffffff"
+      },
+      {
+        "count": 10,
+        "value": "#fef2f2"
+      },
+      {
+        "count": 10,
+        "value": "#fff1f2"
+      },
+      {
+        "count": 9,
+        "value": "#ffffff08"
+      },
+      {
+        "count": 4,
+        "value": "#24a1de1a"
+      },
+      {
+        "count": 2,
+        "value": "#dc2626"
+      },
+      {
+        "count": 1,
+        "value": "#e2dcc5"
+      },
+      {
+        "count": 1,
+        "value": "#5cb85c"
+      },
+      {
+        "count": 1,
+        "value": "#337ab7"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff26"
+      },
+      {
+        "count": 1,
+        "value": "#fdfdfc"
+      },
+      {
+        "count": 1,
+        "value": "#e0e7ff"
+      },
+      {
+        "count": 1,
+        "value": "#a29e8d"
+      },
+      {
+        "count": 1,
+        "value": "#1a1a1a"
+      },
+      {
+        "count": 1,
+        "value": "#c9302c"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff33"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 75,
+        "value": "13px"
+      },
+      {
+        "count": 31,
+        "value": "10px"
+      },
+      {
+        "count": 23,
+        "value": "12px"
+      },
+      {
+        "count": 10,
+        "value": "15px"
+      },
+      {
+        "count": 9,
+        "value": "17px"
+      },
+      {
+        "count": 3,
+        "value": "14px"
+      },
+      {
+        "count": 3,
+        "value": "13.3333px"
+      },
+      {
+        "count": 2,
+        "value": "11px"
+      },
+      {
+        "count": 1,
+        "value": "24px"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "18px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 61,
+        "value": "600"
+      },
+      {
+        "count": 51,
+        "value": "400"
+      },
+      {
+        "count": 35,
+        "value": "700"
+      },
+      {
+        "count": 12,
+        "value": "800"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 88,
+        "value": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif"
+      },
+      {
+        "count": 54,
+        "value": "\"Plus Jakarta Sans\", sans-serif"
+      },
+      {
+        "count": 14,
+        "value": "\"Plus Jakarta Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif"
+      },
+      {
+        "count": 3,
+        "value": "arial"
+      }
+    ],
+    "max_widths": [],
+    "radii": [
+      {
+        "count": 42,
+        "value": "8px"
+      },
+      {
+        "count": 20,
+        "value": "16px"
+      },
+      {
+        "count": 11,
+        "value": "6px"
+      },
+      {
+        "count": 10,
+        "value": "10px"
+      },
+      {
+        "count": 5,
+        "value": "12px"
+      },
+      {
+        "count": 4,
+        "value": "20px"
+      },
+      {
+        "count": 3,
+        "value": "50%"
+      },
+      {
+        "count": 1,
+        "value": "2px"
+      }
+    ],
+    "shadows": [
+      {
+        "count": 10,
+        "value": "rgba(0, 0, 0, 0.02) 0px 2px 12px 0px"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 0, 0.1) 0px 3px 8px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(201, 48, 44, 0.15) 0px 4px 12px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0.04) 0px 4px 20px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0.02) 0px 2px 10px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(99, 102, 241, 0.08) 0px 2px 8px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0.1) 0px 2px 6px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(11, 81, 197, 0.4) 0px 4px 12px 0px"
+      }
+    ],
+    "spacing": [
+      {
+        "count": 166,
+        "value": "8px"
+      },
+      {
+        "count": 132,
+        "value": "12px"
+      },
+      {
+        "count": 128,
+        "value": "10px"
+      },
+      {
+        "count": 53,
+        "value": "6px"
+      },
+      {
+        "count": 45,
+        "value": "15px"
+      },
+      {
+        "count": 44,
+        "value": "5px"
+      },
+      {
+        "count": 38,
+        "value": "24px"
+      },
+      {
+        "count": 34,
+        "value": "4px"
+      },
+      {
+        "count": 27,
+        "value": "20px"
+      },
+      {
+        "count": 27,
+        "value": "18px"
+      },
+      {
+        "count": 21,
+        "value": "30px"
+      },
+      {
+        "count": 20,
+        "value": "22px"
+      },
+      {
+        "count": 16,
+        "value": "14px"
+      },
+      {
+        "count": 10,
+        "value": "16px"
+      },
+      {
+        "count": 9,
+        "value": "3px"
+      },
+      {
+        "count": 7,
+        "value": "2px"
+      },
+      {
+        "count": 7,
+        "value": "1px"
+      },
+      {
+        "count": 3,
+        "value": "25px"
+      },
+      {
+        "count": 3,
+        "value": "15.2812px"
+      },
+      {
+        "count": 2,
+        "value": "50px"
+      },
+      {
+        "count": 2,
+        "value": "41.5938px"
+      },
+      {
+        "count": 1,
+        "value": "35px"
+      },
+      {
+        "count": 1,
+        "value": "116.609px"
+      },
+      {
+        "count": 1,
+        "value": "40px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 56,
+        "value": "#ffffff"
+      },
+      {
+        "count": 28,
+        "value": "#334155"
+      },
+      {
+        "count": 10,
+        "value": "#0f172a"
+      },
+      {
+        "count": 10,
+        "value": "#b31217"
+      },
+      {
+        "count": 10,
+        "value": "#888888"
+      },
+      {
+        "count": 10,
+        "value": "#e0e0e0"
+      },
+      {
+        "count": 10,
+        "value": "#aaaaaa"
+      },
+      {
+        "count": 9,
+        "value": "#999999"
+      },
+      {
+        "count": 3,
+        "value": "#cccccc"
+      },
+      {
+        "count": 2,
+        "value": "#dc2626"
+      },
+      {
+        "count": 2,
+        "value": "#1a202c"
+      },
+      {
+        "count": 2,
+        "value": "#000000"
+      },
+      {
+        "count": 1,
+        "value": "#718096"
+      },
+      {
+        "count": 1,
+        "value": "#64748b"
+      },
+      {
+        "count": 1,
+        "value": "#1e1b4b"
+      },
+      {
+        "count": 1,
+        "value": "#4338ca"
+      }
+    ]
+  },
+  "forms": [
+    {
+      "action": "/member/login/action.html",
+      "fields": [
+        {
+          "label": "",
+          "name": "redirect",
+          "placeholder": "",
+          "required": false,
+          "tag": "input",
+          "type": "hidden"
+        },
+        {
+          "label": "Username",
+          "name": "username",
+          "placeholder": "Masukkan username",
+          "required": true,
+          "tag": "input",
+          "type": "text"
+        },
+        {
+          "label": "Password",
+          "name": "password",
+          "placeholder": "Masukkan password",
+          "required": true,
+          "tag": "input",
+          "type": "password"
+        },
+        {
+          "label": "",
+          "name": "signin",
+          "placeholder": "",
+          "required": false,
+          "tag": "button",
+          "type": "submit"
+        }
+      ],
+      "method": "post"
+    },
+    {
+      "action": "//translate.googleapis.com/translate_voting?client=te",
+      "fields": [
+        {
+          "label": "",
+          "name": "sl",
+          "placeholder": "",
+          "required": false,
+          "tag": "input",
+          "type": "text"
+        },
+        {
+          "label": "",
+          "name": "tl",
+          "placeholder": "",
+          "required": false,
+          "tag": "input",
+          "type": "text"
+        },
+        {
+          "label": "",
+          "name": "query",
+          "placeholder": "",
+          "required": false,
+          "tag": "input",
+          "type": "text"
+        },
+        {
+          "label": "",
+          "name": "gtrans",
+          "placeholder": "",
+          "required": false,
+          "tag": "input",
+          "type": "text"
+        },
+        {
+          "label": "",
+          "name": "vote",
+          "placeholder": "",
+          "required": false,
+          "tag": "input",
+          "type": "text"
+        }
+      ],
+      "method": "post"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Library Guides (Infographics)"
+    },
+    {
+      "level": 2,
+      "text": "Layanan Buku"
+    },
+    {
+      "level": 2,
+      "text": "Akses E-Resources"
+    },
+    {
+      "level": 2,
+      "text": "SBKP & Karya Ilmiah"
+    },
+    {
+      "level": 2,
+      "text": "Riset & AI"
+    },
+    {
+      "level": 2,
+      "text": "Ruangan"
+    },
+    {
+      "level": 2,
+      "text": "Aksesibilitas & Inklusi"
+    },
+    {
+      "level": 2,
+      "text": "Magang, KP & Capstone"
+    },
+    {
+      "level": 2,
+      "text": "Karya Dosen"
+    },
+    {
+      "level": 2,
+      "text": "Cek Plagiasi"
+    },
+    {
+      "level": 2,
+      "text": "Peraturan & Standar"
+    }
+  ],
+  "lang": "id",
+  "layouts": [
+    {
+      "blocks": [],
+      "page_h": 3227,
+      "page_w": 1425,
+      "type": {
+        "body": 14,
+        "h1": 24,
+        "h2": 15,
+        "h3": 0
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [],
+      "page_h": 5795,
+      "page_w": 1011,
+      "type": {
+        "body": 14,
+        "h1": 24,
+        "h2": 15,
+        "h3": 0
+      },
+      "width": 768
+    },
+    {
+      "blocks": [],
+      "page_h": 7580,
+      "page_w": 390,
+      "type": {
+        "body": 14,
+        "h1": 24,
+        "h2": 15,
+        "h3": 0
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/",
+      "text": ""
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/",
+      "text": "Home"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/catalog.html",
+      "text": "Catalog"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/servicesandfacilities.html",
+      "text": "Services & Facilities"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infografis.html",
+      "text": "Library Guides"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infografis.html",
+      "text": "Gallery"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/gallery.html",
+      "text": "Main Open Library Gallery"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/gallerygegerkalong.html",
+      "text": "Geger Kalong Open Library Gallery"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/galleryjakarta.html",
+      "text": "Jakarta Open Library Gallery"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/gallerypurwokerto.html",
+      "text": "Purwokerto Open Library Gallery"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/gallerysurabaya.html",
+      "text": "Surabaya Open Library Gallery"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infografis.html",
+      "text": "News & Info"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/information.html",
+      "text": "News & Information"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/importantinformation.html",
+      "text": "Important Information"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infografis.html",
+      "text": "About Us"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/aboutus.html",
+      "text": "Profile"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/aboutus.html",
+      "text": "Innovation"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/aboutus.html",
+      "text": "Achievement"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/aboutus.html",
+      "text": "Kaleidoscope"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/membership",
+      "text": "Sign Up"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infografis.html",
+      "text": "ID"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infografis.html",
+      "text": "EN"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/",
+      "text": "Home"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/inforent.html",
+      "text": "Peminjaman"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/inforeturn.html",
+      "text": "Pengembalian"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infoextension.html",
+      "text": "Perpanjangan"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infopembayaran.html",
+      "text": "Pembayaran Denda"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/importantinformation/id/322.html",
+      "text": "Book Delivery Services"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infokaryailmiah.html",
+      "text": "Akses Karya Ilmiah"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infoebook.html",
+      "text": "Akses E-book"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/inforefinitiv.html",
+      "text": "Akses Refinitiv"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infomyloft.html",
+      "text": "Akses myLoft"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infoscopus.html",
+      "text": "Scopus"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infoscopusai.html",
+      "text": "Scopus AI"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infoproquest.html",
+      "text": "ProQuest"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infodds.html",
+      "text": "Document Delivery (DDS)"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infosbkp.html",
+      "text": "Prosedur SBKP"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infofilekaryailmiah.html",
+      "text": "Ketentuan File Karya Ilmiah"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infounggahkaryailmiah.html",
+      "text": "Unggah Karya Ilmiah"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infoapproval.html",
+      "text": "Approval Karya Ilmiah (Dosen)"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infoorcaai.html",
+      "text": "ORCA AI (Openlibrary Resume & Comparison AI) NEW"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infobooking.html",
+      "text": "Reservasi Online"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infoassistive.html",
+      "text": "Assistive Technology"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infounggahmagang.html",
+      "text": "Unggah Laporan Magang & KP"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infoapprovalmagang.html",
+      "text": "Approval Laporan (Dosen)"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infocapstone.html",
+      "text": "Laporan Capstone"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infobukudosen.html",
+      "text": "Unggah Buku Dosen"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infotup.html",
+      "text": "Tel-U Point Dosen"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infoturnitin.html",
+      "text": "Turnitin"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infoithenticate.html",
+      "text": "iThenticate"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/importantinformation/id/20.html",
+      "text": "Peraturan Perpustakaan"
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/importantinformation/id/219.html",
+      "text": "Standar Layanan"
+    },
+    {
+      "href": "https://wa.me/6281280000110",
+      "text": "0812-80000-110"
+    },
+    {
+      "href": "mailto:library@telkomuniversity.ac.id",
+      "text": "library@telkomuniversity.ac.id"
+    },
+    {
+      "href": "mailto:bebaspustaka@telkomuniversity.ac.id",
+      "text": "bebaspustaka@telkomuniversity.ac.id"
+    },
+    {
+      "href": "https://www.instagram.com/openlibrary.telu",
+      "text": "Instagram"
+    },
+    {
+      "href": "https://t.me/GroupOpenlibraryTelu",
+      "text": "Telegram"
+    },
+    {
+      "href": "https://wa.me/6281280000110",
+      "text": "0812-80000-110"
+    },
+    {
+      "href": "mailto:library@telkomuniversity.ac.id",
+      "text": "library@telkomuniversity.ac.id"
+    },
+    {
+      "href": "mailto:bebaspustaka@telkomuniversity.ac.id",
+      "text": "bebaspustaka@telkomuniversity.ac.id"
+    },
+    {
+      "href": "https://www.instagram.com/openlibrary.telu",
+      "text": "Instagram"
+    },
+    {
+      "href": "https://t.me/GroupOpenlibraryTelu",
+      "text": "Telegram"
+    },
+    {
+      "href": "https://wa.me/6281280000110",
+      "text": "0812-80000-110"
+    },
+    {
+      "href": "mailto:library@telkomuniversity.ac.id",
+      "text": "library@telkomuniversity.ac.id"
+    },
+    {
+      "href": "mailto:bebaspustaka@telkomuniversity.ac.id",
+      "text": "bebaspustaka@telkomuniversity.ac.id"
+    },
+    {
+      "href": "https://www.instagram.com/openlibrary.telu",
+      "text": "Instagram"
+    },
+    {
+      "href": "https://t.me/GroupOpenlibraryTelu",
+      "text": "Telegram"
+    },
+    {
+      "href": "https://wa.me/6281280000110",
+      "text": "0812-80000-110"
+    },
+    {
+      "href": "mailto:library@telkomuniversity.ac.id",
+      "text": "library@telkomuniversity.ac.id"
+    },
+    {
+      "href": "mailto:bebaspustaka@telkomuniversity.ac.id",
+      "text": "bebaspustaka@telkomuniversity.ac.id"
+    },
+    {
+      "href": "https://www.instagram.com/openlibrary.telu",
+      "text": "Instagram"
+    },
+    {
+      "href": "https://t.me/GroupOpenlibraryTelu",
+      "text": "Telegram"
+    },
+    {
+      "href": "https://wa.me/6281119100294",
+      "text": "0811-1910-0294"
+    },
+    {
+      "href": "mailto:libraryjkt@telkomuniversity.ac.id",
+      "text": "libraryjkt@telkomuniversity.ac.id"
+    },
+    {
+      "href": "https://www.instagram.com/openlibrary.telujkt",
+      "text": "Instagram"
+    },
+    {
+      "href": "https://wa.me/6281119100294",
+      "text": "0811-1910-0294"
+    },
+    {
+      "href": "mailto:libraryjkt@telkomuniversity.ac.id",
+      "text": "libraryjkt@telkomuniversity.ac.id"
+    },
+    {
+      "href": "https://www.instagram.com/openlibrary.telujkt",
+      "text": "Instagram"
+    },
+    {
+      "href": "https://wa.me/6281119100294",
+      "text": "0811-1910-0294"
+    },
+    {
+      "href": "mailto:libraryjkt@telkomuniversity.ac.id",
+      "text": "libraryjkt@telkomuniversity.ac.id"
+    },
+    {
+      "href": "https://www.instagram.com/openlibrary.telujkt",
+      "text": "Instagram"
+    },
+    {
+      "href": "https://wa.me/6281390151393",
+      "text": "0813-9015-1393"
+    },
+    {
+      "href": "mailto:library-pwt@telkomuniversity.ac.id",
+      "text": "library-pwt@telkomuniversity.ac.id"
+    },
+    {
+      "href": "https://www.instagram.com/openlibrary.telupwt",
+      "text": "Instagram"
+    },
+    {
+      "href": "https://wa.me/6282143112311",
+      "text": "0821-4311-2311"
+    },
+    {
+      "href": "mailto:openlibsby@telkomuniversity.ac.id",
+      "text": "openlibsby@telkomuniversity.ac.id"
+    },
+    {
+      "href": "https://www.instagram.com/openlibrary.telkomunivsby",
+      "text": "Instagram"
+    },
+    {
+      "href": "https://telkomuniversity.ac.id/",
+      "text": ""
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/",
+      "text": ""
+    },
+    {
+      "href": "https://wa.me/6281280000110",
+      "text": ""
+    },
+    {
+      "href": "https://wa.me/6281119100294",
+      "text": ""
+    },
+    {
+      "href": "https://wa.me/6281390151393",
+      "text": ""
+    },
+    {
+      "href": "https://wa.me/6282143112311",
+      "text": ""
+    },
+    {
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infografis.html",
+      "text": "Pilih Bahasa​▼"
+    },
+    {
+      "href": "https://accessibility-widget.pages.dev/",
+      "text": "Open Accessibility Menu"
+    }
+  ],
+  "outline": [
+    {
+      "box": {
+        "h": 58,
+        "w": 192,
+        "x": 68,
+        "y": 31
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "18px 400",
+      "href": "https://openlibrary.telkomuniversity.ac.id/",
+      "tag": "a"
+    },
+    {
+      "alt": "Open Library Logo",
+      "box": {
+        "h": 38,
+        "w": 162,
+        "x": 83,
+        "y": 41
+      },
+      "color": "#777777",
+      "depth": 7,
+      "font": "18px 400",
+      "src": "https://openlibrary.telkomuniversity.ac.id/images/logo_openlib.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 661,
+        "x": 322,
+        "y": 42
+      },
+      "color": "#626056",
+      "depth": 6,
+      "display": "flex",
+      "flex": "row",
+      "font": "14px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 58,
+        "x": 322,
+        "y": 42
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/",
+      "tag": "a",
+      "text": "Home"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 70,
+        "x": 380,
+        "y": 42
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/catalog.html",
+      "tag": "a",
+      "text": "Catalog"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 144,
+        "x": 450,
+        "y": 42
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/servicesandfacilities.html",
+      "tag": "a",
+      "text": "Services & Facilities"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 36,
+        "w": 110,
+        "x": 594,
+        "y": 42
+      },
+      "color": "#dc2626",
+      "depth": 8,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infografis.html",
+      "tag": "a",
+      "text": "Library Guides"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 79,
+        "x": 704,
+        "y": 42
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infografis.html",
+      "tag": "a",
+      "text": "Gallery"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 109,
+        "x": 782,
+        "y": 42
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infografis.html",
+      "tag": "a",
+      "text": "News & Info"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 91,
+        "x": 891,
+        "y": 42
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infografis.html",
+      "tag": "a",
+      "text": "About Us"
+    },
+    {
+      "background": "#5cb85c",
+      "box": {
+        "h": 30,
+        "w": 110,
+        "x": 1044,
+        "y": 45
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "14px 600",
+      "tag": "button",
+      "text": "Login (SSO)"
+    },
+    {
+      "background": "#337ab7",
+      "box": {
+        "h": 30,
+        "w": 82,
+        "x": 1163,
+        "y": 45
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "14px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/membership",
+      "tag": "a",
+      "text": "Sign Up"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 23,
+        "w": 29,
+        "x": 1255,
+        "y": 49
+      },
+      "color": "#dc2626",
+      "depth": 8,
+      "font": "13px 700",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infografis.html",
+      "id": "btn-lang-id",
+      "tag": "a",
+      "text": "ID"
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 33,
+        "x": 1298,
+        "y": 49
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "13px 700",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infografis.html",
+      "id": "btn-lang-en",
+      "tag": "a",
+      "text": "EN"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 53,
+        "x": 94,
+        "y": 151
+      },
+      "color": "#718096",
+      "depth": 5,
+      "font": "13px 400",
+      "href": "https://openlibrary.telkomuniversity.ac.id/",
+      "tag": "a",
+      "text": "Home"
+    },
+    {
+      "box": {
+        "h": 34,
+        "w": 1238,
+        "x": 94,
+        "y": 195
+      },
+      "color": "#1a202c",
+      "depth": 4,
+      "font": "24px 700",
+      "tag": "h1",
+      "text": "Library Guides (Infographics)"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 1238,
+        "x": 94,
+        "y": 243
+      },
+      "color": "#64748b",
+      "depth": 4,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "Infografis lengkap panduan dan layanan perpustakaan. Ketik di bawah untuk mencari cepat:"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 50,
+        "w": 1238,
+        "x": 94,
+        "y": 288
+      },
+      "color": "#0f172a",
+      "depth": 5,
+      "font": "14px 500",
+      "id": "liveSearch",
+      "name": "",
+      "placeholder": "Cari layanan (cth: Peminjaman, Turnitin, Skripsi, Capstone, ORCA)...",
+      "tag": "input",
+      "type": "text"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 102,
+        "x": 165,
+        "y": 404
+      },
+      "color": "#0f172a",
+      "depth": 8,
+      "font": "15px 700",
+      "tag": "h2",
+      "text": "Layanan Buku"
+    },
+    {
+      "box": {
+        "h": 42,
+        "w": 173,
+        "x": 115,
+        "y": 462
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/inforent.html",
+      "tag": "a",
+      "text": "Peminjaman"
+    },
+    {
+      "box": {
+        "h": 42,
+        "w": 173,
+        "x": 299,
+        "y": 462
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/inforeturn.html",
+      "tag": "a",
+      "text": "Pengembalian"
+    },
+    {
+      "box": {
+        "h": 42,
+        "w": 173,
+        "x": 115,
+        "y": 512
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infoextension.html",
+      "tag": "a",
+      "text": "Perpanjangan"
+    },
+    {
+      "box": {
+        "h": 42,
+        "w": 173,
+        "x": 299,
+        "y": 512
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infopembayaran.html",
+      "tag": "a",
+      "text": "Pembayaran Denda"
+    },
+    {
+      "box": {
+        "h": 59,
+        "w": 173,
+        "x": 115,
+        "y": 562
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/importantinformation/id/322.html",
+      "tag": "a",
+      "text": "Book Delivery Services"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 145,
+        "x": 584,
+        "y": 404
+      },
+      "color": "#0f172a",
+      "depth": 8,
+      "font": "15px 700",
+      "tag": "h2",
+      "text": "Akses E-Resources"
+    },
+    {
+      "box": {
+        "h": 42,
+        "w": 173,
+        "x": 534,
+        "y": 462
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infokaryailmiah.html",
+      "tag": "a",
+      "text": "Akses Karya Ilmiah"
+    },
+    {
+      "box": {
+        "h": 42,
+        "w": 173,
+        "x": 718,
+        "y": 462
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infoebook.html",
+      "tag": "a",
+      "text": "Akses E-book"
+    },
+    {
+      "box": {
+        "h": 42,
+        "w": 173,
+        "x": 534,
+        "y": 512
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/inforefinitiv.html",
+      "tag": "a",
+      "text": "Akses Refinitiv"
+    },
+    {
+      "box": {
+        "h": 42,
+        "w": 173,
+        "x": 718,
+        "y": 512
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infomyloft.html",
+      "tag": "a",
+      "text": "Akses myLoft"
+    },
+    {
+      "box": {
+        "h": 42,
+        "w": 173,
+        "x": 534,
+        "y": 562
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infoscopus.html",
+      "tag": "a",
+      "text": "Scopus"
+    },
+    {
+      "box": {
+        "h": 42,
+        "w": 173,
+        "x": 718,
+        "y": 562
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infoscopusai.html",
+      "tag": "a",
+      "text": "Scopus AI"
+    },
+    {
+      "box": {
+        "h": 59,
+        "w": 173,
+        "x": 534,
+        "y": 612
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infoproquest.html",
+      "tag": "a",
+      "text": "ProQuest"
+    },
+    {
+      "box": {
+        "h": 59,
+        "w": 173,
+        "x": 718,
+        "y": 612
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infodds.html",
+      "tag": "a",
+      "text": "Document Delivery (DDS)"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 148,
+        "x": 1003,
+        "y": 404
+      },
+      "color": "#0f172a",
+      "depth": 8,
+      "font": "15px 700",
+      "tag": "h2",
+      "text": "SBKP & Karya Ilmiah"
+    },
+    {
+      "box": {
+        "h": 42,
+        "w": 357,
+        "x": 953,
+        "y": 462
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infosbkp.html",
+      "tag": "a",
+      "text": "Prosedur SBKP"
+    },
+    {
+      "box": {
+        "h": 42,
+        "w": 357,
+        "x": 953,
+        "y": 512
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infofilekaryailmiah.html",
+      "tag": "a",
+      "text": "Ketentuan File Karya Ilmiah"
+    },
+    {
+      "box": {
+        "h": 42,
+        "w": 357,
+        "x": 953,
+        "y": 562
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infounggahkaryailmiah.html",
+      "tag": "a",
+      "text": "Unggah Karya Ilmiah"
+    },
+    {
+      "box": {
+        "h": 42,
+        "w": 357,
+        "x": 953,
+        "y": 612
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infoapproval.html",
+      "tag": "a",
+      "text": "Approval Karya Ilmiah (Dosen)"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 71,
+        "x": 165,
+        "y": 750
+      },
+      "color": "#0f172a",
+      "depth": 8,
+      "font": "15px 700",
+      "tag": "h2",
+      "text": "Riset & AI"
+    },
+    {
+      "box": {
+        "h": 59,
+        "w": 357,
+        "x": 115,
+        "y": 808
+      },
+      "color": "#1e1b4b",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infoorcaai.html",
+      "tag": "a",
+      "text": "ORCA AI (Openlibrary Resume & Comparison AI) NEW"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 65,
+        "x": 584,
+        "y": 750
+      },
+      "color": "#0f172a",
+      "depth": 8,
+      "font": "15px 700",
+      "tag": "h2",
+      "text": "Ruangan"
+    },
+    {
+      "box": {
+        "h": 42,
+        "w": 357,
+        "x": 534,
+        "y": 808
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infobooking.html",
+      "tag": "a",
+      "text": "Reservasi Online"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 159,
+        "x": 1003,
+        "y": 750
+      },
+      "color": "#0f172a",
+      "depth": 8,
+      "font": "15px 700",
+      "tag": "h2",
+      "text": "Aksesibilitas & Inklusi"
+    },
+    {
+      "box": {
+        "h": 42,
+        "w": 357,
+        "x": 953,
+        "y": 808
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infoassistive.html",
+      "tag": "a",
+      "text": "Assistive Technology"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 181,
+        "x": 165,
+        "y": 946
+      },
+      "color": "#0f172a",
+      "depth": 8,
+      "font": "15px 700",
+      "tag": "h2",
+      "text": "Magang, KP & Capstone"
+    },
+    {
+      "box": {
+        "h": 42,
+        "w": 357,
+        "x": 115,
+        "y": 1004
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infounggahmagang.html",
+      "tag": "a",
+      "text": "Unggah Laporan Magang & KP"
+    },
+    {
+      "box": {
+        "h": 42,
+        "w": 357,
+        "x": 115,
+        "y": 1054
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infoapprovalmagang.html",
+      "tag": "a",
+      "text": "Approval Laporan (Dosen)"
+    },
+    {
+      "box": {
+        "h": 42,
+        "w": 357,
+        "x": 115,
+        "y": 1104
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infocapstone.html",
+      "tag": "a",
+      "text": "Laporan Capstone"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 93,
+        "x": 584,
+        "y": 946
+      },
+      "color": "#0f172a",
+      "depth": 8,
+      "font": "15px 700",
+      "tag": "h2",
+      "text": "Karya Dosen"
+    },
+    {
+      "box": {
+        "h": 42,
+        "w": 357,
+        "x": 534,
+        "y": 1004
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infobukudosen.html",
+      "tag": "a",
+      "text": "Unggah Buku Dosen"
+    },
+    {
+      "box": {
+        "h": 42,
+        "w": 357,
+        "x": 534,
+        "y": 1054
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infotup.html",
+      "tag": "a",
+      "text": "Tel-U Point Dosen"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 90,
+        "x": 1003,
+        "y": 946
+      },
+      "color": "#0f172a",
+      "depth": 8,
+      "font": "15px 700",
+      "tag": "h2",
+      "text": "Cek Plagiasi"
+    },
+    {
+      "box": {
+        "h": 42,
+        "w": 357,
+        "x": 953,
+        "y": 1004
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infoturnitin.html",
+      "tag": "a",
+      "text": "Turnitin"
+    },
+    {
+      "box": {
+        "h": 42,
+        "w": 357,
+        "x": 953,
+        "y": 1054
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infoithenticate.html",
+      "tag": "a",
+      "text": "iThenticate"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 150,
+        "x": 165,
+        "y": 1225
+      },
+      "color": "#0f172a",
+      "depth": 8,
+      "font": "15px 700",
+      "tag": "h2",
+      "text": "Peraturan & Standar"
+    },
+    {
+      "box": {
+        "h": 42,
+        "w": 357,
+        "x": 115,
+        "y": 1283
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/importantinformation/id/20.html",
+      "tag": "a",
+      "text": "Peraturan Perpustakaan"
+    },
+    {
+      "box": {
+        "h": 42,
+        "w": 357,
+        "x": 115,
+        "y": 1333
+      },
+      "color": "#334155",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/importantinformation/id/219.html",
+      "tag": "a",
+      "text": "Standar Layanan"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 1335,
+        "x": 45,
+        "y": 1568
+      },
+      "color": "#ffffff",
+      "depth": 10,
+      "font": "20px 800",
+      "tag": "h4",
+      "text": "LIBRARY LOCATIONS"
+    },
+    {
+      "box": {
+        "h": 94,
+        "w": 261,
+        "x": 70,
+        "y": 1778
+      },
+      "color": "#f8f9fa",
+      "depth": 11,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 95,
+        "x": 98,
+        "y": 1796
+      },
+      "color": "#ffffff",
+      "depth": 13,
+      "font": "13px 400",
+      "href": "https://wa.me/6281280000110",
+      "tag": "a",
+      "text": "0812-80000-110"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 233,
+        "x": 98,
+        "y": 1828
+      },
+      "color": "#ffffff",
+      "depth": 14,
+      "font": "13px 400",
+      "href": "mailto:library@telkomuniversity.ac.id",
+      "tag": "a",
+      "text": "library@telkomuniversity.ac.id"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 233,
+        "x": 98,
+        "y": 1853
+      },
+      "color": "#ffffff",
+      "depth": 14,
+      "font": "13px 400",
+      "href": "mailto:bebaspustaka@telkomuniversity.ac.id",
+      "tag": "a",
+      "text": "bebaspustaka@telkomuniversity.ac.id"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 127,
+        "x": 70,
+        "y": 1973
+      },
+      "color": "#ffffff",
+      "depth": 11,
+      "font": "12px 600",
+      "href": "https://www.instagram.com/openlibrary.telu",
+      "tag": "a",
+      "text": "Instagram"
+    },
+    {
+      "background": "#24a1de1a",
+      "box": {
+        "h": 35,
+        "w": 127,
+        "x": 205,
+        "y": 1973
+      },
+      "color": "#ffffff",
+      "depth": 11,
+      "font": "12px 600",
+      "href": "https://t.me/GroupOpenlibraryTelu",
+      "tag": "a",
+      "text": "Telegram"
+    },
+    {
+      "box": {
+        "h": 94,
+        "w": 261,
+        "x": 411,
+        "y": 1778
+      },
+      "color": "#f8f9fa",
+      "depth": 11,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 95,
+        "x": 439,
+        "y": 1796
+      },
+      "color": "#ffffff",
+      "depth": 13,
+      "font": "13px 400",
+      "href": "https://wa.me/6281280000110",
+      "tag": "a",
+      "text": "0812-80000-110"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 233,
+        "x": 439,
+        "y": 1828
+      },
+      "color": "#ffffff",
+      "depth": 14,
+      "font": "13px 400",
+      "href": "mailto:library@telkomuniversity.ac.id",
+      "tag": "a",
+      "text": "library@telkomuniversity.ac.id"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 233,
+        "x": 439,
+        "y": 1853
+      },
+      "color": "#ffffff",
+      "depth": 14,
+      "font": "13px 400",
+      "href": "mailto:bebaspustaka@telkomuniversity.ac.id",
+      "tag": "a",
+      "text": "bebaspustaka@telkomuniversity.ac.id"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 127,
+        "x": 411,
+        "y": 1973
+      },
+      "color": "#ffffff",
+      "depth": 11,
+      "font": "12px 600",
+      "href": "https://www.instagram.com/openlibrary.telu",
+      "tag": "a",
+      "text": "Instagram"
+    },
+    {
+      "background": "#24a1de1a",
+      "box": {
+        "h": 35,
+        "w": 127,
+        "x": 546,
+        "y": 1973
+      },
+      "color": "#ffffff",
+      "depth": 11,
+      "font": "12px 600",
+      "href": "https://t.me/GroupOpenlibraryTelu",
+      "tag": "a",
+      "text": "Telegram"
+    },
+    {
+      "box": {
+        "h": 94,
+        "w": 261,
+        "x": 753,
+        "y": 1778
+      },
+      "color": "#f8f9fa",
+      "depth": 11,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 95,
+        "x": 781,
+        "y": 1796
+      },
+      "color": "#ffffff",
+      "depth": 13,
+      "font": "13px 400",
+      "href": "https://wa.me/6281280000110",
+      "tag": "a",
+      "text": "0812-80000-110"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 233,
+        "x": 781,
+        "y": 1828
+      },
+      "color": "#ffffff",
+      "depth": 14,
+      "font": "13px 400",
+      "href": "mailto:library@telkomuniversity.ac.id",
+      "tag": "a",
+      "text": "library@telkomuniversity.ac.id"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 233,
+        "x": 781,
+        "y": 1853
+      },
+      "color": "#ffffff",
+      "depth": 14,
+      "font": "13px 400",
+      "href": "mailto:bebaspustaka@telkomuniversity.ac.id",
+      "tag": "a",
+      "text": "bebaspustaka@telkomuniversity.ac.id"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 127,
+        "x": 753,
+        "y": 1973
+      },
+      "color": "#ffffff",
+      "depth": 11,
+      "font": "12px 600",
+      "href": "https://www.instagram.com/openlibrary.telu",
+      "tag": "a",
+      "text": "Instagram"
+    },
+    {
+      "background": "#24a1de1a",
+      "box": {
+        "h": 35,
+        "w": 127,
+        "x": 887,
+        "y": 1973
+      },
+      "color": "#ffffff",
+      "depth": 11,
+      "font": "12px 600",
+      "href": "https://t.me/GroupOpenlibraryTelu",
+      "tag": "a",
+      "text": "Telegram"
+    },
+    {
+      "box": {
+        "h": 94,
+        "w": 261,
+        "x": 1094,
+        "y": 1778
+      },
+      "color": "#f8f9fa",
+      "depth": 11,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 95,
+        "x": 1122,
+        "y": 1796
+      },
+      "color": "#ffffff",
+      "depth": 13,
+      "font": "13px 400",
+      "href": "https://wa.me/6281280000110",
+      "tag": "a",
+      "text": "0812-80000-110"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 233,
+        "x": 1122,
+        "y": 1828
+      },
+      "color": "#ffffff",
+      "depth": 14,
+      "font": "13px 400",
+      "href": "mailto:library@telkomuniversity.ac.id",
+      "tag": "a",
+      "text": "library@telkomuniversity.ac.id"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 233,
+        "x": 1122,
+        "y": 1853
+      },
+      "color": "#ffffff",
+      "depth": 14,
+      "font": "13px 400",
+      "href": "mailto:bebaspustaka@telkomuniversity.ac.id",
+      "tag": "a",
+      "text": "bebaspustaka@telkomuniversity.ac.id"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 127,
+        "x": 1094,
+        "y": 1973
+      },
+      "color": "#ffffff",
+      "depth": 11,
+      "font": "12px 600",
+      "href": "https://www.instagram.com/openlibrary.telu",
+      "tag": "a",
+      "text": "Instagram"
+    },
+    {
+      "background": "#24a1de1a",
+      "box": {
+        "h": 35,
+        "w": 127,
+        "x": 1228,
+        "y": 1973
+      },
+      "color": "#ffffff",
+      "depth": 11,
+      "font": "12px 600",
+      "href": "https://t.me/GroupOpenlibraryTelu",
+      "tag": "a",
+      "text": "Telegram"
+    },
+    {
+      "box": {
+        "h": 109,
+        "w": 261,
+        "x": 70,
+        "y": 2267
+      },
+      "color": "#f8f9fa",
+      "depth": 11,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 95,
+        "x": 98,
+        "y": 2285
+      },
+      "color": "#ffffff",
+      "depth": 13,
+      "font": "13px 400",
+      "href": "https://wa.me/6281119100294",
+      "tag": "a",
+      "text": "0811-1910-0294"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 233,
+        "x": 98,
+        "y": 2351
+      },
+      "color": "#ffffff",
+      "depth": 14,
+      "font": "13px 400",
+      "href": "mailto:libraryjkt@telkomuniversity.ac.id",
+      "tag": "a",
+      "text": "libraryjkt@telkomuniversity.ac.id"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 261,
+        "x": 70,
+        "y": 2462
+      },
+      "color": "#ffffff",
+      "depth": 11,
+      "font": "12px 600",
+      "href": "https://www.instagram.com/openlibrary.telujkt",
+      "tag": "a",
+      "text": "Instagram"
+    },
+    {
+      "box": {
+        "h": 109,
+        "w": 261,
+        "x": 411,
+        "y": 2225
+      },
+      "color": "#f8f9fa",
+      "depth": 11,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 95,
+        "x": 439,
+        "y": 2243
+      },
+      "color": "#ffffff",
+      "depth": 13,
+      "font": "13px 400",
+      "href": "https://wa.me/6281119100294",
+      "tag": "a",
+      "text": "0811-1910-0294"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 233,
+        "x": 439,
+        "y": 2310
+      },
+      "color": "#ffffff",
+      "depth": 14,
+      "font": "13px 400",
+      "href": "mailto:libraryjkt@telkomuniversity.ac.id",
+      "tag": "a",
+      "text": "libraryjkt@telkomuniversity.ac.id"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 261,
+        "x": 411,
+        "y": 2462
+      },
+      "color": "#ffffff",
+      "depth": 11,
+      "font": "12px 600",
+      "href": "https://www.instagram.com/openlibrary.telujkt",
+      "tag": "a",
+      "text": "Instagram"
+    },
+    {
+      "box": {
+        "h": 109,
+        "w": 261,
+        "x": 753,
+        "y": 2225
+      },
+      "color": "#f8f9fa",
+      "depth": 11,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 95,
+        "x": 781,
+        "y": 2243
+      },
+      "color": "#ffffff",
+      "depth": 13,
+      "font": "13px 400",
+      "href": "https://wa.me/6281119100294",
+      "tag": "a",
+      "text": "0811-1910-0294"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 233,
+        "x": 781,
+        "y": 2310
+      },
+      "color": "#ffffff",
+      "depth": 14,
+      "font": "13px 400",
+      "href": "mailto:libraryjkt@telkomuniversity.ac.id",
+      "tag": "a",
+      "text": "libraryjkt@telkomuniversity.ac.id"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 261,
+        "x": 753,
+        "y": 2462
+      },
+      "color": "#ffffff",
+      "depth": 11,
+      "font": "12px 600",
+      "href": "https://www.instagram.com/openlibrary.telujkt",
+      "tag": "a",
+      "text": "Instagram"
+    },
+    {
+      "box": {
+        "h": 75,
+        "w": 261,
+        "x": 1094,
+        "y": 2184
+      },
+      "color": "#f8f9fa",
+      "depth": 11,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 95,
+        "x": 1122,
+        "y": 2202
+      },
+      "color": "#ffffff",
+      "depth": 13,
+      "font": "13px 400",
+      "href": "https://wa.me/6281390151393",
+      "tag": "a",
+      "text": "0813-9015-1393"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 233,
+        "x": 1122,
+        "y": 2235
+      },
+      "color": "#ffffff",
+      "depth": 14,
+      "font": "13px 400",
+      "href": "mailto:library-pwt@telkomuniversity.ac.id",
+      "tag": "a",
+      "text": "library-pwt@telkomuniversity.ac.id"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 261,
+        "x": 1094,
+        "y": 2462
+      },
+      "color": "#ffffff",
+      "depth": 11,
+      "font": "12px 600",
+      "href": "https://www.instagram.com/openlibrary.telupwt",
+      "tag": "a",
+      "text": "Instagram"
+    },
+    {
+      "box": {
+        "h": 75,
+        "w": 261,
+        "x": 70,
+        "y": 2669
+      },
+      "color": "#f8f9fa",
+      "depth": 11,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 95,
+        "x": 98,
+        "y": 2687
+      },
+      "color": "#ffffff",
+      "depth": 13,
+      "font": "13px 400",
+      "href": "https://wa.me/6282143112311",
+      "tag": "a",
+      "text": "0821-4311-2311"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 233,
+        "x": 98,
+        "y": 2720
+      },
+      "color": "#ffffff",
+      "depth": 14,
+      "font": "13px 400",
+      "href": "mailto:openlibsby@telkomuniversity.ac.id",
+      "tag": "a",
+      "text": "openlibsby@telkomuniversity.ac.id"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 261,
+        "x": 70,
+        "y": 2831
+      },
+      "color": "#ffffff",
+      "depth": 11,
+      "font": "12px 600",
+      "href": "https://www.instagram.com/openlibrary.telkomunivsby",
+      "tag": "a",
+      "text": "Instagram"
+    },
+    {
+      "box": {
+        "h": 48,
+        "w": 137,
+        "x": 513,
+        "y": 2983
+      },
+      "color": "#ffffff",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://telkomuniversity.ac.id/",
+      "tag": "a"
+    },
+    {
+      "alt": "Telkom University",
+      "box": {
+        "h": 48,
+        "w": 137,
+        "x": 513,
+        "y": 2983
+      },
+      "color": "#ffffff",
+      "depth": 11,
+      "font": "14px 400",
+      "src": "https://openlibrary.telkomuniversity.ac.id/images/telkom-university.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 50,
+        "w": 213,
+        "x": 699,
+        "y": 2982
+      },
+      "color": "#ffffff",
+      "depth": 10,
+      "font": "14px 400",
+      "href": "https://openlibrary.telkomuniversity.ac.id/",
+      "tag": "a"
+    },
+    {
+      "alt": "Open Library Telkom University",
+      "box": {
+        "h": 50,
+        "w": 213,
+        "x": 699,
+        "y": 2982
+      },
+      "color": "#ffffff",
+      "depth": 11,
+      "font": "14px 400",
+      "src": "https://openlibrary.telkomuniversity.ac.id/images/logo_openlib.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 282,
+        "x": 572,
+        "y": 3062
+      },
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "18px 700",
+      "tag": "h4",
+      "text": "Telkom University Open Library"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 141,
+        "x": 642,
+        "y": 3088
+      },
+      "color": "#888888",
+      "depth": 9,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "NPP : 3204122D0000002"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 1335,
+        "x": 45,
+        "y": 3136
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "14px 400",
+      "tag": "p"
+    },
+    {
+      "alt": "Creative Commons License",
+      "box": {
+        "h": 31,
+        "w": 88,
+        "x": 669,
+        "y": 3156
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "14px 400",
+      "src": "https://licensebuttons.net/l/by-nc/4.0/88x31.png",
+      "tag": "img"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 26,
+        "w": 26,
+        "x": 1347,
+        "y": 1047
+      },
+      "color": "#dc2626",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "background": "#0b51c5",
+      "box": {
+        "h": 40,
+        "w": 40,
+        "x": 1340,
+        "y": 1081
+      },
+      "color": "#ffffff",
+      "depth": 4,
+      "font": "20px 400",
+      "tag": "button"
+    },
+    {
+      "background": "#005921",
+      "box": {
+        "h": 40,
+        "w": 40,
+        "x": 1340,
+        "y": 1164
+      },
+      "color": "#ffffff",
+      "depth": 4,
+      "font": "18px 400",
+      "tag": "button"
+    },
+    {
+      "alt": "",
+      "box": {
+        "h": 19,
+        "w": 19,
+        "x": -9996,
+        "y": 3230
+      },
+      "color": "#666666",
+      "depth": 5,
+      "font": "13.3333px 400",
+      "src": "https://www.google.com/images/cleardot.gif",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 98,
+        "x": -9971,
+        "y": 3232
+      },
+      "color": "#000000",
+      "depth": 6,
+      "font": "13.3333px 400",
+      "href": "https://openlibrary.telkomuniversity.ac.id/home/infografis.html",
+      "tag": "a",
+      "text": "Pilih Bahasa​▼"
+    },
+    {
+      "alt": "",
+      "box": {
+        "h": 1,
+        "w": 1,
+        "x": -9895,
+        "y": 3240
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "src": "https://www.google.com/images/cleardot.gif",
+      "tag": "img"
+    },
+    {
+      "alt": "",
+      "box": {
+        "h": 1,
+        "w": 1,
+        "x": -9889,
+        "y": 3240
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "src": "https://www.google.com/images/cleardot.gif",
+      "tag": "img"
+    }
+  ],
+  "page": {
+    "h": 3227,
+    "w": 1425
+  },
+  "text": "Home Catalog Services & Facilities Library Guides Gallery News & Info About Us Login (SSO) Sign Up ID | EN Home Library Guides (Infographics) Library Guides (Infographics) Infografis lengkap panduan dan layanan perpustakaan. Ketik di bawah untuk mencari cepat: Layanan Buku SIRKULASI Peminjaman Pengembalian Perpanjangan Pembayaran Denda Book Delivery Services Akses E-Resources E-LIBRARY Akses Karya Ilmiah Akses E-book Akses Refinitiv Akses myLoft Scopus Scopus AI ProQuest Document Delivery (DDS) SBKP & Karya Ilmiah TUGAS AKHIR Prosedur SBKP Ketentuan File Karya Ilmiah Unggah Karya Ilmiah Approval Karya Ilmiah (Dosen) Riset & AI INOVASI ORCA AI (Openlibrary Resume & Comparison AI) NEW Ruangan FASILITAS Reservasi Online Aksesibilitas & Inklusi INKLUSI Assistive Technology Magang, KP & Capstone AKADEMIK Unggah Laporan Magang & KP Approval Laporan (Dosen) Laporan Capstone Karya Dosen PUBLIKASI Unggah Buku Dosen Tel-U Point Dosen Cek Plagiasi VERIFIKASI Turnitin iThenticate Peraturan & Standar REGULASI Peraturan Perpustakaan Standar Layanan LIBRARY LOCATIONS Tel-U Bandung - Gedung Manterawu Lantai 5 Jl. Telekomunikasi - Ters. Buah Batu Bandung 40257 Indonesia 0812-80000-110 library@telkomuniversity.ac.id bebaspustaka@telkomuniversity.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 19:30 Saturday 08:00 - 13:00 Instagram Telegram Tel-U Bandung - Gedung Fakultas Kedokteran Lantai 3 Jl. Telekomunikasi - Ters. Buah Batu Bandung 40257 Indonesia 0812-80000-110 library@telkomuniversity.ac.id bebaspustaka@telkomuniversity.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Telegram Tel-U Bandung - Gedung TULT Lantai 1 Jl. Telekomunikasi - Ters. Buah Batu Bandung 40257 Indonesia 0812-80000-110 library@telkomuniversity.ac.id bebaspustaka@telkomuniversity.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Telegram Tel-U Bandung - Kampus Geger Kalong Jl. Geger Kalong No. 1 Bandung Indonesia 0812-80000-110 library@telkomuniversity.ac.id bebaspustaka@telkomuniversity.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Telegram Tel-U Jakarta - Gedung Stasiun Bumi Jl. Daan Mogot KM. 13, Cengkareng Timur, Cengkareng, RT.6/RW.4, Kedaung Kali Angke, RT.1/RW.4, Kedaung Kali Angke, Kota, Kecamatan Cengkareng, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11730 0811-1910-0294 (021)-545-1697 libraryjkt@telkomuniversity.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Tel-U Jakarta - Kampus Halimun Jalan Halimun Raya Nomor 2A, RT 010, RW 006, Kelurahan Guntur, Kecamatan Setiabudi, Kota Jakarta Selatan, Provinsi DKI Jakarta 0811-1910-0294 (021)-545-1697 libraryjkt@telkomuniversity.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Tel-U Jakarta - Kampus Minangkabau Jalan Minangkabau Barat No.50, RT.1/RW.1, Ps. Manggis, Kecamatan Setiabudi, Kota Jakarta Selatan, DKI Jakarta 12970 0811-1910-0294 (021)-545-1697 libraryjkt@telkomuniversity.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Tel-U Purwokerto - Gedung Rektorat Lantai 1 Jl. D.I. Panjaitan No. 128 Purwokerto 0813-9015-1393 library-pwt@telkomuniversity.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Tel-U Surabaya Jl. Ketintang No.156, Ketintang, Kec. Gayungan, Surabaya, Jawa Timur 60231 0821-4311-2311 openlibsby@telkomuniversity.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Telkom University Open Library NPP : 3204122D0000002 Aksesibilitas Bantuan Pilih Bahasa​▼",
+  "title": "Open Library - Library Guides",
+  "url": "https://openlibrary.telkomuniversity.ac.id/home/infografis.html",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}

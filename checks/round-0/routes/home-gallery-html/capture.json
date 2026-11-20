@@ -1,0 +1,2963 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {
+      "banner": 1,
+      "contentinfo": 1,
+      "main": 1,
+      "navigation": 1
+    },
+    "lang": "id",
+    "unnamed_controls": 0,
+    "unnamed_examples": []
+  },
+  "assets": {
+    "images": [
+      {
+        "h": 466,
+        "w": 830
+      },
+      {
+        "h": 466,
+        "w": 830
+      },
+      {
+        "h": 466,
+        "w": 830
+      },
+      {
+        "h": 466,
+        "w": 830
+      },
+      {
+        "h": 466,
+        "w": 830
+      },
+      {
+        "h": 466,
+        "w": 830
+      },
+      {
+        "h": 466,
+        "w": 830
+      },
+      {
+        "h": 466,
+        "w": 830
+      },
+      {
+        "h": 466,
+        "w": 830
+      },
+      {
+        "h": 466,
+        "w": 830
+      },
+      {
+        "h": 466,
+        "w": 830
+      },
+      {
+        "h": 466,
+        "w": 830
+      },
+      {
+        "h": 466,
+        "w": 830
+      }
+    ]
+  },
+  "design": {
+    "backgrounds": [
+      {
+        "count": 9,
+        "value": "#ffffff08"
+      },
+      {
+        "count": 6,
+        "value": "#ffffff"
+      },
+      {
+        "count": 4,
+        "value": "#24a1de1a"
+      },
+      {
+        "count": 3,
+        "value": "#aab2ab"
+      },
+      {
+        "count": 1,
+        "value": "#e2dcc5"
+      },
+      {
+        "count": 1,
+        "value": "#dc2626"
+      },
+      {
+        "count": 1,
+        "value": "#5cb85c"
+      },
+      {
+        "count": 1,
+        "value": "#337ab7"
+      },
+      {
+        "count": 1,
+        "value": "#fdfdfc"
+      },
+      {
+        "count": 1,
+        "value": "#a29e8d"
+      },
+      {
+        "count": 1,
+        "value": "#1a1a1a"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff33"
+      },
+      {
+        "count": 1,
+        "value": "#000000"
+      },
+      {
+        "count": 1,
+        "value": "#0b51c5"
+      },
+      {
+        "count": 1,
+        "value": "#005921"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 49,
+        "value": "13px"
+      },
+      {
+        "count": 22,
+        "value": "12px"
+      },
+      {
+        "count": 20,
+        "value": "9.5px"
+      },
+      {
+        "count": 11,
+        "value": "17px"
+      },
+      {
+        "count": 9,
+        "value": "16px"
+      },
+      {
+        "count": 2,
+        "value": "13.5px"
+      },
+      {
+        "count": 2,
+        "value": "14px"
+      },
+      {
+        "count": 2,
+        "value": "22px"
+      },
+      {
+        "count": 2,
+        "value": "9px"
+      },
+      {
+        "count": 2,
+        "value": "11px"
+      },
+      {
+        "count": 1,
+        "value": "24px"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "18px"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "13.3333px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 49,
+        "value": "400"
+      },
+      {
+        "count": 47,
+        "value": "700"
+      },
+      {
+        "count": 22,
+        "value": "600"
+      },
+      {
+        "count": 7,
+        "value": "800"
+      },
+      {
+        "count": 1,
+        "value": "900"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 88,
+        "value": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif"
+      },
+      {
+        "count": 34,
+        "value": "\"Plus Jakarta Sans\", sans-serif"
+      },
+      {
+        "count": 4,
+        "value": "Arial, sans-serif"
+      }
+    ],
+    "max_widths": [],
+    "radii": [
+      {
+        "count": 20,
+        "value": "6px"
+      },
+      {
+        "count": 13,
+        "value": "8px"
+      },
+      {
+        "count": 11,
+        "value": "16px"
+      },
+      {
+        "count": 5,
+        "value": "50px"
+      },
+      {
+        "count": 4,
+        "value": "50%"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "4px 4px 17px 17px"
+      }
+    ],
+    "shadows": [
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 0, 0.2) 0px 2px 5px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0.12) 0px 4px 12px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0.04) 0px 4px 20px 0px"
+      }
+    ],
+    "spacing": [
+      {
+        "count": 67,
+        "value": "8px"
+      },
+      {
+        "count": 64,
+        "value": "6px"
+      },
+      {
+        "count": 46,
+        "value": "12px"
+      },
+      {
+        "count": 41,
+        "value": "5px"
+      },
+      {
+        "count": 35,
+        "value": "4px"
+      },
+      {
+        "count": 23,
+        "value": "10px"
+      },
+      {
+        "count": 22,
+        "value": "20px"
+      },
+      {
+        "count": 22,
+        "value": "1px"
+      },
+      {
+        "count": 20,
+        "value": "24px"
+      },
+      {
+        "count": 18,
+        "value": "18px"
+      },
+      {
+        "count": 11,
+        "value": "25px"
+      },
+      {
+        "count": 10,
+        "value": "30px"
+      },
+      {
+        "count": 10,
+        "value": "26px"
+      },
+      {
+        "count": 9,
+        "value": "3px"
+      },
+      {
+        "count": 9,
+        "value": "16px"
+      },
+      {
+        "count": 9,
+        "value": "7px"
+      },
+      {
+        "count": 8,
+        "value": "15px"
+      },
+      {
+        "count": 5,
+        "value": "31px"
+      },
+      {
+        "count": 4,
+        "value": "9px"
+      },
+      {
+        "count": 3,
+        "value": "15.5625px"
+      },
+      {
+        "count": 2,
+        "value": "50px"
+      },
+      {
+        "count": 2,
+        "value": "66px"
+      },
+      {
+        "count": 2,
+        "value": "19px"
+      },
+      {
+        "count": 2,
+        "value": "40px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 63,
+        "value": "#ffffff"
+      },
+      {
+        "count": 10,
+        "value": "#888888"
+      },
+      {
+        "count": 10,
+        "value": "#e0e0e0"
+      },
+      {
+        "count": 10,
+        "value": "#aaaaaa"
+      },
+      {
+        "count": 9,
+        "value": "#1f2937"
+      },
+      {
+        "count": 9,
+        "value": "#999999"
+      },
+      {
+        "count": 4,
+        "value": "#000000"
+      },
+      {
+        "count": 2,
+        "value": "#dc2626"
+      },
+      {
+        "count": 2,
+        "value": "#718096"
+      },
+      {
+        "count": 2,
+        "value": "#1a202c"
+      },
+      {
+        "count": 2,
+        "value": "#e5e7eb"
+      },
+      {
+        "count": 1,
+        "value": "#1a1a1a"
+      },
+      {
+        "count": 1,
+        "value": "#0b51c5"
+      },
+      {
+        "count": 1,
+        "value": "#005921"
+      }
+    ]
+  },
+  "forms": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Main Open Library Gallery"
+    }
+  ],
+  "lang": "id",
+  "layouts": [
+    {
+      "blocks": [
+        {
+          "background": "#dc2626",
+          "h": 60,
+          "pad": [
+            0,
+            20,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "header",
+          "w": 1300,
+          "y": 30
+        },
+        {
+          "h": 36,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 785,
+          "y": 42
+        },
+        {
+          "background": "#fdfdfc",
+          "h": 7413,
+          "heading": "Main Open Library Gallery",
+          "pad": [
+            31,
+            31,
+            31,
+            31
+          ],
+          "per_row": 1,
+          "tag": "main",
+          "w": 1300,
+          "y": 120
+        },
+        {
+          "background": "#a29e8d",
+          "h": 1704,
+          "pad": [
+            30,
+            30,
+            40,
+            30
+          ],
+          "per_row": 4,
+          "tag": "footer",
+          "w": 1425,
+          "y": 7614
+        }
+      ],
+      "page_h": 9318,
+      "page_w": 1425,
+      "type": {
+        "body": 16,
+        "h1": 24,
+        "h2": 0,
+        "h3": 0
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [
+        {
+          "background": "#dc2626",
+          "h": 60,
+          "pad": [
+            0,
+            20,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 705,
+          "y": 30
+        },
+        {
+          "h": 36,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "nav",
+          "w": 543,
+          "y": 42
+        },
+        {
+          "background": "#fdfdfc",
+          "h": 5901,
+          "heading": "Main Open Library Gallery",
+          "pad": [
+            16,
+            16,
+            30,
+            16
+          ],
+          "per_row": 1,
+          "tag": "main",
+          "w": 705,
+          "y": 120
+        },
+        {
+          "background": "#a29e8d",
+          "h": 3886,
+          "pad": [
+            30,
+            30,
+            40,
+            30
+          ],
+          "per_row": 2,
+          "tag": "footer",
+          "w": 753,
+          "y": 6102
+        }
+      ],
+      "page_h": 9988,
+      "page_w": 753,
+      "type": {
+        "body": 16,
+        "h1": 24,
+        "h2": 0,
+        "h3": 0
+      },
+      "width": 768
+    },
+    {
+      "blocks": [
+        {
+          "background": "#dc2626",
+          "h": 58,
+          "pad": [
+            0,
+            15,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 360,
+          "y": 30
+        },
+        {
+          "background": "#fdfdfc",
+          "h": 3574,
+          "heading": "Main Open Library Gallery",
+          "pad": [
+            14,
+            16,
+            30,
+            16
+          ],
+          "per_row": 1,
+          "tag": "main",
+          "w": 360,
+          "y": 118
+        },
+        {
+          "background": "#a29e8d",
+          "h": 4334,
+          "pad": [
+            30,
+            30,
+            40,
+            30
+          ],
+          "per_row": 2,
+          "tag": "footer",
+          "w": 390,
+          "y": 3773
+        }
+      ],
+      "page_h": 8107,
+      "page_w": 390,
+      "type": {
+        "body": 16,
+        "h1": 24,
+        "h2": 0,
+        "h3": 0
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "University Open Library"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "Home"
+    },
+    {
+      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "text": "Catalog"
+    },
+    {
+      "href": "http://127.0.0.1:16552/home/servicesandfacilities.html",
+      "text": "Services & Facilities"
+    },
+    {
+      "href": "http://127.0.0.1:16552/home/infografis.html",
+      "text": "Library Guides"
+    },
+    {
+      "href": "http://127.0.0.1:16552/home/gallery.html",
+      "text": "Gallery"
+    },
+    {
+      "href": "http://127.0.0.1:16552/home/gallery.html",
+      "text": "Main Open Library Gallery"
+    },
+    {
+      "href": "http://127.0.0.1:16552/home/gallery.html",
+      "text": "North Campus Gallery"
+    },
+    {
+      "href": "http://127.0.0.1:16552/home/gallery.html",
+      "text": "West Campus Gallery"
+    },
+    {
+      "href": "http://127.0.0.1:16552/home/gallery.html",
+      "text": "Central Campus Gallery"
+    },
+    {
+      "href": "http://127.0.0.1:16552/home/gallery.html",
+      "text": "East Campus Gallery"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "News & Info"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "News & Information"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "Important Information"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "About Us"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "Profile"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "Innovation"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "Achievement"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "Kaleidoscope"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "Sign Up"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "ID"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "EN"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "Home"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "0800-1000-110"
+    },
+    {
+      "href": "mailto:library@example.ac.id",
+      "text": "library@example.ac.id"
+    },
+    {
+      "href": "mailto:bebaspustaka@example.ac.id",
+      "text": "bebaspustaka@example.ac.id"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "Instagram"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "Telegram"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "0800-1000-110"
+    },
+    {
+      "href": "mailto:library@example.ac.id",
+      "text": "library@example.ac.id"
+    },
+    {
+      "href": "mailto:bebaspustaka@example.ac.id",
+      "text": "bebaspustaka@example.ac.id"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "Instagram"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "Telegram"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "0800-1000-110"
+    },
+    {
+      "href": "mailto:library@example.ac.id",
+      "text": "library@example.ac.id"
+    },
+    {
+      "href": "mailto:bebaspustaka@example.ac.id",
+      "text": "bebaspustaka@example.ac.id"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "Instagram"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "Telegram"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "0800-1000-110"
+    },
+    {
+      "href": "mailto:library@example.ac.id",
+      "text": "library@example.ac.id"
+    },
+    {
+      "href": "mailto:bebaspustaka@example.ac.id",
+      "text": "bebaspustaka@example.ac.id"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "Instagram"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "Telegram"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "0800-2000-0294"
+    },
+    {
+      "href": "mailto:librarybarat@example.ac.id",
+      "text": "librarybarat@example.ac.id"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "Instagram"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "0800-2000-0294"
+    },
+    {
+      "href": "mailto:librarybarat@example.ac.id",
+      "text": "librarybarat@example.ac.id"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "Instagram"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "0800-2000-0294"
+    },
+    {
+      "href": "mailto:librarybarat@example.ac.id",
+      "text": "librarybarat@example.ac.id"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "Instagram"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "0800-3000-1393"
+    },
+    {
+      "href": "mailto:library-tengah@example.ac.id",
+      "text": "library-tengah@example.ac.id"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "Instagram"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "0800-4000-2311"
+    },
+    {
+      "href": "mailto:librarytimur@example.ac.id",
+      "text": "librarytimur@example.ac.id"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "Instagram"
+    },
+    {
+      "href": "http://127.0.0.1:16552/",
+      "text": "Pilih Bahasa​▼"
+    }
+  ],
+  "outline": [
+    {
+      "background": "#dc2626",
+      "box": {
+        "h": 60,
+        "w": 1300,
+        "x": 63,
+        "y": 30
+      },
+      "color": "#334155",
+      "depth": 2,
+      "display": "flex",
+      "flex": "row",
+      "font": "16px 400",
+      "tag": "header"
+    },
+    {
+      "box": {
+        "h": 58,
+        "w": 192,
+        "x": 68,
+        "y": 31
+      },
+      "color": "#334155",
+      "depth": 3,
+      "font": "16px 400",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "University Open Library"
+    },
+    {
+      "box": {
+        "h": 38,
+        "w": 38,
+        "x": 83,
+        "y": 41
+      },
+      "color": "#334155",
+      "depth": 5,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 785,
+        "x": 260,
+        "y": 42
+      },
+      "color": "#334155",
+      "depth": 3,
+      "display": "flex",
+      "flex": "row",
+      "font": "16px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 664,
+        "x": 320,
+        "y": 42
+      },
+      "color": "#334155",
+      "depth": 4,
+      "display": "flex",
+      "flex": "row",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 58,
+        "x": 320,
+        "y": 42
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "13px 600",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "Home"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 70,
+        "x": 378,
+        "y": 42
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "13px 600",
+      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "tag": "a",
+      "text": "Catalog"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 144,
+        "x": 449,
+        "y": 42
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "13px 600",
+      "href": "http://127.0.0.1:16552/home/servicesandfacilities.html",
+      "tag": "a",
+      "text": "Services & Facilities"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 110,
+        "x": 592,
+        "y": 42
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "13px 600",
+      "href": "http://127.0.0.1:16552/home/infografis.html",
+      "tag": "a",
+      "text": "Library Guides"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 36,
+        "w": 80,
+        "x": 703,
+        "y": 42
+      },
+      "color": "#dc2626",
+      "depth": 6,
+      "font": "13px 600",
+      "href": "http://127.0.0.1:16552/home/gallery.html",
+      "tag": "a",
+      "text": "Gallery"
+    },
+    {
+      "box": {
+        "h": 9,
+        "w": 9,
+        "x": 763,
+        "y": 56
+      },
+      "color": "#dc2626",
+      "depth": 7,
+      "font": "13px 600",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 110,
+        "x": 782,
+        "y": 42
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "13px 600",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "News & Info"
+    },
+    {
+      "box": {
+        "h": 9,
+        "w": 9,
+        "x": 873,
+        "y": 56
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "13px 600",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 92,
+        "x": 892,
+        "y": 42
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "13px 600",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "About Us"
+    },
+    {
+      "box": {
+        "h": 9,
+        "w": 9,
+        "x": 965,
+        "y": 56
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "13px 600",
+      "tag": "svg"
+    },
+    {
+      "background": "#5cb85c",
+      "box": {
+        "h": 30,
+        "w": 110,
+        "x": 1045,
+        "y": 45
+      },
+      "color": "#ffffff",
+      "depth": 4,
+      "font": "14px 600",
+      "tag": "button",
+      "text": "Login (SSO)"
+    },
+    {
+      "background": "#337ab7",
+      "box": {
+        "h": 30,
+        "w": 82,
+        "x": 1164,
+        "y": 45
+      },
+      "color": "#ffffff",
+      "depth": 4,
+      "font": "14px 600",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "Sign Up"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 23,
+        "w": 29,
+        "x": 1251,
+        "y": 49
+      },
+      "color": "#dc2626",
+      "depth": 5,
+      "font": "13px 700",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "ID"
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 33,
+        "x": 1298,
+        "y": 49
+      },
+      "color": "#ffffff",
+      "depth": 5,
+      "font": "13px 700",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "EN"
+    },
+    {
+      "background": "#fdfdfc",
+      "box": {
+        "h": 7413,
+        "w": 1300,
+        "x": 63,
+        "y": 120
+      },
+      "color": "#334155",
+      "depth": 2,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "main"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 54,
+        "x": 94,
+        "y": 151
+      },
+      "color": "#718096",
+      "depth": 4,
+      "font": "13px 400",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "Home"
+    },
+    {
+      "box": {
+        "h": 13,
+        "w": 13,
+        "x": 94,
+        "y": 154
+      },
+      "color": "#718096",
+      "depth": 5,
+      "font": "13px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 159,
+        "y": 155
+      },
+      "color": "#a0aec0",
+      "depth": 4,
+      "font": "13px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 34,
+        "w": 1238,
+        "x": 94,
+        "y": 195
+      },
+      "color": "#1a202c",
+      "depth": 3,
+      "font": "24px 700",
+      "tag": "h1",
+      "text": "Main Open Library Gallery"
+    },
+    {
+      "box": {
+        "h": 13,
+        "w": 13,
+        "x": 94,
+        "y": 246
+      },
+      "color": "#718096",
+      "depth": 4,
+      "font": "13px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 466,
+        "w": 830,
+        "x": 125,
+        "y": 339
+      },
+      "color": "#334155",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "p"
+    },
+    {
+      "alt": "Foto galeri",
+      "box": {
+        "h": 466,
+        "w": 830,
+        "x": 125,
+        "y": 339
+      },
+      "color": "#334155",
+      "depth": 5,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:16552/assets/gallery/hero.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 1176,
+        "x": 125,
+        "y": 825
+      },
+      "color": "#334155",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "p"
+    },
+    {
+      "box": {
+        "h": 466,
+        "w": 830,
+        "x": 125,
+        "y": 874
+      },
+      "color": "#334155",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "p"
+    },
+    {
+      "alt": "Foto galeri",
+      "box": {
+        "h": 466,
+        "w": 830,
+        "x": 125,
+        "y": 874
+      },
+      "color": "#334155",
+      "depth": 5,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:16552/assets/gallery/intro.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 1176,
+        "x": 125,
+        "y": 1360
+      },
+      "color": "#1f2937",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "p",
+      "text": "Area Baca Perpustakaan"
+    },
+    {
+      "box": {
+        "h": 466,
+        "w": 830,
+        "x": 125,
+        "y": 1408
+      },
+      "color": "#334155",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "p"
+    },
+    {
+      "alt": "Foto galeri",
+      "box": {
+        "h": 466,
+        "w": 830,
+        "x": 125,
+        "y": 1408
+      },
+      "color": "#334155",
+      "depth": 5,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:16552/assets/gallery/a.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 1176,
+        "x": 125,
+        "y": 1894
+      },
+      "color": "#334155",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "p"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 1176,
+        "x": 125,
+        "y": 1933
+      },
+      "color": "#1f2937",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "p",
+      "text": "Area Ruang Diskusi, Open Discussion dan Mini Teater Perpustakaan"
+    },
+    {
+      "box": {
+        "h": 466,
+        "w": 830,
+        "x": 125,
+        "y": 1982
+      },
+      "color": "#334155",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "p"
+    },
+    {
+      "alt": "Foto galeri",
+      "box": {
+        "h": 466,
+        "w": 830,
+        "x": 125,
+        "y": 1982
+      },
+      "color": "#334155",
+      "depth": 5,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:16552/assets/gallery/b.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 1176,
+        "x": 125,
+        "y": 2468
+      },
+      "color": "#334155",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "p"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 1176,
+        "x": 125,
+        "y": 2507
+      },
+      "color": "#1f2937",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "p",
+      "text": "Literasi Cafe"
+    },
+    {
+      "box": {
+        "h": 466,
+        "w": 830,
+        "x": 125,
+        "y": 2556
+      },
+      "color": "#334155",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "p"
+    },
+    {
+      "alt": "Foto galeri",
+      "box": {
+        "h": 466,
+        "w": 830,
+        "x": 125,
+        "y": 2556
+      },
+      "color": "#334155",
+      "depth": 5,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:16552/assets/gallery/c.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 1176,
+        "x": 125,
+        "y": 3042
+      },
+      "color": "#334155",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "p"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 1176,
+        "x": 125,
+        "y": 3080
+      },
+      "color": "#1f2937",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "p",
+      "text": "Open Library One Stop Services"
+    },
+    {
+      "box": {
+        "h": 466,
+        "w": 830,
+        "x": 125,
+        "y": 3129
+      },
+      "color": "#334155",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "p"
+    },
+    {
+      "alt": "Foto galeri",
+      "box": {
+        "h": 466,
+        "w": 830,
+        "x": 125,
+        "y": 3129
+      },
+      "color": "#334155",
+      "depth": 5,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:16552/assets/gallery/d.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 1176,
+        "x": 125,
+        "y": 3615
+      },
+      "color": "#334155",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "p"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 1176,
+        "x": 125,
+        "y": 3654
+      },
+      "color": "#1f2937",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "p",
+      "text": "Kegiatan Launching University Press Bookstore"
+    },
+    {
+      "box": {
+        "h": 466,
+        "w": 830,
+        "x": 125,
+        "y": 3703
+      },
+      "color": "#334155",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "p"
+    },
+    {
+      "alt": "Foto galeri",
+      "box": {
+        "h": 466,
+        "w": 830,
+        "x": 125,
+        "y": 3703
+      },
+      "color": "#334155",
+      "depth": 5,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:16552/assets/gallery/e.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 1176,
+        "x": 125,
+        "y": 4189
+      },
+      "color": "#334155",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "p"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 1176,
+        "x": 125,
+        "y": 4227
+      },
+      "color": "#1f2937",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "p",
+      "text": "Area/Koleksi Corner Ekonomi dan Corner Integritas"
+    },
+    {
+      "box": {
+        "h": 466,
+        "w": 830,
+        "x": 125,
+        "y": 4276
+      },
+      "color": "#334155",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "p"
+    },
+    {
+      "alt": "Foto galeri",
+      "box": {
+        "h": 466,
+        "w": 830,
+        "x": 125,
+        "y": 4276
+      },
+      "color": "#334155",
+      "depth": 5,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:16552/assets/gallery/f.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 1176,
+        "x": 125,
+        "y": 4762
+      },
+      "color": "#334155",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "p"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 1176,
+        "x": 125,
+        "y": 4801
+      },
+      "color": "#1f2937",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "p",
+      "text": "Kegiatan 1 Dekade University Literacy Event"
+    },
+    {
+      "box": {
+        "h": 466,
+        "w": 830,
+        "x": 125,
+        "y": 4850
+      },
+      "color": "#334155",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "p"
+    },
+    {
+      "alt": "Foto galeri",
+      "box": {
+        "h": 466,
+        "w": 830,
+        "x": 125,
+        "y": 4850
+      },
+      "color": "#334155",
+      "depth": 5,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:16552/assets/gallery/g.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 1176,
+        "x": 125,
+        "y": 5336
+      },
+      "color": "#334155",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "p"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 1176,
+        "x": 125,
+        "y": 5375
+      },
+      "color": "#1f2937",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "p",
+      "text": "Kegiatan Kelas Literasi dan User Education Tahun 2023"
+    },
+    {
+      "box": {
+        "h": 466,
+        "w": 830,
+        "x": 125,
+        "y": 5423
+      },
+      "color": "#334155",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "p"
+    },
+    {
+      "alt": "Foto galeri",
+      "box": {
+        "h": 466,
+        "w": 830,
+        "x": 125,
+        "y": 5423
+      },
+      "color": "#334155",
+      "depth": 5,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:16552/assets/gallery/h.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 1176,
+        "x": 125,
+        "y": 5909
+      },
+      "color": "#334155",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "p"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 1176,
+        "x": 125,
+        "y": 5948
+      },
+      "color": "#1f2937",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "p",
+      "text": "Prestasi dan Penghargaan Pustakawan dan Perpustakaan Tahun 2023"
+    },
+    {
+      "box": {
+        "h": 466,
+        "w": 830,
+        "x": 125,
+        "y": 5997
+      },
+      "color": "#334155",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "p"
+    },
+    {
+      "alt": "Foto galeri",
+      "box": {
+        "h": 466,
+        "w": 830,
+        "x": 125,
+        "y": 5997
+      },
+      "color": "#334155",
+      "depth": 5,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:16552/assets/gallery/i.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 466,
+        "w": 830,
+        "x": 125,
+        "y": 6483
+      },
+      "color": "#334155",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "p"
+    },
+    {
+      "alt": "Foto galeri",
+      "box": {
+        "h": 466,
+        "w": 830,
+        "x": 125,
+        "y": 6483
+      },
+      "color": "#334155",
+      "depth": 5,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:16552/assets/gallery/trophy.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 466,
+        "w": 830,
+        "x": 125,
+        "y": 6969
+      },
+      "color": "#334155",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "p"
+    },
+    {
+      "alt": "Foto galeri",
+      "box": {
+        "h": 466,
+        "w": 830,
+        "x": 125,
+        "y": 6969
+      },
+      "color": "#334155",
+      "depth": 5,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:16552/assets/gallery/cert.svg",
+      "tag": "img"
+    },
+    {
+      "background": "#a29e8d",
+      "box": {
+        "h": 1704,
+        "w": 1425,
+        "x": 0,
+        "y": 7614
+      },
+      "color": "#334155",
+      "depth": 2,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "footer"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 1335,
+        "x": 45,
+        "y": 7673
+      },
+      "color": "#ffffff",
+      "depth": 4,
+      "font": "20px 800",
+      "tag": "h4",
+      "text": "LIBRARY LOCATIONS"
+    },
+    {
+      "box": {
+        "h": 91,
+        "w": 261,
+        "x": 70,
+        "y": 7897
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "display": "block",
+      "font": "13px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 17,
+        "x": 70,
+        "y": 7901
+      },
+      "color": "#25d366",
+      "depth": 8,
+      "font": "13px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 87,
+        "x": 99,
+        "y": 7897
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "13px 400",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "0800-1000-110"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 70,
+        "y": 7937
+      },
+      "color": "#dc2626",
+      "depth": 8,
+      "font": "13px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 126,
+        "x": 98,
+        "y": 7934
+      },
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "13px 400",
+      "href": "mailto:library@example.ac.id",
+      "tag": "a",
+      "text": "library@example.ac.id"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 168,
+        "x": 98,
+        "y": 7959
+      },
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "13px 400",
+      "href": "mailto:bebaspustaka@example.ac.id",
+      "tag": "a",
+      "text": "bebaspustaka@example.ac.id"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 127,
+        "x": 70,
+        "y": 8074
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "12px 600",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "Instagram"
+    },
+    {
+      "box": {
+        "h": 13,
+        "w": 13,
+        "x": 96,
+        "y": 8085
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "12px 600",
+      "tag": "svg"
+    },
+    {
+      "background": "#24a1de1a",
+      "box": {
+        "h": 35,
+        "w": 127,
+        "x": 205,
+        "y": 8074
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "12px 600",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "Telegram"
+    },
+    {
+      "box": {
+        "h": 13,
+        "w": 13,
+        "x": 233,
+        "y": 8085
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "12px 600",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 91,
+        "w": 261,
+        "x": 411,
+        "y": 7897
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "display": "block",
+      "font": "13px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 17,
+        "x": 411,
+        "y": 7901
+      },
+      "color": "#25d366",
+      "depth": 8,
+      "font": "13px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 87,
+        "x": 440,
+        "y": 7897
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "13px 400",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "0800-1000-110"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 411,
+        "y": 7937
+      },
+      "color": "#dc2626",
+      "depth": 8,
+      "font": "13px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 126,
+        "x": 439,
+        "y": 7934
+      },
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "13px 400",
+      "href": "mailto:library@example.ac.id",
+      "tag": "a",
+      "text": "library@example.ac.id"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 168,
+        "x": 439,
+        "y": 7959
+      },
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "13px 400",
+      "href": "mailto:bebaspustaka@example.ac.id",
+      "tag": "a",
+      "text": "bebaspustaka@example.ac.id"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 127,
+        "x": 411,
+        "y": 8074
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "12px 600",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "Instagram"
+    },
+    {
+      "box": {
+        "h": 13,
+        "w": 13,
+        "x": 438,
+        "y": 8085
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "12px 600",
+      "tag": "svg"
+    },
+    {
+      "background": "#24a1de1a",
+      "box": {
+        "h": 35,
+        "w": 127,
+        "x": 546,
+        "y": 8074
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "12px 600",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "Telegram"
+    },
+    {
+      "box": {
+        "h": 13,
+        "w": 13,
+        "x": 575,
+        "y": 8085
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "12px 600",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 91,
+        "w": 261,
+        "x": 753,
+        "y": 7897
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "display": "block",
+      "font": "13px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 17,
+        "x": 753,
+        "y": 7901
+      },
+      "color": "#25d366",
+      "depth": 8,
+      "font": "13px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 87,
+        "x": 782,
+        "y": 7897
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "13px 400",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "0800-1000-110"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 753,
+        "y": 7937
+      },
+      "color": "#dc2626",
+      "depth": 8,
+      "font": "13px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 126,
+        "x": 781,
+        "y": 7934
+      },
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "13px 400",
+      "href": "mailto:library@example.ac.id",
+      "tag": "a",
+      "text": "library@example.ac.id"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 168,
+        "x": 781,
+        "y": 7959
+      },
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "13px 400",
+      "href": "mailto:bebaspustaka@example.ac.id",
+      "tag": "a",
+      "text": "bebaspustaka@example.ac.id"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 127,
+        "x": 753,
+        "y": 8074
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "12px 600",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "Instagram"
+    },
+    {
+      "box": {
+        "h": 13,
+        "w": 13,
+        "x": 779,
+        "y": 8085
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "12px 600",
+      "tag": "svg"
+    },
+    {
+      "background": "#24a1de1a",
+      "box": {
+        "h": 35,
+        "w": 127,
+        "x": 887,
+        "y": 8074
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "12px 600",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "Telegram"
+    },
+    {
+      "box": {
+        "h": 13,
+        "w": 13,
+        "x": 916,
+        "y": 8085
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "12px 600",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 91,
+        "w": 261,
+        "x": 1094,
+        "y": 7897
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "display": "block",
+      "font": "13px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 17,
+        "x": 1094,
+        "y": 7901
+      },
+      "color": "#25d366",
+      "depth": 8,
+      "font": "13px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 87,
+        "x": 1123,
+        "y": 7897
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "13px 400",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "0800-1000-110"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1094,
+        "y": 7937
+      },
+      "color": "#dc2626",
+      "depth": 8,
+      "font": "13px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 126,
+        "x": 1122,
+        "y": 7934
+      },
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "13px 400",
+      "href": "mailto:library@example.ac.id",
+      "tag": "a",
+      "text": "library@example.ac.id"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 168,
+        "x": 1122,
+        "y": 7959
+      },
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "13px 400",
+      "href": "mailto:bebaspustaka@example.ac.id",
+      "tag": "a",
+      "text": "bebaspustaka@example.ac.id"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 127,
+        "x": 1094,
+        "y": 8074
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "12px 600",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "Instagram"
+    },
+    {
+      "box": {
+        "h": 13,
+        "w": 13,
+        "x": 1120,
+        "y": 8085
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "12px 600",
+      "tag": "svg"
+    },
+    {
+      "background": "#24a1de1a",
+      "box": {
+        "h": 35,
+        "w": 127,
+        "x": 1228,
+        "y": 8074
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "12px 600",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "Telegram"
+    },
+    {
+      "box": {
+        "h": 13,
+        "w": 13,
+        "x": 1257,
+        "y": 8085
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "12px 600",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 99,
+        "w": 261,
+        "x": 70,
+        "y": 8387
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "display": "block",
+      "font": "13px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 17,
+        "x": 70,
+        "y": 8391
+      },
+      "color": "#25d366",
+      "depth": 8,
+      "font": "13px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 95,
+        "x": 99,
+        "y": 8387
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "13px 400",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "0800-2000-0294"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 70,
+        "y": 8424
+      },
+      "color": "#dc2626",
+      "depth": 8,
+      "font": "13px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 70,
+        "y": 8460
+      },
+      "color": "#dc2626",
+      "depth": 8,
+      "font": "13px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 155,
+        "x": 98,
+        "y": 8457
+      },
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "13px 400",
+      "href": "mailto:librarybarat@example.ac.id",
+      "tag": "a",
+      "text": "librarybarat@example.ac.id"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 261,
+        "x": 70,
+        "y": 8557
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "12px 600",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "Instagram"
+    },
+    {
+      "box": {
+        "h": 13,
+        "w": 13,
+        "x": 164,
+        "y": 8568
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "12px 600",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 99,
+        "w": 261,
+        "x": 411,
+        "y": 8321
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "display": "block",
+      "font": "13px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 17,
+        "x": 411,
+        "y": 8325
+      },
+      "color": "#25d366",
+      "depth": 8,
+      "font": "13px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 95,
+        "x": 440,
+        "y": 8321
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "13px 400",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "0800-2000-0294"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 411,
+        "y": 8358
+      },
+      "color": "#dc2626",
+      "depth": 8,
+      "font": "13px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 411,
+        "y": 8394
+      },
+      "color": "#dc2626",
+      "depth": 8,
+      "font": "13px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 155,
+        "x": 439,
+        "y": 8391
+      },
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "13px 400",
+      "href": "mailto:librarybarat@example.ac.id",
+      "tag": "a",
+      "text": "librarybarat@example.ac.id"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 261,
+        "x": 411,
+        "y": 8557
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "12px 600",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "Instagram"
+    },
+    {
+      "box": {
+        "h": 13,
+        "w": 13,
+        "x": 505,
+        "y": 8568
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "12px 600",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 99,
+        "w": 261,
+        "x": 753,
+        "y": 8345
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "display": "block",
+      "font": "13px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 17,
+        "x": 753,
+        "y": 8349
+      },
+      "color": "#25d366",
+      "depth": 8,
+      "font": "13px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 95,
+        "x": 782,
+        "y": 8345
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "13px 400",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "0800-2000-0294"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 753,
+        "y": 8382
+      },
+      "color": "#dc2626",
+      "depth": 8,
+      "font": "13px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 753,
+        "y": 8418
+      },
+      "color": "#dc2626",
+      "depth": 8,
+      "font": "13px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 155,
+        "x": 781,
+        "y": 8415
+      },
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "13px 400",
+      "href": "mailto:librarybarat@example.ac.id",
+      "tag": "a",
+      "text": "librarybarat@example.ac.id"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 261,
+        "x": 753,
+        "y": 8557
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "12px 600",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "Instagram"
+    },
+    {
+      "box": {
+        "h": 13,
+        "w": 13,
+        "x": 846,
+        "y": 8568
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "12px 600",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 66,
+        "w": 261,
+        "x": 1094,
+        "y": 8303
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "display": "block",
+      "font": "13px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 17,
+        "x": 1094,
+        "y": 8307
+      },
+      "color": "#25d366",
+      "depth": 8,
+      "font": "13px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 95,
+        "x": 1123,
+        "y": 8303
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "13px 400",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "0800-3000-1393"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1094,
+        "y": 8343
+      },
+      "color": "#dc2626",
+      "depth": 8,
+      "font": "13px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 171,
+        "x": 1122,
+        "y": 8340
+      },
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "13px 400",
+      "href": "mailto:library-tengah@example.ac.id",
+      "tag": "a",
+      "text": "library-tengah@example.ac.id"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 261,
+        "x": 1094,
+        "y": 8557
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "12px 600",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "Instagram"
+    },
+    {
+      "box": {
+        "h": 13,
+        "w": 13,
+        "x": 1187,
+        "y": 8568
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "12px 600",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 66,
+        "w": 261,
+        "x": 70,
+        "y": 8783
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "display": "block",
+      "font": "13px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 17,
+        "x": 70,
+        "y": 8787
+      },
+      "color": "#25d366",
+      "depth": 8,
+      "font": "13px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 95,
+        "x": 99,
+        "y": 8783
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "13px 400",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "0800-4000-2311"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 70,
+        "y": 8823
+      },
+      "color": "#dc2626",
+      "depth": 8,
+      "font": "13px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 156,
+        "x": 98,
+        "y": 8820
+      },
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "13px 400",
+      "href": "mailto:librarytimur@example.ac.id",
+      "tag": "a",
+      "text": "librarytimur@example.ac.id"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 261,
+        "x": 70,
+        "y": 8920
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "12px 600",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "Instagram"
+    },
+    {
+      "box": {
+        "h": 13,
+        "w": 13,
+        "x": 164,
+        "y": 8931
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "12px 600",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 50,
+        "w": 50,
+        "x": 701,
+        "y": 9073
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 1335,
+        "x": 45,
+        "y": 9153
+      },
+      "color": "#ffffff",
+      "depth": 5,
+      "font": "18px 700",
+      "tag": "h4",
+      "text": "University Open Library"
+    },
+    {
+      "box": {
+        "h": 31,
+        "w": 1365,
+        "x": 30,
+        "y": 9247
+      },
+      "color": "#334155",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "cc BY NC"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 26,
+        "w": 26,
+        "x": 1347,
+        "y": 540
+      },
+      "color": "#dc2626",
+      "depth": 3,
+      "font": "13.3333px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 1354,
+        "y": 547
+      },
+      "color": "#dc2626",
+      "depth": 4,
+      "font": "13.3333px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#0b51c5",
+      "box": {
+        "h": 40,
+        "w": 40,
+        "x": 1340,
+        "y": 574
+      },
+      "color": "#ffffff",
+      "depth": 3,
+      "font": "13.3333px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 22,
+        "x": 1349,
+        "y": 583
+      },
+      "color": "#ffffff",
+      "depth": 4,
+      "font": "13.3333px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#005921",
+      "box": {
+        "h": 40,
+        "w": 40,
+        "x": 1340,
+        "y": 657
+      },
+      "color": "#ffffff",
+      "depth": 3,
+      "font": "13.3333px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 22,
+        "x": 1349,
+        "y": 666
+      },
+      "color": "#ffffff",
+      "depth": 4,
+      "font": "13.3333px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 87,
+        "x": -9999,
+        "y": 9318
+      },
+      "color": "#000000",
+      "depth": 3,
+      "font": "13.3333px 400",
+      "href": "http://127.0.0.1:16552/",
+      "tag": "a",
+      "text": "Pilih Bahasa​▼"
+    }
+  ],
+  "page": {
+    "h": 9318,
+    "w": 1425
+  },
+  "text": "University Open Library Home Catalog Services & Facilities Library Guides Gallery News & Info About Us Login (SSO) Sign Up ID | EN Home Main Open Library Gallery Main Open Library Gallery Dilihat 8.851 kali Area Baca Perpustakaan Area Ruang Diskusi, Open Discussion dan Mini Teater Perpustakaan Literasi Cafe Open Library One Stop Services Kegiatan Launching University Press Bookstore Area/Koleksi Corner Ekonomi dan Corner Integritas Kegiatan 1 Dekade University Literacy Event Kegiatan Kelas Literasi dan User Education Tahun 2023 Prestasi dan Penghargaan Pustakawan dan Perpustakaan Tahun 2023 LIBRARY LOCATIONS Kampus Utara - Gedung Pustaka Lantai 5 Jl. Contoh Raya No. 1 - Ters. Kota Kota Contoh 40257 Indonesia 0800-1000-110 library@example.ac.id bebaspustaka@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 19:30 Saturday 08:00 - 13:00 Instagram Telegram Kampus Utara - Gedung Fakultas Kesehatan Lantai 3 Jl. Contoh Raya No. 1 - Ters. Kota Kota Contoh 40257 Indonesia 0800-1000-110 library@example.ac.id bebaspustaka@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Telegram Kampus Utara - Gedung Teknik Lantai 1 Jl. Contoh Raya No. 1 - Ters. Kota Kota Contoh 40257 Indonesia 0800-1000-110 library@example.ac.id bebaspustaka@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Telegram Kampus Utara - Kampus Bukit Hijau Jl. Bukit Hijau No. 1 Kota Contoh Indonesia 0800-1000-110 library@example.ac.id bebaspustaka@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Telegram Kampus Barat - Gedung Stasiun Riset Jl. Contoh Barat KM. 13, Kelurahan Contoh Timur, Kecamatan Contoh, RT.6/RW.4, Kelurahan Sampel Kali, RT.1/RW.4, Kelurahan Sampel Kali, Kota, Kecamatan Contoh, Kota Contoh Barat, Daerah Contoh Ibukota 11730 0800-2000-0294 (021)-000-1697 librarybarat@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Kampus Barat - Kampus Melati Jalan Melati Raya Nomor 2A, RT 010, RW 006, Kelurahan Contoh, Kecamatan Sampel, Kota Contoh Selatan, Provinsi Contoh 0800-2000-0294 (021)-000-1697 librarybarat@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Kampus Barat - Kampus Kenanga Jalan Kenanga Barat No.50, RT.1/RW.1, Ps. Sampel, Kecamatan Contoh, Kota Contoh Selatan, Provinsi Contoh 12970 0800-2000-0294 (021)-000-1697 librarybarat@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Kampus Tengah - Gedung Rektorat Lantai 1 Jl. Pahlawan No. 128 Kota Tengah 0800-3000-1393 library-tengah@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Kampus Timur Jl. Contoh No.156, Kelurahan Sampel, Kec. Contoh, Kota Timur, Provinsi Contoh 60231 0800-4000-2311 librarytimur@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram U University Campus University Open Library University Open Library NPP : 0000000D0000000 cc BY NC Aksesibilitas Bantuan Pilih Bahasa​▼",
+  "title": "Gallery - Open Library",
+  "url": "http://127.0.0.1:16552/home/gallery.html",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}

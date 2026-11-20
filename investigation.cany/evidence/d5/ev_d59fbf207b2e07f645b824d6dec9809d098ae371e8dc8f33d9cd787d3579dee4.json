@@ -1,0 +1,508 @@
+{
+  "id": "ev_d59fbf207b2e07f645b824d6dec9809d098ae371e8dc8f33d9cd787d3579dee4",
+  "subject": {
+    "kind": "website",
+    "name": "http://127.0.0.1:2459/home/catalog.html"
+  },
+  "operation": "web_site_capture",
+  "params": {
+    "include_html": false,
+    "max_height": 12000,
+    "noise_pass": false,
+    "visitor_view": true,
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  "result": {
+    "counts": {
+      "forms": 2,
+      "headings": 13,
+      "images": 0,
+      "links": 97,
+      "outline": 308
+    },
+    "design": {
+      "backgrounds": [
+        {
+          "count": 76,
+          "value": "#ffffff"
+        },
+        {
+          "count": 27,
+          "value": "#facc15"
+        },
+        {
+          "count": 11,
+          "value": "#f1f5f9"
+        },
+        {
+          "count": 10,
+          "value": "#dc2626"
+        },
+        {
+          "count": 10,
+          "value": "#f8fafc"
+        },
+        {
+          "count": 9,
+          "value": "#0d9488"
+        },
+        {
+          "count": 9,
+          "value": "#212121"
+        },
+        {
+          "count": 6,
+          "value": "#0b0d12"
+        },
+        {
+          "count": 5,
+          "value": "#fffdf5"
+        },
+        {
+          "count": 4,
+          "value": "#337ab7"
+        },
+        {
+          "count": 4,
+          "value": "#24a1de1a"
+        },
+        {
+          "count": 3,
+          "value": "#aab2ab"
+        },
+        {
+          "count": 2,
+          "value": "#5cb85c"
+        },
+        {
+          "count": 1,
+          "value": "#e2dcc5"
+        },
+        {
+          "count": 1,
+          "value": "#fdfdfc"
+        },
+        {
+          "count": 1,
+          "value": "#a29e8d"
+        }
+      ],
+      "font_sizes": [
+        {
+          "count": 77,
+          "value": "13px"
+        },
+        {
+          "count": 60,
+          "value": "12px"
+        },
+        {
+          "count": 37,
+          "value": "14px"
+        },
+        {
+          "count": 21,
+          "value": "10px"
+        },
+        {
+          "count": 20,
+          "value": "9.5px"
+        },
+        {
+          "count": 19,
+          "value": "16px"
+        },
+        {
+          "count": 18,
+          "value": "11px"
+        },
+        {
+          "count": 11,
+          "value": "17px"
+        },
+        {
+          "count": 9,
+          "value": "5px"
+        },
+        {
+          "count": 5,
+          "value": "15px"
+        },
+        {
+          "count": 3,
+          "value": "24px"
+        },
+        {
+          "count": 2,
+          "value": "13.5px"
+        },
+        {
+          "count": 2,
+          "value": "22px"
+        },
+        {
+          "count": 2,
+          "value": "9px"
+        },
+        {
+          "count": 1,
+          "value": "20px"
+        },
+        {
+          "count": 1,
+          "value": "18px"
+        }
+      ],
+      "font_weights": [
+        {
+          "count": 136,
+          "value": "400"
+        },
+        {
+          "count": 89,
+          "value": "700"
+        },
+        {
+          "count": 35,
+          "value": "600"
+        },
+        {
+          "count": 25,
+          "value": "800"
+        },
+        {
+          "count": 2,
+          "value": "500"
+        },
+        {
+          "count": 1,
+          "value": "900"
+        }
+      ],
+      "fonts": [
+        {
+          "count": 196,
+          "value": "\"Plus Jakarta Sans\", sans-serif"
+        },
+        {
+          "count": 88,
+          "value": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif"
+        },
+        {
+          "count": 3,
+          "value": "Arial, sans-serif"
+        },
+        {
+          "count": 1,
+          "value": "Georgia, serif"
+        }
+      ],
+      "max_widths": [],
+      "radii": [
+        {
+          "count": 31,
+          "value": "6px"
+        },
+        {
+          "count": 31,
+          "value": "50%"
+        },
+        {
+          "count": 18,
+          "value": "12px"
+        },
+        {
+          "count": 12,
+          "value": "8px"
+        },
+        {
+          "count": 10,
+          "value": "16px"
+        },
+        {
+          "count": 10,
+          "value": "4px"
+        },
+        {
+          "count": 10,
+          "value": "10px"
+        },
+        {
+          "count": 9,
+          "value": "0px 0px 100%"
+        },
+        {
+          "count": 6,
+          "value": "40% 40% 10% 10%"
+        },
+        {
+          "count": 5,
+          "value": "50px"
+        }
+      ],
+      "shadows": [
+        {
+          "count": 14,
+          "value": "rgba(0, 0, 0, 0.04) 0px 4px 20px 0px"
+        },
+        {
+          "count": 10,
+          "value": "rgba(0, 0, 0, 0.1) 0px 2px 6px 0px"
+        },
+        {
+          "count": 5,
+          "value": "rgba(0, 0, 0, 0.02) 0px 1px 4px 0px"
+        },
+        {
+          "count": 2,
+          "value": "rgba(0, 0, 0, 0.2) 0px 2px 5px 0px"
+        },
+        {
+          "count": 1,
+          "value": "rgba(0, 0, 0, 0.12) 0px 4px 12px 0px"
+        },
+        {
+          "count": 1,
+          "value": "rgba(0, 0, 0, 0.02) 0px 2px 6px 0px"
+        }
+      ],
+      "spacing": [
+        {
+          "count": 162,
+          "value": "8px"
+        },
+        {
+          "count": 120,
+          "value": "6px"
+        },
+        {
+          "count": 93,
+          "value": "12px"
+        },
+        {
+          "count": 74,
+          "value": "20px"
+        },
+        {
+          "count": 59,
+          "value": "4px"
+        },
+        {
+          "count": 41,
+          "value": "5px"
+        },
+        {
+          "count": 38,
+          "value": "16px"
+        },
+        {
+          "count": 38,
+          "value": "24px"
+        },
+        {
+          "count": 36,
+          "value": "3px"
+        },
+        {
+          "count": 30,
+          "value": "2px"
+        },
+        {
+          "count": 29,
+          "value": "10px"
+        },
+        {
+          "count": 29,
+          "value": "18px"
+        },
+        {
+          "count": 28,
+          "value": "15px"
+        },
+        {
+          "count": 26,
+          "value": "1px"
+        },
+        {
+          "count": 21,
+          "value": "14px"
+        },
+        {
+          "count": 13,
+          "value": "32px"
+        },
+        {
+          "count": 12,
+          "value": "9px"
+        },
+        {
+          "count": 11,
+          "value": "30px"
+        },
+        {
+          "count": 9,
+          "value": "13.0781px"
+        },
+        {
+          "count": 9,
+          "value": "23.9688px"
+        },
+        {
+          "count": 9,
+          "value": "5.4375px"
+        },
+        {
+          "count": 9,
+          "value": "7px"
+        },
+        {
+          "count": 5,
+          "value": "31px"
+        },
+        {
+          "count": 4,
+          "value": "25px"
+        }
+      ],
+      "text_colors": [
+        {
+          "count": 77,
+          "value": "#ffffff"
+        },
+        {
+          "count": 39,
+          "value": "#334155"
+        },
+        {
+          "count": 30,
+          "value": "#4a5568"
+        },
+        {
+          "count": 21,
+          "value": "#2d3748"
+        },
+        {
+          "count": 18,
+          "value": "#1a202c"
+        },
+        {
+          "count": 12,
+          "value": "#337ab7"
+        },
+        {
+          "count": 11,
+          "value": "#dc2626"
+        },
+        {
+          "count": 11,
+          "value": "#718096"
+        },
+        {
+          "count": 11,
+          "value": "#475569"
+        },
+        {
+          "count": 10,
+          "value": "#94a3b8"
+        },
+        {
+          "count": 10,
+          "value": "#888888"
+        },
+        {
+          "count": 10,
+          "value": "#aaaaaa"
+        },
+        {
+          "count": 9,
+          "value": "#999999"
+        },
+        {
+          "count": 5,
+          "value": "#1e293b"
+        },
+        {
+          "count": 5,
+          "value": "#9c4221"
+        },
+        {
+          "count": 3,
+          "value": "#e5e7eb"
+        }
+      ]
+    },
+    "files": [
+      "README.md",
+      "capture.json"
+    ],
+    "html_bytes": 0,
+    "output_directory": "C:\\Users\\ASUS\\Documents\\Craft Anything\\openlibrary-telkomuniversity-ac-id\\checks\\round-0\\routes/home-catalog-html",
+    "screenshots": [
+      {
+        "css_width": 1440,
+        "cut": false,
+        "file": "screenshot-1440.png",
+        "height": 4614,
+        "sha256": "0a340dc708e073aaa584c087d58fc0a6df03ae50c5c6ba7a08c03686c878c559",
+        "width": 1440
+      },
+      {
+        "css_width": 768,
+        "cut": false,
+        "file": "screenshot-768.png",
+        "height": 9466,
+        "sha256": "3ff31bd4a13549bd1b9fef447d5b5e736f00c93c4dc93c42f0e7f772b3b96cd9",
+        "width": 768
+      },
+      {
+        "css_width": 390,
+        "cut": true,
+        "file": "screenshot-390.png",
+        "height": 12000,
+        "sha256": "c6e8973288b159f05b2a04b5c65bfd6bfddef93abe946245b3bb52f20c916bea",
+        "width": 390
+      }
+    ],
+    "title": "Catalog - Open Library",
+    "url": "http://127.0.0.1:2459/home/catalog.html"
+  },
+  "summary": "Captured http://127.0.0.1:2459/home/catalog.html: 3 screenshot(s), 308 outline items, 13 headings, 0 images, 97 links, 2 forms → C:\\Users\\ASUS\\Documents\\Craft Anything\\openlibrary-telkomuniversity-ac-id\\checks\\round-0\\routes/home-catalog-html.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": true,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "one_state",
+      "message": "One state of the page: menus, dialogs and content behind interactions are not opened."
+    },
+    {
+      "code": "visitor_view",
+      "message": "Clean room: only what a visitor sees was kept (screenshots, visible text, measured layout and styles); not the page's HTML, CSS rules, scripts, requests or errors."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:2459/home/catalog.html"
+    },
+    {
+      "kind": "path",
+      "value": "C:\\Users\\ASUS\\Documents\\Craft Anything\\openlibrary-telkomuniversity-ac-id\\checks\\round-0\\routes/home-catalog-html"
+    }
+  ],
+  "links": []
+}

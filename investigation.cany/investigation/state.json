@@ -1,0 +1,47 @@
+{
+  "revision": 8,
+  "brief": {
+    "question": "Rebuild the Telkom University Open Library website (home, catalog, services & facilities, library guides, gallery) as a static site matching the captured look, with dummy data for journals and content.",
+    "purpose": "Visual/behavioural recreation for the person, using placeholders for logos/photos and dummy content.",
+    "targets": [
+      "https://openlibrary.telkomuniversity.ac.id/",
+      "/home/catalog.html",
+      "/home/servicesandfacilities.html",
+      "/home/infografis.html",
+      "/home/gallery.html"
+    ],
+    "constraints": [
+      "Clean room: only capture/ evidence",
+      "Change files only in app/",
+      "No dev servers"
+    ],
+    "done_when": "npm run build produces static pages at all 5 paths and rebuild_check differences are addressed."
+  },
+  "plan": [
+    {
+      "title": "Study the captured pages",
+      "status": "done"
+    },
+    {
+      "title": "Build the shared header, footer and styles",
+      "status": "done"
+    },
+    {
+      "title": "Build the home page",
+      "status": "done"
+    },
+    {
+      "title": "Build catalog, services, guides and gallery pages",
+      "status": "done"
+    },
+    {
+      "title": "Compare with the original and fix differences",
+      "status": "done",
+      "why": "79% alike overall; remaining gap is mostly placeholder photos/logos/dummy text"
+    }
+  ],
+  "hypotheses": [],
+  "findings": [],
+  "handoff": "Round 3 done, 79% overall. This round cleared the checker's notes on colours, text sizes, unnamed controls and missing lists. The slide dots are now numbered lists with labels; footer addresses and the registration number are now plain blocks (div) instead of paragraphs; footer cards use #ffffff08 and the hours labels #e0e0e0; the author line and info strip use #64748b; there is a hidden \"Pilih Bahasa\" language link at 13.3333px; desktop-only footer card padding is 25/24/26. Desktop home is now 89%. Remaining gaps: dummy words (by request), placeholder picture detail, the gallery at 768 (58%, cause unclear; the original page is wider than the screen there), and the phone home page at 74%.",
+  "updated": "2026-11-20T14:12:31Z"
+}

@@ -1,0 +1,3 @@
+# Handoff
+
+Round 3 done, 79% overall. This round cleared the checker's notes on colours, text sizes, unnamed controls and missing lists. The slide dots are now numbered lists with labels; footer addresses and the registration number are now plain blocks (div) instead of paragraphs; footer cards use #ffffff08 and the hours labels #e0e0e0; the author line and info strip use #64748b; there is a hidden "Pilih Bahasa" language link at 13.3333px; desktop-only footer card padding is 25/24/26. Desktop home is now 89%. Remaining gaps: dummy words (by request), placeholder picture detail, the gallery at 768 (58%, cause unclear; the original page is wider than the screen there), and the phone home page at 74%.

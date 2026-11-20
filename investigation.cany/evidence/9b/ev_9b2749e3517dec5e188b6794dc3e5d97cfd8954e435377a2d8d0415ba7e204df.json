@@ -1,0 +1,54 @@
+{
+  "id": "ev_9b2749e3517dec5e188b6794dc3e5d97cfd8954e435377a2d8d0415ba7e204df",
+  "subject": {
+    "kind": "website",
+    "name": "https://openlibrary.telkomuniversity.ac.id/"
+  },
+  "operation": "web_page_states_capture",
+  "params": {
+    "max_states": 4,
+    "width": 1440
+  },
+  "result": {
+    "folder": "C:\\Users\\ASUS\\Documents\\Craft Anything\\openlibrary-telkomuniversity-ac-id\\capture\\states",
+    "found": 1,
+    "states": [
+      {
+        "changed": [
+          "address changed"
+        ],
+        "index": 0,
+        "kind": "menu",
+        "label": "Pilih Bahasa​▼"
+      }
+    ],
+    "url": "https://openlibrary.telkomuniversity.ac.id/"
+  },
+  "summary": "Opened 1 of 1 control(s) on https://openlibrary.telkomuniversity.ac.id/; 0 pictured in C:\\Users\\ASUS\\Documents\\Craft Anything\\openlibrary-telkomuniversity-ac-id\\capture\\states.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": true,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "first_controls",
+      "message": "Only the first controls found are opened, one at a time; menus inside menus and hover-only menus are not."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://openlibrary.telkomuniversity.ac.id/"
+    }
+  ],
+  "links": []
+}

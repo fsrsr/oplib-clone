@@ -1,0 +1,494 @@
+{
+  "id": "ev_82f537bd160fe5abc2bee9d712122a514d6dd2043588d03b68c06dd37abf1abe",
+  "subject": {
+    "kind": "website",
+    "name": "https://openlibrary.telkomuniversity.ac.id/home/servicesandfacilities.html"
+  },
+  "operation": "web_site_capture",
+  "params": {
+    "include_html": false,
+    "max_height": 12000,
+    "noise_pass": true,
+    "visitor_view": true,
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  "result": {
+    "counts": {
+      "forms": 2,
+      "headings": 8,
+      "images": 9,
+      "links": 104,
+      "outline": 109
+    },
+    "design": {
+      "backgrounds": [
+        {
+          "count": 12,
+          "value": "#ffffff"
+        },
+        {
+          "count": 9,
+          "value": "#ffffff08"
+        },
+        {
+          "count": 4,
+          "value": "#fef2f2"
+        },
+        {
+          "count": 4,
+          "value": "#fff1f2"
+        },
+        {
+          "count": 4,
+          "value": "#24a1de1a"
+        },
+        {
+          "count": 2,
+          "value": "#dc2626"
+        },
+        {
+          "count": 2,
+          "value": "#e0e7ff"
+        },
+        {
+          "count": 1,
+          "value": "#e2dcc5"
+        },
+        {
+          "count": 1,
+          "value": "#5cb85c"
+        },
+        {
+          "count": 1,
+          "value": "#337ab7"
+        },
+        {
+          "count": 1,
+          "value": "#ffffff26"
+        },
+        {
+          "count": 1,
+          "value": "#fdfdfc"
+        },
+        {
+          "count": 1,
+          "value": "#f1f5f9"
+        },
+        {
+          "count": 1,
+          "value": "#a29e8d"
+        },
+        {
+          "count": 1,
+          "value": "#1a1a1a"
+        },
+        {
+          "count": 1,
+          "value": "#c9302c"
+        }
+      ],
+      "font_sizes": [
+        {
+          "count": 71,
+          "value": "13px"
+        },
+        {
+          "count": 26,
+          "value": "10px"
+        },
+        {
+          "count": 23,
+          "value": "12px"
+        },
+        {
+          "count": 9,
+          "value": "17px"
+        },
+        {
+          "count": 5,
+          "value": "14px"
+        },
+        {
+          "count": 4,
+          "value": "15px"
+        },
+        {
+          "count": 3,
+          "value": "13.3333px"
+        },
+        {
+          "count": 2,
+          "value": "11px"
+        },
+        {
+          "count": 1,
+          "value": "24px"
+        },
+        {
+          "count": 1,
+          "value": "20px"
+        },
+        {
+          "count": 1,
+          "value": "18px"
+        }
+      ],
+      "font_weights": [
+        {
+          "count": 57,
+          "value": "600"
+        },
+        {
+          "count": 51,
+          "value": "400"
+        },
+        {
+          "count": 31,
+          "value": "700"
+        },
+        {
+          "count": 7,
+          "value": "800"
+        }
+      ],
+      "fonts": [
+        {
+          "count": 88,
+          "value": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif"
+        },
+        {
+          "count": 41,
+          "value": "\"Plus Jakarta Sans\", sans-serif"
+        },
+        {
+          "count": 14,
+          "value": "\"Plus Jakarta Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif"
+        },
+        {
+          "count": 3,
+          "value": "arial"
+        }
+      ],
+      "max_widths": [
+        {
+          "count": 1,
+          "value": "500px"
+        }
+      ],
+      "radii": [
+        {
+          "count": 38,
+          "value": "8px"
+        },
+        {
+          "count": 14,
+          "value": "16px"
+        },
+        {
+          "count": 6,
+          "value": "10px"
+        },
+        {
+          "count": 5,
+          "value": "6px"
+        },
+        {
+          "count": 5,
+          "value": "20px"
+        },
+        {
+          "count": 5,
+          "value": "12px"
+        },
+        {
+          "count": 3,
+          "value": "50%"
+        },
+        {
+          "count": 1,
+          "value": "14px"
+        },
+        {
+          "count": 1,
+          "value": "2px"
+        }
+      ],
+      "shadows": [
+        {
+          "count": 4,
+          "value": "rgba(0, 0, 0, 0.02) 0px 2px 12px 0px"
+        },
+        {
+          "count": 2,
+          "value": "rgba(99, 102, 241, 0.08) 0px 2px 8px 0px"
+        },
+        {
+          "count": 2,
+          "value": "rgba(0, 0, 0, 0.1) 0px 3px 8px 0px"
+        },
+        {
+          "count": 1,
+          "value": "rgba(201, 48, 44, 0.15) 0px 4px 12px 0px"
+        },
+        {
+          "count": 1,
+          "value": "rgba(0, 0, 0, 0.04) 0px 4px 20px 0px"
+        },
+        {
+          "count": 1,
+          "value": "rgba(0, 0, 0, 0.02) 0px 2px 10px 0px"
+        },
+        {
+          "count": 1,
+          "value": "rgba(0, 0, 0, 0.06) 0px 4px 12px 0px"
+        },
+        {
+          "count": 1,
+          "value": "rgba(0, 0, 0, 0.1) 0px 2px 6px 0px"
+        }
+      ],
+      "spacing": [
+        {
+          "count": 154,
+          "value": "8px"
+        },
+        {
+          "count": 116,
+          "value": "12px"
+        },
+        {
+          "count": 96,
+          "value": "10px"
+        },
+        {
+          "count": 57,
+          "value": "6px"
+        },
+        {
+          "count": 45,
+          "value": "15px"
+        },
+        {
+          "count": 44,
+          "value": "5px"
+        },
+        {
+          "count": 38,
+          "value": "24px"
+        },
+        {
+          "count": 27,
+          "value": "18px"
+        },
+        {
+          "count": 22,
+          "value": "30px"
+        },
+        {
+          "count": 22,
+          "value": "4px"
+        },
+        {
+          "count": 19,
+          "value": "20px"
+        },
+        {
+          "count": 10,
+          "value": "14px"
+        },
+        {
+          "count": 9,
+          "value": "2px"
+        },
+        {
+          "count": 9,
+          "value": "3px"
+        },
+        {
+          "count": 8,
+          "value": "22px"
+        },
+        {
+          "count": 7,
+          "value": "1px"
+        },
+        {
+          "count": 4,
+          "value": "16px"
+        },
+        {
+          "count": 3,
+          "value": "25px"
+        },
+        {
+          "count": 3,
+          "value": "15.2812px"
+        },
+        {
+          "count": 2,
+          "value": "50px"
+        },
+        {
+          "count": 2,
+          "value": "41.5938px"
+        },
+        {
+          "count": 1,
+          "value": "35px"
+        },
+        {
+          "count": 1,
+          "value": "116.609px"
+        },
+        {
+          "count": 1,
+          "value": "40px"
+        }
+      ],
+      "text_colors": [
+        {
+          "count": 56,
+          "value": "#ffffff"
+        },
+        {
+          "count": 23,
+          "value": "#334155"
+        },
+        {
+          "count": 10,
+          "value": "#888888"
+        },
+        {
+          "count": 10,
+          "value": "#e0e0e0"
+        },
+        {
+          "count": 10,
+          "value": "#aaaaaa"
+        },
+        {
+          "count": 9,
+          "value": "#999999"
+        },
+        {
+          "count": 5,
+          "value": "#b31217"
+        },
+        {
+          "count": 4,
+          "value": "#0f172a"
+        },
+        {
+          "count": 3,
+          "value": "#cccccc"
+        },
+        {
+          "count": 2,
+          "value": "#dc2626"
+        },
+        {
+          "count": 2,
+          "value": "#1a202c"
+        },
+        {
+          "count": 2,
+          "value": "#64748b"
+        },
+        {
+          "count": 2,
+          "value": "#1e1b4b"
+        },
+        {
+          "count": 2,
+          "value": "#4338ca"
+        },
+        {
+          "count": 2,
+          "value": "#000000"
+        },
+        {
+          "count": 1,
+          "value": "#718096"
+        }
+      ]
+    },
+    "files": [
+      "README.md",
+      "capture.json"
+    ],
+    "html_bytes": 0,
+    "output_directory": "C:\\Users\\ASUS\\Documents\\Craft Anything\\openlibrary-telkomuniversity-ac-id\\capture\\routes\\home-servicesandfacilities-html",
+    "screenshots": [
+      {
+        "css_width": 1440,
+        "cut": false,
+        "file": "screenshot-1440.png",
+        "height": 2910,
+        "noise_file": "noise-1440.png",
+        "noise_tiles": 150,
+        "sha256": "20b9b1068f02b9a6a31daea9c1500631a24c07e746daab590aa6f1553e36a98c",
+        "width": 1440
+      },
+      {
+        "css_width": 768,
+        "cut": false,
+        "file": "screenshot-768.png",
+        "height": 5505,
+        "noise_file": "noise-768.png",
+        "noise_tiles": 142,
+        "sha256": "1daa1d35d6ba6e556fa063682369313ecd1e3e6ce182007635f02c3863b5b7f4",
+        "width": 768
+      },
+      {
+        "css_width": 390,
+        "cut": false,
+        "file": "screenshot-390.png",
+        "height": 6498,
+        "noise_tiles": 0,
+        "sha256": "2942ab838259c11429023e7b737a0c95498b7a00a194c889122ad9f71f4575d6",
+        "width": 390
+      }
+    ],
+    "title": "Open Library - Services & Facilities",
+    "url": "https://openlibrary.telkomuniversity.ac.id/home/servicesandfacilities.html"
+  },
+  "summary": "Captured https://openlibrary.telkomuniversity.ac.id/home/servicesandfacilities.html: 3 screenshot(s), 109 outline items, 8 headings, 9 images, 104 links, 2 forms → C:\\Users\\ASUS\\Documents\\Craft Anything\\openlibrary-telkomuniversity-ac-id\\capture\\routes\\home-servicesandfacilities-html.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": true,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "one_state",
+      "message": "One state of the page: menus, dialogs and content behind interactions are not opened."
+    },
+    {
+      "code": "visitor_view",
+      "message": "Clean room: only what a visitor sees was kept (screenshots, visible text, measured layout and styles); not the page's HTML, CSS rules, scripts, requests or errors."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://openlibrary.telkomuniversity.ac.id/home/servicesandfacilities.html"
+    },
+    {
+      "kind": "path",
+      "value": "C:\\Users\\ASUS\\Documents\\Craft Anything\\openlibrary-telkomuniversity-ac-id\\capture\\routes\\home-servicesandfacilities-html"
+    }
+  ],
+  "links": []
+}
