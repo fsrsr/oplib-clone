@@ -1,12 +1,12 @@
-# Capture of http://127.0.0.1:16552/home/catalog.html
+# Capture of http://127.0.0.1:58375/home/catalog.html
 
 - Title: Catalog - Open Library
-- Page size at the first width: 1425×4623 CSS px
+- Page size at the first width: 1425×4660 CSS px
 
 ## Files
 
-- `screenshot-1440.png` — 1440×4623 px screenshot
-- `screenshot-768.png` — 768×9466 px screenshot
+- `screenshot-1440.png` — 1440×4660 px screenshot
+- `screenshot-768.png` — 768×9456 px screenshot
 - `screenshot-390.png` — 390×12000 px screenshot (cut at the height limit)
 - `capture.json` — design tokens, the layout at each width (`layouts`), layout outline (positions in CSS px), headings, links, forms, picture sizes and visible text
 
@@ -19,7 +19,7 @@ Clean room: only what a visitor sees was kept. The page's HTML, CSS rules, scrip
 - Text colours: `#ffffff`, `#4a5568`, `#334155`, `#2d3748`, `#1a202c`, `#337ab7`
 - Backgrounds: `#ffffff`, `#f1f5f9`, `#f8fafc`, `#ffffff08`, `#fffdf5`, `#337ab7`
 - Corner radii: `6px`, `12px`, `8px`, `16px`, `4px`
-- Spacing (padding, gaps, margins): `8px`, `6px`, `12px`, `20px`, `4px`, `5px`, `16px`, `2px`, `10px`, `18px`
+- Spacing (padding, gaps, margins): `8px`, `6px`, `12px`, `20px`, `4px`, `5px`, `16px`, `2px`, `10px`, `15px`
 - Content widths: 
 
 ## Layout at each width

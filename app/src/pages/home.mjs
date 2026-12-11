@@ -87,7 +87,7 @@ function latest() {
 }
 
 function hoursCard(l) {
-  return `<div class="hc"><div class="hc-top"><div class="hc-pills"><span class="reg">${icon('pin', 11)}${l.region}</span><span class="buka">BUKA</span></div><h4>${l.short || l.name.replace('<br>', ' ')}</h4></div><div class="hc-bot">${icon('clockfill', 14, 'green')}<b>${l.open}</b></div></div>`;
+  return `<div class="hc"><div class="hc-top"><div class="hc-pills"><span class="reg">${icon('pin', 11)}${l.region}</span><span class="buka">BUKA</span></div><h4>${l.short || l.name.replace(/<br[^>]*>/, ' ')}</h4></div><div class="hc-bot">${icon('clockfill', 14, 'green')}<b>${l.open}</b></div></div>`;
 }
 
 function hours() {

@@ -1,4 +1,4 @@
-# Capture of http://127.0.0.1:16552/
+# Capture of http://127.0.0.1:58375/
 
 - Title: Open Library - University
 - Page size at the first width: 1425×4891 CSS px
@@ -6,8 +6,8 @@
 ## Files
 
 - `screenshot-1440.png` — 1440×4891 px screenshot
-- `screenshot-768.png` — 768×9153 px screenshot
-- `screenshot-390.png` — 390×8561 px screenshot
+- `screenshot-768.png` — 768×9143 px screenshot
+- `screenshot-390.png` — 390×8555 px screenshot
 - `capture.json` — design tokens, the layout at each width (`layouts`), layout outline (positions in CSS px), headings, links, forms, picture sizes and visible text
 
 Clean room: only what a visitor sees was kept. The page's HTML, CSS rules, scripts, requests and errors weren't read.
@@ -67,8 +67,8 @@ Headings 0/25/19 px, text 15 px.
 - section "Quick Access Menu": padding 20 17 22 17, 4 per row, background #ffffff
 - section "Latest Catalog": padding 17 17 22 17, 3 per row, background #ffffff
 - section "Today's Operational Hours": padding 17 17 32 17, 27 per row, background #ffffff
-- section "News & Info": padding 17 15 25 15, 7 per row, background #ffffff
-- section "Today's Analytics": padding 17 15 21 15, 4 per row, background #ffffff
+- section "News & Info": padding 17 15 35 15, 7 per row, background #ffffff
+- section "Today's Analytics": padding 17 15 33 15, 4 per row, background #ffffff
 - footer: padding 30 30 40 30, 2 per row, background #a29e8d
 
 ## Headings

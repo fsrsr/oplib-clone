@@ -1,0 +1,57 @@
+{
+  "id": "ev_e8daf8c9bdc8e67afefab7f66b9957dcbf434673555c54cb67e377d470fe1623",
+  "subject": {
+    "kind": "website",
+    "name": "http://127.0.0.1:26269/home/gallery.html"
+  },
+  "operation": "web_site_open",
+  "params": {
+    "height": 900,
+    "url": "http://127.0.0.1:26269/home/gallery.html",
+    "width": 1440
+  },
+  "result": {
+    "browser": "Chrome/158.0.8127.108",
+    "facts": {
+      "forms": 0,
+      "height": 9318,
+      "images": 13,
+      "lang": "id",
+      "links": 59,
+      "ready": "complete",
+      "title": "Gallery - Open Library",
+      "url": "http://127.0.0.1:26269/home/gallery.html",
+      "width": 1425
+    },
+    "health": null,
+    "title": "Gallery - Open Library",
+    "url": "http://127.0.0.1:26269/home/gallery.html"
+  },
+  "summary": "Opened http://127.0.0.1:26269/home/gallery.html: \"Gallery - Open Library\".",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": true,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "private_profile",
+      "message": "A fresh private browser: pages behind a login show their signed-out state."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:26269/home/gallery.html"
+    }
+  ],
+  "links": []
+}

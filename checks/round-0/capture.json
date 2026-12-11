@@ -1007,7 +1007,7 @@
         },
         {
           "background": "#a29e8d",
-          "h": 3886,
+          "h": 3876,
           "pad": [
             30,
             30,
@@ -1020,7 +1020,7 @@
           "y": 5267
         }
       ],
-      "page_h": 9153,
+      "page_h": 9143,
       "page_w": 753,
       "type": {
         "body": 14,
@@ -1047,7 +1047,7 @@
           "y": 30
         },
         {
-          "h": 4050,
+          "h": 4076,
           "heading": "Jelajahi Koleksi Kami",
           "pad": [
             0,
@@ -1138,12 +1138,12 @@
         },
         {
           "background": "#ffffff",
-          "h": 1406,
+          "h": 1416,
           "heading": "News & Info",
           "pad": [
             17,
             15,
-            25,
+            35,
             15
           ],
           "per_row": 7,
@@ -1153,22 +1153,22 @@
         },
         {
           "background": "#ffffff",
-          "h": 764,
+          "h": 780,
           "heading": "Today's Analytics",
           "pad": [
             17,
             15,
-            21,
+            33,
             15
           ],
           "per_row": 4,
           "tag": "section",
           "w": 360,
-          "y": 3404
+          "y": 3414
         },
         {
           "background": "#a29e8d",
-          "h": 4334,
+          "h": 4302,
           "pad": [
             30,
             30,
@@ -1178,10 +1178,10 @@
           "per_row": 2,
           "tag": "footer",
           "w": 390,
-          "y": 4228
+          "y": 4254
         }
       ],
-      "page_h": 8561,
+      "page_h": 8555,
       "page_w": 390,
       "type": {
         "body": 15,
@@ -1194,427 +1194,427 @@
   ],
   "links": [
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "University Open Library"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Home"
     },
     {
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "text": "Catalog"
     },
     {
-      "href": "http://127.0.0.1:16552/home/servicesandfacilities.html",
+      "href": "http://127.0.0.1:58375/home/servicesandfacilities.html",
       "text": "Services & Facilities"
     },
     {
-      "href": "http://127.0.0.1:16552/home/infografis.html",
+      "href": "http://127.0.0.1:58375/home/infografis.html",
       "text": "Library Guides"
     },
     {
-      "href": "http://127.0.0.1:16552/home/gallery.html",
+      "href": "http://127.0.0.1:58375/home/gallery.html",
       "text": "Gallery"
     },
     {
-      "href": "http://127.0.0.1:16552/home/gallery.html",
+      "href": "http://127.0.0.1:58375/home/gallery.html",
       "text": "Main Open Library Gallery"
     },
     {
-      "href": "http://127.0.0.1:16552/home/gallery.html",
+      "href": "http://127.0.0.1:58375/home/gallery.html",
       "text": "North Campus Gallery"
     },
     {
-      "href": "http://127.0.0.1:16552/home/gallery.html",
+      "href": "http://127.0.0.1:58375/home/gallery.html",
       "text": "West Campus Gallery"
     },
     {
-      "href": "http://127.0.0.1:16552/home/gallery.html",
+      "href": "http://127.0.0.1:58375/home/gallery.html",
       "text": "Central Campus Gallery"
     },
     {
-      "href": "http://127.0.0.1:16552/home/gallery.html",
+      "href": "http://127.0.0.1:58375/home/gallery.html",
       "text": "East Campus Gallery"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "News & Info"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "News & Information"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Important Information"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "About Us"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Profile"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Innovation"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Achievement"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Kaleidoscope"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Sign Up"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "ID"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "EN"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "▣ University ◉ Open Library Survei Kepuasan Pengguna Open Library Partisipasi dan masukan Anda sanga"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "▣ University ◉ Open Library Survei LITERASI DAN PENGGUNAAN AI Dapatkan souvenir menarik dari Open Li"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Reservasi Ruangan"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Ketersediaan PC Pengunjung"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Pembayaran Denda"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Unggah / Approval Karya Ilmiah"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Status SBKP"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "NOVA AI (Openlibrary Resume & Comparison AI)"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Laporan Magang & KP"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Laporan Capstone"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Point Dosen"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "AKRE (Openlibrary Application for Accreditation)"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Monitoring Pengadaan Bahan Pustaka"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Repository Kampus"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "University Press"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Akses Data Finansial"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "User Education"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Kelas Literasi"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Openlibrary Mobile App Android"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Openlibrary Mobile App iOS"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Virtual Tour"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Wordcloud"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Usulan Pengajuan Bahan Pustaka"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Suggestion Box"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Ask a Librarian"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Tanya Jawab (FAQ)"
     },
     {
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "text": "19/11 ANALISIS KELAYAKAN PENGEMBANGAN USAHA KECIL"
     },
     {
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "text": "19/11 ANALISIS KESTABILAN DAN POSTUR TUBUH ATLET"
     },
     {
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "text": "19/11 ANALISIS KINERJA DALAM MENJAGA STANDAR MUTU"
     },
     {
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "text": "19/11 ANALISIS PENGARUH BUDAYA ORGANISASI DIGITAL"
     },
     {
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "text": "19/11 ANALISIS PENGARUH TEKANAN DAN DURASI PROSES"
     },
     {
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "text": "19/11 ANALISIS JARINGAN OPTIK ADAPTIF MODERN"
     },
     {
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "text": "19/11 Analisis dan Implementasi Keamanan Aplikasi Web"
     },
     {
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "text": "19/11 Analisis dan Implementasi Keamanan Jaringan"
     },
     {
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "text": "19/11 ANALISIS DAN IMPLEMENTASI KEAMANAN SERVER"
     },
     {
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "text": "19/11 ANALISIS DIGITAL STORYTELLING PADA KONTEN"
     },
     {
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "text": "19/11 ANALISIS EFEKTIVITAS SISTEM ABSENSI DIGITAL"
     },
     {
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "text": "19/11 ANALISIS KELAYAKAN DAN PERANCANGAN TOKO"
     },
     {
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "text": "19/11 ANALISIS RUGI-RUGI PADA SISTEM PEMBANGKIT"
     },
     {
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "text": "19/11 ANALISIS SENTIMEN ULASAN ONLINE PRODUK"
     },
     {
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "text": "19/11 Analisis Sistem Penggajian Berbasis Web"
     },
     {
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "text": "19/11 ANALISIS STUDI KELAYAKAN USAHA MIKRO"
     },
     {
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "text": "19/11 ANALYSIS OF ADAPTIVE NETWORK DESIGN"
     },
     {
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "text": "19/11 ANTENA PENERIMA UNTUK ENERGI TERBARUKAN"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "View Schedule Details"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "News & Info"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Pameran Tugas Akhir - Sistem Pemantauan Keamanan Area Menara BTS Berbasis IoT pada Perusahaan Mitra "
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Book Review - LANGIT 17 Nov 2026 125 kali"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Open Library Universitas Contoh Sukses Gelar Acara Puncak Literacy Event 2026 serta Kukuhkan Duta Op"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Book Review - Teka-Teki Rumah Tua 10 Nov 2026 281 kali"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Keseruan Malam di Open Library “Baca Bareng!” Hadirkan Pengalaman Literasi Budaya yang Berbeda 04 No"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "More News"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Library E-Resources & Networks"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Subject Guide"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Subscribed Title"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": ""
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "View Analytics Details"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "0800-1000-110"
     },
     {
@@ -1626,15 +1626,15 @@
       "text": "bebaspustaka@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Telegram"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "0800-1000-110"
     },
     {
@@ -1646,15 +1646,15 @@
       "text": "bebaspustaka@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Telegram"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "0800-1000-110"
     },
     {
@@ -1666,15 +1666,15 @@
       "text": "bebaspustaka@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Telegram"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "0800-1000-110"
     },
     {
@@ -1686,15 +1686,15 @@
       "text": "bebaspustaka@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Telegram"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "0800-2000-0294"
     },
     {
@@ -1702,11 +1702,11 @@
       "text": "librarybarat@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "0800-2000-0294"
     },
     {
@@ -1714,11 +1714,11 @@
       "text": "librarybarat@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "0800-2000-0294"
     },
     {
@@ -1726,11 +1726,11 @@
       "text": "librarybarat@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "0800-3000-1393"
     },
     {
@@ -1738,11 +1738,11 @@
       "text": "library-tengah@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "0800-4000-2311"
     },
     {
@@ -1750,11 +1750,11 @@
       "text": "librarytimur@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Pilih Bahasa​▼"
     }
   ],
@@ -1784,7 +1784,7 @@
       "color": "#334155",
       "depth": 3,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "University Open Library"
     },
@@ -1838,7 +1838,7 @@
       "color": "#ffffff",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Home"
     },
@@ -1852,7 +1852,7 @@
       "color": "#ffffff",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "tag": "a",
       "text": "Catalog"
     },
@@ -1866,7 +1866,7 @@
       "color": "#ffffff",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/home/servicesandfacilities.html",
+      "href": "http://127.0.0.1:58375/home/servicesandfacilities.html",
       "tag": "a",
       "text": "Services & Facilities"
     },
@@ -1880,7 +1880,7 @@
       "color": "#ffffff",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/home/infografis.html",
+      "href": "http://127.0.0.1:58375/home/infografis.html",
       "tag": "a",
       "text": "Library Guides"
     },
@@ -1894,7 +1894,7 @@
       "color": "#ffffff",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/home/gallery.html",
+      "href": "http://127.0.0.1:58375/home/gallery.html",
       "tag": "a",
       "text": "Gallery"
     },
@@ -1920,7 +1920,7 @@
       "color": "#ffffff",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "News & Info"
     },
@@ -1946,7 +1946,7 @@
       "color": "#ffffff",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "About Us"
     },
@@ -1987,7 +1987,7 @@
       "color": "#ffffff",
       "depth": 4,
       "font": "14px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Sign Up"
     },
@@ -2002,7 +2002,7 @@
       "color": "#dc2626",
       "depth": 5,
       "font": "13px 700",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "ID"
     },
@@ -2016,7 +2016,7 @@
       "color": "#ffffff",
       "depth": 5,
       "font": "13px 700",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "EN"
     },
@@ -2181,7 +2181,7 @@
       "color": "#ffffff",
       "depth": 5,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "▣ University ◉ Open Library Survei Kepuasan Pengguna Open Library Partisipasi dan masukan Anda sangat berarti untuk membantu meningkatkan kualitas layanan dan fasilitas terbaik di Open Library. https:"
     },
@@ -2391,7 +2391,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Reservasi Ruangan"
     },
@@ -2418,7 +2418,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Ketersediaan PC Pengunjung"
     },
@@ -2445,7 +2445,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Pembayaran Denda"
     },
@@ -2472,7 +2472,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Unggah / Approval Karya Ilmiah"
     },
@@ -2499,7 +2499,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Status SBKP"
     },
@@ -2526,7 +2526,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "NOVA AI (Openlibrary Resume & Comparison AI)"
     },
@@ -2553,7 +2553,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Laporan Magang & KP"
     },
@@ -2580,7 +2580,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Laporan Capstone"
     },
@@ -2607,7 +2607,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Point Dosen"
     },
@@ -2634,7 +2634,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "AKRE (Openlibrary Application for Accreditation)"
     },
@@ -2661,7 +2661,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Monitoring Pengadaan Bahan Pustaka"
     },
@@ -2688,7 +2688,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Repository Kampus"
     },
@@ -2715,7 +2715,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "University Press"
     },
@@ -2742,7 +2742,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Akses Data Finansial"
     },
@@ -2769,7 +2769,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "User Education"
     },
@@ -2796,7 +2796,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Kelas Literasi"
     },
@@ -2823,7 +2823,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Openlibrary Mobile App Android"
     },
@@ -2850,7 +2850,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Openlibrary Mobile App iOS"
     },
@@ -2877,7 +2877,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Virtual Tour"
     },
@@ -2904,7 +2904,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Wordcloud"
     },
@@ -2931,7 +2931,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Usulan Pengajuan Bahan Pustaka"
     },
@@ -2958,7 +2958,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Suggestion Box"
     },
@@ -2985,7 +2985,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Ask a Librarian"
     },
@@ -3012,7 +3012,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Tanya Jawab (FAQ)"
     },
@@ -3078,7 +3078,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "tag": "a",
       "text": "19/11 ANALISIS KELAYAKAN PENGEMBANGAN USAHA KECIL"
     },
@@ -3093,7 +3093,7 @@
       "color": "#334155",
       "depth": 9,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/cover.svg",
+      "src": "http://127.0.0.1:58375/assets/cover.svg",
       "tag": "img"
     },
     {
@@ -3132,7 +3132,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "tag": "a",
       "text": "19/11 ANALISIS KESTABILAN DAN POSTUR TUBUH ATLET"
     },
@@ -3147,7 +3147,7 @@
       "color": "#334155",
       "depth": 9,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/cover.svg",
+      "src": "http://127.0.0.1:58375/assets/cover.svg",
       "tag": "img"
     },
     {
@@ -3186,7 +3186,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "tag": "a",
       "text": "19/11 ANALISIS KINERJA DALAM MENJAGA STANDAR MUTU"
     },
@@ -3201,7 +3201,7 @@
       "color": "#334155",
       "depth": 9,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/cover.svg",
+      "src": "http://127.0.0.1:58375/assets/cover.svg",
       "tag": "img"
     },
     {
@@ -3240,7 +3240,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "tag": "a",
       "text": "19/11 ANALISIS PENGARUH BUDAYA ORGANISASI DIGITAL"
     },
@@ -3255,7 +3255,7 @@
       "color": "#334155",
       "depth": 9,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/cover.svg",
+      "src": "http://127.0.0.1:58375/assets/cover.svg",
       "tag": "img"
     },
     {
@@ -3294,7 +3294,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "tag": "a",
       "text": "19/11 ANALISIS PENGARUH TEKANAN DAN DURASI PROSES"
     },
@@ -3309,7 +3309,7 @@
       "color": "#334155",
       "depth": 9,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/cover.svg",
+      "src": "http://127.0.0.1:58375/assets/cover.svg",
       "tag": "img"
     },
     {
@@ -3348,7 +3348,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "tag": "a",
       "text": "19/11 ANALISIS JARINGAN OPTIK ADAPTIF MODERN"
     },
@@ -3363,7 +3363,7 @@
       "color": "#334155",
       "depth": 9,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/cover.svg",
+      "src": "http://127.0.0.1:58375/assets/cover.svg",
       "tag": "img"
     },
     {
@@ -3402,7 +3402,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "tag": "a",
       "text": "19/11 Analisis dan Implementasi Keamanan Aplikasi Web"
     },
@@ -3417,7 +3417,7 @@
       "color": "#334155",
       "depth": 9,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/cover.svg",
+      "src": "http://127.0.0.1:58375/assets/cover.svg",
       "tag": "img"
     },
     {
@@ -3456,7 +3456,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "tag": "a",
       "text": "19/11 Analisis dan Implementasi Keamanan Jaringan"
     },
@@ -3471,7 +3471,7 @@
       "color": "#334155",
       "depth": 9,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/cover.svg",
+      "src": "http://127.0.0.1:58375/assets/cover.svg",
       "tag": "img"
     },
     {
@@ -3510,7 +3510,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "tag": "a",
       "text": "19/11 ANALISIS DAN IMPLEMENTASI KEAMANAN SERVER"
     },
@@ -3525,7 +3525,7 @@
       "color": "#334155",
       "depth": 9,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/cover.svg",
+      "src": "http://127.0.0.1:58375/assets/cover.svg",
       "tag": "img"
     },
     {
@@ -3564,7 +3564,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "tag": "a",
       "text": "19/11 ANALISIS DIGITAL STORYTELLING PADA KONTEN"
     },
@@ -3579,7 +3579,7 @@
       "color": "#334155",
       "depth": 9,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/cover.svg",
+      "src": "http://127.0.0.1:58375/assets/cover.svg",
       "tag": "img"
     },
     {
@@ -3618,7 +3618,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "tag": "a",
       "text": "19/11 ANALISIS EFEKTIVITAS SISTEM ABSENSI DIGITAL"
     },
@@ -3633,7 +3633,7 @@
       "color": "#334155",
       "depth": 9,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/cover.svg",
+      "src": "http://127.0.0.1:58375/assets/cover.svg",
       "tag": "img"
     },
     {
@@ -3672,7 +3672,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "tag": "a",
       "text": "19/11 ANALISIS KELAYAKAN DAN PERANCANGAN TOKO"
     },
@@ -3687,7 +3687,7 @@
       "color": "#334155",
       "depth": 9,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/cover.svg",
+      "src": "http://127.0.0.1:58375/assets/cover.svg",
       "tag": "img"
     },
     {
@@ -3726,7 +3726,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "tag": "a",
       "text": "19/11 ANALISIS RUGI-RUGI PADA SISTEM PEMBANGKIT"
     },
@@ -3741,7 +3741,7 @@
       "color": "#334155",
       "depth": 9,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/cover.svg",
+      "src": "http://127.0.0.1:58375/assets/cover.svg",
       "tag": "img"
     },
     {
@@ -3780,7 +3780,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "tag": "a",
       "text": "19/11 ANALISIS SENTIMEN ULASAN ONLINE PRODUK"
     },
@@ -3795,7 +3795,7 @@
       "color": "#334155",
       "depth": 9,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/cover.svg",
+      "src": "http://127.0.0.1:58375/assets/cover.svg",
       "tag": "img"
     },
     {
@@ -3834,7 +3834,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "tag": "a",
       "text": "19/11 Analisis Sistem Penggajian Berbasis Web"
     },
@@ -3849,7 +3849,7 @@
       "color": "#334155",
       "depth": 9,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/cover.svg",
+      "src": "http://127.0.0.1:58375/assets/cover.svg",
       "tag": "img"
     },
     {
@@ -3888,7 +3888,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "tag": "a",
       "text": "19/11 ANALISIS STUDI KELAYAKAN USAHA MIKRO"
     },
@@ -3903,7 +3903,7 @@
       "color": "#334155",
       "depth": 9,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/cover.svg",
+      "src": "http://127.0.0.1:58375/assets/cover.svg",
       "tag": "img"
     },
     {
@@ -3942,7 +3942,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "tag": "a",
       "text": "19/11 ANALYSIS OF ADAPTIVE NETWORK DESIGN"
     },
@@ -3957,7 +3957,7 @@
       "color": "#334155",
       "depth": 9,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/cover.svg",
+      "src": "http://127.0.0.1:58375/assets/cover.svg",
       "tag": "img"
     },
     {
@@ -3996,7 +3996,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "tag": "a",
       "text": "19/11 ANTENA PENERIMA UNTUK ENERGI TERBARUKAN"
     },
@@ -4011,7 +4011,7 @@
       "color": "#334155",
       "depth": 9,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/cover.svg",
+      "src": "http://127.0.0.1:58375/assets/cover.svg",
       "tag": "img"
     },
     {
@@ -4140,7 +4140,7 @@
       "color": "#c9302c",
       "depth": 5,
       "font": "13px 700",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "View Schedule Details"
     },
@@ -5205,7 +5205,7 @@
       "color": "#0f172a",
       "depth": 8,
       "font": "18px 800",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "News & Info"
     },
@@ -5232,7 +5232,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Pameran Tugas Akhir - Sistem Pemantauan Keamanan Area Menara BTS Berbasis IoT pada Perusahaan Mitra Telekomunikasi 19 Nov 2026 86 kali"
     },
@@ -5270,7 +5270,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Book Review - LANGIT 17 Nov 2026 125 kali"
     },
@@ -5308,7 +5308,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Open Library Universitas Contoh Sukses Gelar Acara Puncak Literacy Event 2026 serta Kukuhkan Duta Open Library 2026 13 Nov 2026 242 kali"
     },
@@ -5346,7 +5346,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Book Review - Teka-Teki Rumah Tua 10 Nov 2026 281 kali"
     },
@@ -5384,7 +5384,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Keseruan Malam di Open Library “Baca Bareng!” Hadirkan Pengalaman Literasi Budaya yang Berbeda 04 Nov 2026 455 kali"
     },
@@ -5423,7 +5423,7 @@
       "color": "#1e293b",
       "depth": 5,
       "font": "12px 700",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "More News"
     },
@@ -5474,7 +5474,7 @@
       "color": "#0f172a",
       "depth": 8,
       "font": "18px 800",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Library E-Resources & Networks"
     },
@@ -5489,7 +5489,7 @@
       "color": "#c9302c",
       "depth": 7,
       "font": "12px 700",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Subject Guide"
     },
@@ -5542,7 +5542,7 @@
       "color": "#c9302c",
       "depth": 7,
       "font": "12px 700",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Subscribed Title"
     },
@@ -5569,7 +5569,7 @@
       "color": "#334155",
       "depth": 6,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -5583,7 +5583,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/e0.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/e0.svg",
       "tag": "img"
     },
     {
@@ -5597,7 +5597,7 @@
       "color": "#334155",
       "depth": 6,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -5611,7 +5611,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/e1.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/e1.svg",
       "tag": "img"
     },
     {
@@ -5625,7 +5625,7 @@
       "color": "#334155",
       "depth": 6,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -5639,7 +5639,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/e2.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/e2.svg",
       "tag": "img"
     },
     {
@@ -5653,7 +5653,7 @@
       "color": "#334155",
       "depth": 6,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -5667,7 +5667,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/e3.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/e3.svg",
       "tag": "img"
     },
     {
@@ -5681,7 +5681,7 @@
       "color": "#334155",
       "depth": 6,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -5695,7 +5695,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/e4.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/e4.svg",
       "tag": "img"
     },
     {
@@ -5709,7 +5709,7 @@
       "color": "#334155",
       "depth": 6,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -5723,7 +5723,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/e5.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/e5.svg",
       "tag": "img"
     },
     {
@@ -5737,7 +5737,7 @@
       "color": "#334155",
       "depth": 6,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -5751,7 +5751,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/e6.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/e6.svg",
       "tag": "img"
     },
     {
@@ -5765,7 +5765,7 @@
       "color": "#334155",
       "depth": 6,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -5779,7 +5779,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/e7.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/e7.svg",
       "tag": "img"
     },
     {
@@ -5793,7 +5793,7 @@
       "color": "#334155",
       "depth": 6,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -5807,7 +5807,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/e8.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/e8.svg",
       "tag": "img"
     },
     {
@@ -5821,7 +5821,7 @@
       "color": "#334155",
       "depth": 6,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -5835,7 +5835,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/e9.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/e9.svg",
       "tag": "img"
     },
     {
@@ -5849,7 +5849,7 @@
       "color": "#334155",
       "depth": 6,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -5863,7 +5863,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/e10.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/e10.svg",
       "tag": "img"
     },
     {
@@ -5877,7 +5877,7 @@
       "color": "#334155",
       "depth": 6,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -5891,7 +5891,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/e11.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/e11.svg",
       "tag": "img"
     },
     {
@@ -5905,7 +5905,7 @@
       "color": "#334155",
       "depth": 6,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -5919,7 +5919,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/e12.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/e12.svg",
       "tag": "img"
     },
     {
@@ -5933,7 +5933,7 @@
       "color": "#334155",
       "depth": 6,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -5947,7 +5947,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/e13.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/e13.svg",
       "tag": "img"
     },
     {
@@ -5961,7 +5961,7 @@
       "color": "#334155",
       "depth": 6,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -5975,7 +5975,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/e14.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/e14.svg",
       "tag": "img"
     },
     {
@@ -5989,7 +5989,7 @@
       "color": "#334155",
       "depth": 6,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -6003,7 +6003,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/e15.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/e15.svg",
       "tag": "img"
     },
     {
@@ -6017,7 +6017,7 @@
       "color": "#334155",
       "depth": 6,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -6031,7 +6031,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/e16.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/e16.svg",
       "tag": "img"
     },
     {
@@ -6045,7 +6045,7 @@
       "color": "#334155",
       "depth": 6,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -6059,7 +6059,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/e17.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/e17.svg",
       "tag": "img"
     },
     {
@@ -6073,7 +6073,7 @@
       "color": "#334155",
       "depth": 6,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -6087,7 +6087,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/e18.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/e18.svg",
       "tag": "img"
     },
     {
@@ -6101,7 +6101,7 @@
       "color": "#334155",
       "depth": 6,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -6115,7 +6115,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/e19.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/e19.svg",
       "tag": "img"
     },
     {
@@ -6129,7 +6129,7 @@
       "color": "#334155",
       "depth": 6,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -6143,7 +6143,7 @@
       "color": "#334155",
       "depth": 7,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/e20.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/e20.svg",
       "tag": "img"
     },
     {
@@ -6157,7 +6157,7 @@
       "color": "#334155",
       "depth": 8,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -6171,7 +6171,7 @@
       "color": "#334155",
       "depth": 9,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/campus0.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/campus0.svg",
       "tag": "img"
     },
     {
@@ -6185,7 +6185,7 @@
       "color": "#334155",
       "depth": 8,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -6199,7 +6199,7 @@
       "color": "#334155",
       "depth": 9,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/campus1.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/campus1.svg",
       "tag": "img"
     },
     {
@@ -6213,7 +6213,7 @@
       "color": "#334155",
       "depth": 8,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -6227,7 +6227,7 @@
       "color": "#334155",
       "depth": 9,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/integ0.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/integ0.svg",
       "tag": "img"
     },
     {
@@ -6241,7 +6241,7 @@
       "color": "#334155",
       "depth": 8,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -6255,7 +6255,7 @@
       "color": "#334155",
       "depth": 9,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/integ1.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/integ1.svg",
       "tag": "img"
     },
     {
@@ -6269,7 +6269,7 @@
       "color": "#334155",
       "depth": 8,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -6283,7 +6283,7 @@
       "color": "#334155",
       "depth": 9,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/natl0.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/natl0.svg",
       "tag": "img"
     },
     {
@@ -6297,7 +6297,7 @@
       "color": "#334155",
       "depth": 8,
       "font": "14px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a"
     },
     {
@@ -6311,7 +6311,7 @@
       "color": "#334155",
       "depth": 9,
       "font": "14px 400",
-      "src": "http://127.0.0.1:16552/assets/logos/natl1.svg",
+      "src": "http://127.0.0.1:58375/assets/logos/natl1.svg",
       "tag": "img"
     },
     {
@@ -6376,7 +6376,7 @@
       "color": "#c9302c",
       "depth": 5,
       "font": "13px 700",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "View Analytics Details"
     },
@@ -6732,7 +6732,7 @@
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "0800-1000-110"
     },
@@ -6786,7 +6786,7 @@
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -6813,7 +6813,7 @@
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Telegram"
     },
@@ -6864,7 +6864,7 @@
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "0800-1000-110"
     },
@@ -6918,7 +6918,7 @@
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -6945,7 +6945,7 @@
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Telegram"
     },
@@ -6996,7 +6996,7 @@
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "0800-1000-110"
     },
@@ -7050,7 +7050,7 @@
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -7077,7 +7077,7 @@
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Telegram"
     },
@@ -7128,7 +7128,7 @@
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "0800-1000-110"
     },
@@ -7182,7 +7182,7 @@
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -7209,7 +7209,7 @@
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Telegram"
     },
@@ -7260,7 +7260,7 @@
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "0800-2000-0294"
     },
@@ -7312,7 +7312,7 @@
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -7363,7 +7363,7 @@
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "0800-2000-0294"
     },
@@ -7415,7 +7415,7 @@
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -7466,7 +7466,7 @@
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "0800-2000-0294"
     },
@@ -7518,7 +7518,7 @@
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -7569,7 +7569,7 @@
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "0800-3000-1393"
     },
@@ -7609,7 +7609,7 @@
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -7660,7 +7660,7 @@
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "0800-4000-2311"
     },
@@ -7700,7 +7700,7 @@
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -7839,7 +7839,7 @@
       "color": "#000000",
       "depth": 3,
       "font": "13.3333px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Pilih Bahasa​▼"
     }
@@ -7850,7 +7850,7 @@
   },
   "text": "University Open Library Home Catalog Services & Facilities Library Guides Gallery News & Info About Us Login (SSO) Sign Up ID | EN Jelajahi Koleksi Kami Temukan 275.479 koleksi dari 185.683 judul Search Advanced ▣ University ◉ Open Library Survei Kepuasan Pengguna Open Library Partisipasi dan masukan Anda sangat berarti untuk membantu meningkatkan kualitas layanan dan fasilitas terbaik di Open Library. https://example.com/survei-perpustakaan-2026 OPEN LIBRARY Kampus Utama ▣ University ◉ Open Library Survei LITERASI DAN PENGGUNAAN AI Dapatkan souvenir menarik dari Open Library Partisipasi dan masukan Anda sangat berarti untuk mendukung perkembangan literasi digital. Quick Access Menu Reservasi Ruangan Ketersediaan PC Pengunjung Pembayaran Denda Unggah / Approval Karya Ilmiah Status SBKP NOVA AI (Openlibrary Resume & Comparison AI) Laporan Magang & KP Laporan Capstone Point Dosen AKRE (Openlibrary Application for Accreditation) Monitoring Pengadaan Bahan Pustaka Repository Kampus University Press Akses Data Finansial User Education Kelas Literasi Openlibrary Mobile App Android Openlibrary Mobile App iOS Virtual Tour Wordcloud Usulan Pengajuan Bahan Pustaka Suggestion Box Ask a Librarian Tanya Jawab (FAQ) Latest Catalog 19/11 ANALISIS KELAYAKAN PENGEMBANGAN USAHA KECIL 19/11 ANALISIS KESTABILAN DAN POSTUR TUBUH ATLET 19/11 ANALISIS KINERJA DALAM MENJAGA STANDAR MUTU 19/11 ANALISIS PENGARUH BUDAYA ORGANISASI DIGITAL 19/11 ANALISIS PENGARUH TEKANAN DAN DURASI PROSES 19/11 ANALISIS JARINGAN OPTIK ADAPTIF MODERN 19/11 Analisis dan Implementasi Keamanan Aplikasi Web 19/11 Analisis dan Implementasi Keamanan Jaringan 19/11 ANALISIS DAN IMPLEMENTASI KEAMANAN SERVER 19/11 ANALISIS DIGITAL STORYTELLING PADA KONTEN 19/11 ANALISIS EFEKTIVITAS SISTEM ABSENSI DIGITAL 19/11 ANALISIS KELAYAKAN DAN PERANCANGAN TOKO 19/11 ANALISIS RUGI-RUGI PADA SISTEM PEMBANGKIT 19/11 ANALISIS SENTIMEN ULASAN ONLINE PRODUK 19/11 Analisis Sistem Penggajian Berbasis Web 19/11 ANALISIS STUDI KELAYAKAN USAHA MIKRO 19/11 ANALYSIS OF ADAPTIVE NETWORK DESIGN 19/11 ANTENA PENERIMA UNTUK ENERGI TERBARUKAN Today's Operational Hours Friday, 20 November 2026 View Schedule Details UTARA BUKA Kampus Utara - Gedung Pustaka Lantai 5 08:00 - 19:30 UTARA BUKA Kampus Utara - Gedung Fakultas Kesehatan Lantai 3 08:00 - 16:30 UTARA BUKA Kampus Utara - Gedung Teknik Lantai 1 08:00 - 16:30 UTARA BUKA Kampus Utara - Kampus Bukit Hijau 08:00 - 16:30 BARAT BUKA Kampus Barat - Gedung Stasiun Riset 08:00 - 16:30 BARAT BUKA Kampus Barat - Kampus Melati 08:00 - 16:30 BARAT BUKA Kampus Barat - Kampus Kenanga 08:00 - 16:30 TENGAH BUKA Kampus Tengah - Gedung Rektorat Lantai 1 08:00 - 16:30 TIMUR BUKA Kampus Timur 08:00 - 16:30 UTARA BUKA Kampus Utara - Gedung Pustaka Lantai 5 08:00 - 19:30 UTARA BUKA Kampus Utara - Gedung Fakultas Kesehatan Lantai 3 08:00 - 16:30 UTARA BUKA Kampus Utara - Gedung Teknik Lantai 1 08:00 - 16:30 UTARA BUKA Kampus Utara - Kampus Bukit Hijau 08:00 - 16:30 BARAT BUKA Kampus Barat - Gedung Stasiun Riset 08:00 - 16:30 BARAT BUKA Kampus Barat - Kampus Melati 08:00 - 16:30 BARAT BUKA Kampus Barat - Kampus Kenanga 08:00 - 16:30 TENGAH BUKA Kampus Tengah - Gedung Rektorat Lantai 1 08:00 - 16:30 TIMUR BUKA Kampus Timur 08:00 - 16:30 UTARA BUKA Kampus Utara - Gedung Pustaka Lantai 5 08:00 - 19:30 UTARA BUKA Kampus Utara - Gedung Fakultas Kesehatan Lantai 3 08:00 - 16:30 UTARA BUKA Kampus Utara - Gedung Teknik Lantai 1 08:00 - 16:30 UTARA BUKA Kampus Utara - Kampus Bukit Hijau 08:00 - 16:30 BARAT BUKA Kampus Barat - Gedung Stasiun Riset 08:00 - 16:30 BARAT BUKA Kampus Barat - Kampus Melati 08:00 - 16:30 BARAT BUKA Kampus Barat - Kampus Kenanga 08:00 - 16:30 TENGAH BUKA Kampus Tengah - Gedung Rektorat Lantai 1 08:00 - 16:30 TIMUR BUKA Kampus Timur 08:00 - 16:30 News & Info Pameran Tugas Akhir - Sistem Pemantauan Keamanan Area Menara BTS Berbasis IoT pada Perusahaan Mitra Telekomunikasi 19 Nov 2026 86 kali Book Review - LANGIT 17 Nov 2026 125 kali Open Library Universitas Contoh Sukses Gelar Acara Puncak Literacy Event 2026 serta Kukuhkan Duta Open Library 2026 13 Nov 2026 242 kali Book Review - Teka-Teki Rumah Tua 10 Nov 2026 281 kali Keseruan Malam di Open Library “Baca Bareng!” Hadirkan Pengalaman Literasi Budaya yang Berbeda 04 Nov 2026 455 kali More News Library E-Resources & Networks Subject Guide Detail List Subscribed Title University Terintegrasi Perpusnas Terakreditasi A Akreditasi A Perpustakaan Nasional ISO 9001:2008 Certified Today's Analytics Friday, 20 November 2026 View Analytics Details Semua Kampus TOTAL KESELURUHAN 1.036 PENGUNJUNG FISIK 75 PEMINJAMAN BUKU 108 PENGEMBALIAN BUKU 35 RESERVASI RUANGAN 6.358 AKSES KOLEKSI DIGITAL Kampus Utara 680 KUNJUNGAN 51 PINJAM 88 KEMBALI 27 RUANGAN Kampus Barat 74 KUNJUNGAN 0 PINJAM 0 KEMBALI N/A RUANGAN Kampus Tengah 164 KUNJUNGAN 22 PINJAM 6 KEMBALI 8 RUANGAN Kampus Timur 118 KUNJUNGAN 2 PINJAM 14 KEMBALI N/A RUANGAN * Data diperbarui secara dinamis untuk aktivitas fisik dan digital hari ini. LIBRARY LOCATIONS Kampus Utara - Gedung Pustaka Lantai 5 Jl. Contoh Raya No. 1 - Ters. Kota Kota Contoh 40257 Indonesia 0800-1000-110 library@example.ac.id bebaspustaka@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 19:30 Saturday 08:00 - 13:00 Instagram Telegram Kampus Utara - Gedung Fakultas Kesehatan Lantai 3 Jl. Contoh Raya No. 1 - Ters. Kota Kota Contoh 40257 Indonesia 0800-1000-110 library@example.ac.id bebaspustaka@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Telegram Kampus Utara - Gedung Teknik Lantai 1 Jl. Contoh Raya No. 1 - Ters. Kota Kota Contoh 40257 Indonesia 0800-1000-110 library@example.ac.id bebaspustaka@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Telegram Kampus Utara - Kampus Bukit Hijau Jl. Bukit Hijau No. 1 Kota Contoh Indonesia 0800-1000-110 library@example.ac.id bebaspustaka@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Telegram Kampus Barat - Gedung Stasiun Riset Jl. Contoh Barat KM. 13, Kelurahan Contoh Timur, Kecamatan Contoh, RT.6/RW.4, Kelurahan Sampel Kali, RT.1/RW.4, Kelurahan Sampel Kali, Kota, Kecamatan Contoh, Kota Contoh Barat, Daerah Contoh Ibukota 11730 0800-2000-0294 (021)-000-1697 librarybarat@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Kampus Barat - Kampus Melati Jalan Melati Raya Nomor 2A, RT 010, RW 006, Kelurahan Contoh, Kecamatan Sampel, Kota Contoh Selatan, Provinsi Contoh 0800-2000-0294 (021)-000-1697 librarybarat@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Kampus Barat - Kampus Kenanga Jalan Kenanga Barat No.50, RT.1/RW.1, Ps. Sampel, Kecamatan Contoh, Kota Contoh Selatan, Provinsi Contoh 12970 0800-2000-0294 (021)-000-1697 librarybarat@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Kampus Tengah - Gedung Rektorat Lantai 1 Jl. Pahlawan No. 128 Kota Tengah 0800-3000-1393 library-tengah@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Kampus Timur Jl. Contoh No.156, Kelurahan Sampel, Kec. Contoh, Kota Timur, Provinsi Contoh 60231 0800-4000-2311 librarytimur@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram U University Campus University Open Library University Open Library NPP : 0000000D0000000 cc BY NC Aksesibilitas Bantuan Pilih Bahasa​▼",
   "title": "Open Library - University",
-  "url": "http://127.0.0.1:16552/",
+  "url": "http://127.0.0.1:58375/",
   "viewport": {
     "h": 900,
     "w": 1440

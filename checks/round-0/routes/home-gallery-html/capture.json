@@ -554,7 +554,7 @@
         },
         {
           "background": "#a29e8d",
-          "h": 3886,
+          "h": 3876,
           "pad": [
             30,
             30,
@@ -567,7 +567,7 @@
           "y": 6102
         }
       ],
-      "page_h": 9988,
+      "page_h": 9978,
       "page_w": 753,
       "type": {
         "body": 16,
@@ -595,7 +595,7 @@
         },
         {
           "background": "#fdfdfc",
-          "h": 3574,
+          "h": 3524,
           "heading": "Main Open Library Gallery",
           "pad": [
             14,
@@ -610,7 +610,7 @@
         },
         {
           "background": "#a29e8d",
-          "h": 4334,
+          "h": 4302,
           "pad": [
             30,
             30,
@@ -620,10 +620,10 @@
           "per_row": 2,
           "tag": "footer",
           "w": 390,
-          "y": 3773
+          "y": 3723
         }
       ],
-      "page_h": 8107,
+      "page_h": 8025,
       "page_w": 390,
       "type": {
         "body": 16,
@@ -636,99 +636,99 @@
   ],
   "links": [
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "University Open Library"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Home"
     },
     {
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "text": "Catalog"
     },
     {
-      "href": "http://127.0.0.1:16552/home/servicesandfacilities.html",
+      "href": "http://127.0.0.1:58375/home/servicesandfacilities.html",
       "text": "Services & Facilities"
     },
     {
-      "href": "http://127.0.0.1:16552/home/infografis.html",
+      "href": "http://127.0.0.1:58375/home/infografis.html",
       "text": "Library Guides"
     },
     {
-      "href": "http://127.0.0.1:16552/home/gallery.html",
+      "href": "http://127.0.0.1:58375/home/gallery.html",
       "text": "Gallery"
     },
     {
-      "href": "http://127.0.0.1:16552/home/gallery.html",
+      "href": "http://127.0.0.1:58375/home/gallery.html",
       "text": "Main Open Library Gallery"
     },
     {
-      "href": "http://127.0.0.1:16552/home/gallery.html",
+      "href": "http://127.0.0.1:58375/home/gallery.html",
       "text": "North Campus Gallery"
     },
     {
-      "href": "http://127.0.0.1:16552/home/gallery.html",
+      "href": "http://127.0.0.1:58375/home/gallery.html",
       "text": "West Campus Gallery"
     },
     {
-      "href": "http://127.0.0.1:16552/home/gallery.html",
+      "href": "http://127.0.0.1:58375/home/gallery.html",
       "text": "Central Campus Gallery"
     },
     {
-      "href": "http://127.0.0.1:16552/home/gallery.html",
+      "href": "http://127.0.0.1:58375/home/gallery.html",
       "text": "East Campus Gallery"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "News & Info"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "News & Information"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Important Information"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "About Us"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Profile"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Innovation"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Achievement"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Kaleidoscope"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Sign Up"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "ID"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "EN"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Home"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "0800-1000-110"
     },
     {
@@ -740,15 +740,15 @@
       "text": "bebaspustaka@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Telegram"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "0800-1000-110"
     },
     {
@@ -760,15 +760,15 @@
       "text": "bebaspustaka@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Telegram"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "0800-1000-110"
     },
     {
@@ -780,15 +780,15 @@
       "text": "bebaspustaka@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Telegram"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "0800-1000-110"
     },
     {
@@ -800,15 +800,15 @@
       "text": "bebaspustaka@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Telegram"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "0800-2000-0294"
     },
     {
@@ -816,11 +816,11 @@
       "text": "librarybarat@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "0800-2000-0294"
     },
     {
@@ -828,11 +828,11 @@
       "text": "librarybarat@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "0800-2000-0294"
     },
     {
@@ -840,11 +840,11 @@
       "text": "librarybarat@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "0800-3000-1393"
     },
     {
@@ -852,11 +852,11 @@
       "text": "library-tengah@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "0800-4000-2311"
     },
     {
@@ -864,11 +864,11 @@
       "text": "librarytimur@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "text": "Pilih Bahasa​▼"
     }
   ],
@@ -898,7 +898,7 @@
       "color": "#334155",
       "depth": 3,
       "font": "16px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "University Open Library"
     },
@@ -952,7 +952,7 @@
       "color": "#ffffff",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Home"
     },
@@ -966,7 +966,7 @@
       "color": "#ffffff",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/home/catalog.html",
+      "href": "http://127.0.0.1:58375/home/catalog.html",
       "tag": "a",
       "text": "Catalog"
     },
@@ -980,7 +980,7 @@
       "color": "#ffffff",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/home/servicesandfacilities.html",
+      "href": "http://127.0.0.1:58375/home/servicesandfacilities.html",
       "tag": "a",
       "text": "Services & Facilities"
     },
@@ -994,7 +994,7 @@
       "color": "#ffffff",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/home/infografis.html",
+      "href": "http://127.0.0.1:58375/home/infografis.html",
       "tag": "a",
       "text": "Library Guides"
     },
@@ -1009,7 +1009,7 @@
       "color": "#dc2626",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/home/gallery.html",
+      "href": "http://127.0.0.1:58375/home/gallery.html",
       "tag": "a",
       "text": "Gallery"
     },
@@ -1035,7 +1035,7 @@
       "color": "#ffffff",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "News & Info"
     },
@@ -1061,7 +1061,7 @@
       "color": "#ffffff",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "About Us"
     },
@@ -1102,7 +1102,7 @@
       "color": "#ffffff",
       "depth": 4,
       "font": "14px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Sign Up"
     },
@@ -1117,7 +1117,7 @@
       "color": "#dc2626",
       "depth": 5,
       "font": "13px 700",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "ID"
     },
@@ -1131,7 +1131,7 @@
       "color": "#ffffff",
       "depth": 5,
       "font": "13px 700",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "EN"
     },
@@ -1159,7 +1159,7 @@
       "color": "#718096",
       "depth": 4,
       "font": "13px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Home"
     },
@@ -1235,7 +1235,7 @@
       "color": "#334155",
       "depth": 5,
       "font": "16px 400",
-      "src": "http://127.0.0.1:16552/assets/gallery/hero.svg",
+      "src": "http://127.0.0.1:58375/assets/gallery/hero.svg",
       "tag": "img"
     },
     {
@@ -1273,7 +1273,7 @@
       "color": "#334155",
       "depth": 5,
       "font": "16px 400",
-      "src": "http://127.0.0.1:16552/assets/gallery/intro.svg",
+      "src": "http://127.0.0.1:58375/assets/gallery/intro.svg",
       "tag": "img"
     },
     {
@@ -1312,7 +1312,7 @@
       "color": "#334155",
       "depth": 5,
       "font": "16px 400",
-      "src": "http://127.0.0.1:16552/assets/gallery/a.svg",
+      "src": "http://127.0.0.1:58375/assets/gallery/a.svg",
       "tag": "img"
     },
     {
@@ -1363,7 +1363,7 @@
       "color": "#334155",
       "depth": 5,
       "font": "16px 400",
-      "src": "http://127.0.0.1:16552/assets/gallery/b.svg",
+      "src": "http://127.0.0.1:58375/assets/gallery/b.svg",
       "tag": "img"
     },
     {
@@ -1414,7 +1414,7 @@
       "color": "#334155",
       "depth": 5,
       "font": "16px 400",
-      "src": "http://127.0.0.1:16552/assets/gallery/c.svg",
+      "src": "http://127.0.0.1:58375/assets/gallery/c.svg",
       "tag": "img"
     },
     {
@@ -1465,7 +1465,7 @@
       "color": "#334155",
       "depth": 5,
       "font": "16px 400",
-      "src": "http://127.0.0.1:16552/assets/gallery/d.svg",
+      "src": "http://127.0.0.1:58375/assets/gallery/d.svg",
       "tag": "img"
     },
     {
@@ -1516,7 +1516,7 @@
       "color": "#334155",
       "depth": 5,
       "font": "16px 400",
-      "src": "http://127.0.0.1:16552/assets/gallery/e.svg",
+      "src": "http://127.0.0.1:58375/assets/gallery/e.svg",
       "tag": "img"
     },
     {
@@ -1567,7 +1567,7 @@
       "color": "#334155",
       "depth": 5,
       "font": "16px 400",
-      "src": "http://127.0.0.1:16552/assets/gallery/f.svg",
+      "src": "http://127.0.0.1:58375/assets/gallery/f.svg",
       "tag": "img"
     },
     {
@@ -1618,7 +1618,7 @@
       "color": "#334155",
       "depth": 5,
       "font": "16px 400",
-      "src": "http://127.0.0.1:16552/assets/gallery/g.svg",
+      "src": "http://127.0.0.1:58375/assets/gallery/g.svg",
       "tag": "img"
     },
     {
@@ -1669,7 +1669,7 @@
       "color": "#334155",
       "depth": 5,
       "font": "16px 400",
-      "src": "http://127.0.0.1:16552/assets/gallery/h.svg",
+      "src": "http://127.0.0.1:58375/assets/gallery/h.svg",
       "tag": "img"
     },
     {
@@ -1720,7 +1720,7 @@
       "color": "#334155",
       "depth": 5,
       "font": "16px 400",
-      "src": "http://127.0.0.1:16552/assets/gallery/i.svg",
+      "src": "http://127.0.0.1:58375/assets/gallery/i.svg",
       "tag": "img"
     },
     {
@@ -1746,7 +1746,7 @@
       "color": "#334155",
       "depth": 5,
       "font": "16px 400",
-      "src": "http://127.0.0.1:16552/assets/gallery/trophy.svg",
+      "src": "http://127.0.0.1:58375/assets/gallery/trophy.svg",
       "tag": "img"
     },
     {
@@ -1772,7 +1772,7 @@
       "color": "#334155",
       "depth": 5,
       "font": "16px 400",
-      "src": "http://127.0.0.1:16552/assets/gallery/cert.svg",
+      "src": "http://127.0.0.1:58375/assets/gallery/cert.svg",
       "tag": "img"
     },
     {
@@ -1837,7 +1837,7 @@
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "0800-1000-110"
     },
@@ -1891,7 +1891,7 @@
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -1918,7 +1918,7 @@
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Telegram"
     },
@@ -1969,7 +1969,7 @@
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "0800-1000-110"
     },
@@ -2023,7 +2023,7 @@
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -2050,7 +2050,7 @@
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Telegram"
     },
@@ -2101,7 +2101,7 @@
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "0800-1000-110"
     },
@@ -2155,7 +2155,7 @@
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -2182,7 +2182,7 @@
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Telegram"
     },
@@ -2233,7 +2233,7 @@
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "0800-1000-110"
     },
@@ -2287,7 +2287,7 @@
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -2314,7 +2314,7 @@
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Telegram"
     },
@@ -2365,7 +2365,7 @@
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "0800-2000-0294"
     },
@@ -2417,7 +2417,7 @@
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -2468,7 +2468,7 @@
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "0800-2000-0294"
     },
@@ -2520,7 +2520,7 @@
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -2571,7 +2571,7 @@
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "0800-2000-0294"
     },
@@ -2623,7 +2623,7 @@
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -2674,7 +2674,7 @@
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "0800-3000-1393"
     },
@@ -2714,7 +2714,7 @@
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -2765,7 +2765,7 @@
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "0800-4000-2311"
     },
@@ -2805,7 +2805,7 @@
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -2944,7 +2944,7 @@
       "color": "#000000",
       "depth": 3,
       "font": "13.3333px 400",
-      "href": "http://127.0.0.1:16552/",
+      "href": "http://127.0.0.1:58375/",
       "tag": "a",
       "text": "Pilih Bahasa​▼"
     }
@@ -2955,7 +2955,7 @@
   },
   "text": "University Open Library Home Catalog Services & Facilities Library Guides Gallery News & Info About Us Login (SSO) Sign Up ID | EN Home Main Open Library Gallery Main Open Library Gallery Dilihat 8.851 kali Area Baca Perpustakaan Area Ruang Diskusi, Open Discussion dan Mini Teater Perpustakaan Literasi Cafe Open Library One Stop Services Kegiatan Launching University Press Bookstore Area/Koleksi Corner Ekonomi dan Corner Integritas Kegiatan 1 Dekade University Literacy Event Kegiatan Kelas Literasi dan User Education Tahun 2023 Prestasi dan Penghargaan Pustakawan dan Perpustakaan Tahun 2023 LIBRARY LOCATIONS Kampus Utara - Gedung Pustaka Lantai 5 Jl. Contoh Raya No. 1 - Ters. Kota Kota Contoh 40257 Indonesia 0800-1000-110 library@example.ac.id bebaspustaka@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 19:30 Saturday 08:00 - 13:00 Instagram Telegram Kampus Utara - Gedung Fakultas Kesehatan Lantai 3 Jl. Contoh Raya No. 1 - Ters. Kota Kota Contoh 40257 Indonesia 0800-1000-110 library@example.ac.id bebaspustaka@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Telegram Kampus Utara - Gedung Teknik Lantai 1 Jl. Contoh Raya No. 1 - Ters. Kota Kota Contoh 40257 Indonesia 0800-1000-110 library@example.ac.id bebaspustaka@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Telegram Kampus Utara - Kampus Bukit Hijau Jl. Bukit Hijau No. 1 Kota Contoh Indonesia 0800-1000-110 library@example.ac.id bebaspustaka@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Telegram Kampus Barat - Gedung Stasiun Riset Jl. Contoh Barat KM. 13, Kelurahan Contoh Timur, Kecamatan Contoh, RT.6/RW.4, Kelurahan Sampel Kali, RT.1/RW.4, Kelurahan Sampel Kali, Kota, Kecamatan Contoh, Kota Contoh Barat, Daerah Contoh Ibukota 11730 0800-2000-0294 (021)-000-1697 librarybarat@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Kampus Barat - Kampus Melati Jalan Melati Raya Nomor 2A, RT 010, RW 006, Kelurahan Contoh, Kecamatan Sampel, Kota Contoh Selatan, Provinsi Contoh 0800-2000-0294 (021)-000-1697 librarybarat@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Kampus Barat - Kampus Kenanga Jalan Kenanga Barat No.50, RT.1/RW.1, Ps. Sampel, Kecamatan Contoh, Kota Contoh Selatan, Provinsi Contoh 12970 0800-2000-0294 (021)-000-1697 librarybarat@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Kampus Tengah - Gedung Rektorat Lantai 1 Jl. Pahlawan No. 128 Kota Tengah 0800-3000-1393 library-tengah@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Kampus Timur Jl. Contoh No.156, Kelurahan Sampel, Kec. Contoh, Kota Timur, Provinsi Contoh 60231 0800-4000-2311 librarytimur@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram U University Campus University Open Library University Open Library NPP : 0000000D0000000 cc BY NC Aksesibilitas Bantuan Pilih Bahasa​▼",
   "title": "Gallery - Open Library",
-  "url": "http://127.0.0.1:16552/home/gallery.html",
+  "url": "http://127.0.0.1:58375/home/gallery.html",
   "viewport": {
     "h": 900,
     "w": 1440

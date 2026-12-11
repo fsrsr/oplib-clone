@@ -1,5 +1,5 @@
 {
-  "revision": 8,
+  "revision": 13,
   "brief": {
     "question": "Rebuild the Telkom University Open Library website (home, catalog, services & facilities, library guides, gallery) as a static site matching the captured look, with dummy data for journals and content.",
     "purpose": "Visual/behavioural recreation for the person, using placeholders for logos/photos and dummy content.",
@@ -42,6 +42,6 @@
   ],
   "hypotheses": [],
   "findings": [],
-  "handoff": "Round 3 done, 79% overall. This round cleared the checker's notes on colours, text sizes, unnamed controls and missing lists. The slide dots are now numbered lists with labels; footer addresses and the registration number are now plain blocks (div) instead of paragraphs; footer cards use #ffffff08 and the hours labels #e0e0e0; the author line and info strip use #64748b; there is a hidden \"Pilih Bahasa\" language link at 13.3333px; desktop-only footer card padding is 25/24/26. Desktop home is now 89%. Remaining gaps: dummy words (by request), placeholder picture detail, the gallery at 768 (58%, cause unclear; the original page is wider than the screen there), and the phone home page at 74%.",
-  "updated": "2026-11-20T14:12:31Z"
+  "handoff": "Round 8: no code changes. The person was offered AI-generated gallery photos (~$2) and didn't answer; I decided to keep the placeholders because they asked for dummy data \"for efficiency\". The final check is still 80% overall: home 85, catalog 84, services 82, guides 83, gallery 66. The scores have stopped improving; what's left is dummy text and placeholder pictures. If the person later wants closer pictures, generate gallery/banner images and swap them in for the SVGs written by app/src/svg.mjs (gallerySvg).",
+  "updated": "2026-11-21T01:08:07Z"
 }

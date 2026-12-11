@@ -7,10 +7,10 @@
     "url": "https://openlibrary.telkomuniversity.ac.id/"
   },
   "stack": "Builder's choice",
-  "status": "building",
-  "note": "The builder stopped (Claude Code stopped: You've hit your 5-hour limit · resets 11:30pm (Asia/Bangkok)). Picking up where it left off…",
+  "status": "ready",
+  "note": "Ready: about 81% like the original, 10 of 10 claims hold. 2 questions about the original are still open.",
   "created_ms": 1795181568608,
-  "updated_ms": 1795184229685,
+  "updated_ms": 1796987693056,
   "checks": [
     {
       "round": 1,
@@ -293,6 +293,1510 @@
           "passed": true
         }
       ]
+    },
+    {
+      "round": 4,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 79.41232374753227,
+      "note": "start page: 85% (1440 px: 89% alike (layout 95%, detail 84%; page height 4907 vs 4891 px); 768 px: 89% alike (layout 92%, detail 85%; page height 9168 vs 9153 px); 390 px: 76% alike (layout 83%, detail 70%; page height 8561 vs 8555 px); text 69% alike; missing words: tel, bandung, jakarta, telkomuniversity, purwokerto, surabaya, geger, halimun, kalong, minangkabau, 0812, 80000; structure 70% alike; missing parts: 4 images) | /home/catalog.html: 83% (1440 px: 77% alike (layout 87%, detail 67%; page height 4690 vs 4623 px); 768 px: 88% alike (layout 91%, detail 85%; page height 9440 vs 9466 px); 390 px: 83% alike (layout 86%, detail 81%; page height 12000 vs 12000 px); text 80% alike; missing headings: \"AETHER\", \"ANALISIS LAYANAN E KONSELING APLIKASI HALODOC MENGGUNAKAN MODEL TTF DAN TECHNO COMPLEXITY..\"; missing words: telkomuniversity, tel, telkom, bandung, jakarta, 0812, 80000, 0811, 0821, 1910, 545, batu; structure 90% alike; missing parts: 7 images) | /home/servicesandfacilities.html: 81% (1440 px: 81% alike (layout 92%, detail 71%; page height 2910 vs 2910 px); 768 px: 80% alike (layout 92%, detail 69%; page height 5505 vs 5502 px); 390 px: 82% alike (layout 91%, detail 72%; page height 6498 vs 6504 px); text 74% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 81% alike; missing parts: 7 images) | /home/infografis.html: 83% (1440 px: 83% alike (layout 92%, detail 74%; page height 3227 vs 3224 px); 768 px: 89% alike (layout 96%, detail 83%; page height 5795 vs 5762 px); 390 px: 77% alike (layout 86%, detail 68%; page height 7580 vs 7599 px); text 73% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 84% alike; missing parts: 7 images) | /home/gallery.html: 65% (1440 px: 68% alike (layout 66%, detail 70%; page height 9327 vs 9318 px); 768 px: 58% alike (layout 58%, detail 58%; page height 10094 vs 9988 px); 390 px: 70% alike (layout 70%, detail 70%; page height 8012 vs 8035 px); text 71% alike; missing words: telkomuniversity, jakarta, tel, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 85% alike; missing parts: 7 images)",
+      "artifacts": [
+        "checks\\round-0\\screenshot-1440.png",
+        "checks\\round-0\\screenshot-768.png",
+        "checks\\round-0\\screenshot-390.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-390.png"
+      ],
+      "at_ms": 1795222892960,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 84.80478862019844
+        },
+        {
+          "name": "/home/catalog.html",
+          "dir": "routes/home-catalog-html",
+          "similarity": 82.77754477476041
+        },
+        {
+          "name": "/home/servicesandfacilities.html",
+          "dir": "routes/home-servicesandfacilities-html",
+          "similarity": 81.08408521769663
+        },
+        {
+          "name": "/home/infografis.html",
+          "dir": "routes/home-infografis-html",
+          "similarity": 83.07553811134788
+        },
+        {
+          "name": "/home/gallery.html",
+          "dir": "routes/home-gallery-html",
+          "similarity": 65.31966201365795
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 79.7667973864164,
+      "note": "start page: 85% (1440 px: 89% alike (layout 95%, detail 84%; page height 4907 vs 4891 px); 768 px: 89% alike (layout 92%, detail 85%; page height 9168 vs 9153 px); 390 px: 76% alike (layout 83%, detail 70%; page height 8561 vs 8555 px); text 69% alike; missing words: tel, bandung, jakarta, telkomuniversity, purwokerto, surabaya, geger, halimun, kalong, minangkabau, 0812, 80000; structure 70% alike; missing parts: 4 images) | /home/catalog.html: 85% (1440 px: 82% alike (layout 91%, detail 73%; page height 4690 vs 4660 px); 768 px: 88% alike (layout 91%, detail 85%; page height 9440 vs 9466 px); 390 px: 83% alike (layout 86%, detail 81%; page height 12000 vs 12000 px); text 80% alike; missing headings: \"AETHER\", \"ANALISIS LAYANAN E KONSELING APLIKASI HALODOC MENGGUNAKAN MODEL TTF DAN TECHNO COMPLEXITY..\"; missing words: telkomuniversity, tel, telkom, bandung, jakarta, 0812, 80000, 0811, 0821, 1910, 545, batu; structure 90% alike; missing parts: 7 images) | /home/servicesandfacilities.html: 81% (1440 px: 81% alike (layout 92%, detail 71%; page height 2910 vs 2910 px); 768 px: 80% alike (layout 92%, detail 69%; page height 5505 vs 5502 px); 390 px: 82% alike (layout 91%, detail 72%; page height 6498 vs 6504 px); text 74% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 81% alike; missing parts: 7 images) | /home/infografis.html: 83% (1440 px: 83% alike (layout 92%, detail 74%; page height 3227 vs 3224 px); 768 px: 89% alike (layout 96%, detail 83%; page height 5795 vs 5762 px); 390 px: 77% alike (layout 86%, detail 68%; page height 7580 vs 7599 px); text 73% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 84% alike; missing parts: 7 images) | /home/gallery.html: 65% (1440 px: 68% alike (layout 66%, detail 70%; page height 9327 vs 9318 px); 768 px: 58% alike (layout 58%, detail 58%; page height 10094 vs 9988 px); 390 px: 70% alike (layout 70%, detail 70%; page height 8012 vs 8035 px); text 71% alike; missing words: telkomuniversity, jakarta, tel, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 85% alike; missing parts: 7 images)",
+      "artifacts": [
+        "checks\\round-0\\screenshot-1440.png",
+        "checks\\round-0\\screenshot-768.png",
+        "checks\\round-0\\screenshot-390.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-390.png"
+      ],
+      "at_ms": 1795223050242,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 84.8065119773291
+        },
+        {
+          "name": "/home/catalog.html",
+          "dir": "routes/home-catalog-html",
+          "similarity": 84.54819032651199
+        },
+        {
+          "name": "/home/servicesandfacilities.html",
+          "dir": "routes/home-servicesandfacilities-html",
+          "similarity": 81.08408450323512
+        },
+        {
+          "name": "/home/infografis.html",
+          "dir": "routes/home-infografis-html",
+          "similarity": 83.07553811134788
+        },
+        {
+          "name": "/home/gallery.html",
+          "dir": "routes/home-gallery-html",
+          "similarity": 65.31966201365795
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 79.81780178751976,
+      "note": "start page: 85% (1440 px: 89% alike (layout 95%, detail 84%; page height 4907 vs 4891 px); 768 px: 89% alike (layout 92%, detail 85%; page height 9168 vs 9153 px); 390 px: 76% alike (layout 83%, detail 70%; page height 8561 vs 8555 px); text 69% alike; missing words: tel, bandung, jakarta, telkomuniversity, purwokerto, surabaya, geger, halimun, kalong, minangkabau, 0812, 80000; structure 70% alike; missing parts: 4 images) | /home/catalog.html: 85% (1440 px: 82% alike (layout 91%, detail 73%; page height 4690 vs 4660 px); 768 px: 88% alike (layout 91%, detail 85%; page height 9440 vs 9466 px); 390 px: 83% alike (layout 86%, detail 81%; page height 12000 vs 12000 px); text 80% alike; missing headings: \"AETHER\", \"ANALISIS LAYANAN E KONSELING APLIKASI HALODOC MENGGUNAKAN MODEL TTF DAN TECHNO COMPLEXITY..\"; missing words: telkomuniversity, tel, telkom, bandung, jakarta, 0812, 80000, 0811, 0821, 1910, 545, batu; structure 90% alike; missing parts: 7 images) | /home/servicesandfacilities.html: 81% (1440 px: 81% alike (layout 92%, detail 71%; page height 2910 vs 2910 px); 768 px: 80% alike (layout 92%, detail 69%; page height 5505 vs 5502 px); 390 px: 82% alike (layout 91%, detail 72%; page height 6498 vs 6504 px); text 74% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 81% alike; missing parts: 7 images) | /home/infografis.html: 83% (1440 px: 83% alike (layout 92%, detail 74%; page height 3227 vs 3224 px); 768 px: 89% alike (layout 96%, detail 83%; page height 5795 vs 5762 px); 390 px: 77% alike (layout 86%, detail 68%; page height 7580 vs 7599 px); text 73% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 84% alike; missing parts: 7 images) | /home/gallery.html: 66% (1440 px: 68% alike (layout 66%, detail 71%; page height 9327 vs 9318 px); 768 px: 59% alike (layout 58%, detail 59%; page height 10094 vs 9988 px); 390 px: 70% alike (layout 70%, detail 70%; page height 8012 vs 8035 px); text 71% alike; missing words: telkomuniversity, jakarta, tel, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 85% alike; missing parts: 7 images)",
+      "artifacts": [
+        "checks\\round-0\\screenshot-1440.png",
+        "checks\\round-0\\screenshot-768.png",
+        "checks\\round-0\\screenshot-390.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-390.png"
+      ],
+      "at_ms": 1795223143965,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 84.81997068910526
+        },
+        {
+          "name": "/home/catalog.html",
+          "dir": "routes/home-catalog-html",
+          "similarity": 84.54819032651199
+        },
+        {
+          "name": "/home/servicesandfacilities.html",
+          "dir": "routes/home-servicesandfacilities-html",
+          "similarity": 81.08408521769663
+        },
+        {
+          "name": "/home/infografis.html",
+          "dir": "routes/home-infografis-html",
+          "similarity": 83.07553999933005
+        },
+        {
+          "name": "/home/gallery.html",
+          "dir": "routes/home-gallery-html",
+          "similarity": 65.56122270495486
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 80.0274074011472,
+      "note": "start page: 85% (1440 px: 89% alike (layout 95%, detail 84%; page height 4907 vs 4891 px); 768 px: 89% alike (layout 93%, detail 86%; page height 9168 vs 9143 px); 390 px: 76% alike (layout 83%, detail 70%; page height 8561 vs 8555 px); text 69% alike; missing words: tel, bandung, jakarta, telkomuniversity, purwokerto, surabaya, geger, halimun, kalong, minangkabau, 0812, 80000; structure 70% alike; missing parts: 4 images) | /home/catalog.html: 84% (1440 px: 82% alike (layout 91%, detail 73%; page height 4690 vs 4660 px); 768 px: 87% alike (layout 91%, detail 84%; page height 9440 vs 9456 px); 390 px: 83% alike (layout 86%, detail 81%; page height 12000 vs 12000 px); text 80% alike; missing headings: \"AETHER\", \"ANALISIS LAYANAN E KONSELING APLIKASI HALODOC MENGGUNAKAN MODEL TTF DAN TECHNO COMPLEXITY..\"; missing words: telkomuniversity, tel, telkom, bandung, jakarta, 0812, 80000, 0811, 0821, 1910, 545, batu; structure 90% alike; missing parts: 7 images) | /home/servicesandfacilities.html: 82% (1440 px: 81% alike (layout 92%, detail 71%; page height 2910 vs 2910 px); 768 px: 82% alike (layout 92%, detail 71%; page height 5505 vs 5492 px); 390 px: 82% alike (layout 91%, detail 72%; page height 6498 vs 6504 px); text 74% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 81% alike; missing parts: 7 images) | /home/infografis.html: 83% (1440 px: 83% alike (layout 92%, detail 74%; page height 3227 vs 3224 px); 768 px: 90% alike (layout 96%, detail 83%; page height 5795 vs 5752 px); 390 px: 77% alike (layout 86%, detail 68%; page height 7580 vs 7599 px); text 73% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 84% alike; missing parts: 7 images) | /home/gallery.html: 66% (1440 px: 68% alike (layout 66%, detail 71%; page height 9327 vs 9318 px); 768 px: 60% alike (layout 58%, detail 61%; page height 10094 vs 9978 px); 390 px: 70% alike (layout 70%, detail 70%; page height 8012 vs 8035 px); text 71% alike; missing words: telkomuniversity, jakarta, tel, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 85% alike; missing parts: 7 images)",
+      "artifacts": [
+        "checks\\round-0\\screenshot-1440.png",
+        "checks\\round-0\\screenshot-768.png",
+        "checks\\round-0\\screenshot-390.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-390.png"
+      ],
+      "at_ms": 1795223251715,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 84.99276225531844
+        },
+        {
+          "name": "/home/catalog.html",
+          "dir": "routes/home-catalog-html",
+          "similarity": 84.34285551213088
+        },
+        {
+          "name": "/home/servicesandfacilities.html",
+          "dir": "routes/home-servicesandfacilities-html",
+          "similarity": 81.53853369144811
+        },
+        {
+          "name": "/home/infografis.html",
+          "dir": "routes/home-infografis-html",
+          "similarity": 83.29447440693214
+        },
+        {
+          "name": "/home/gallery.html",
+          "dir": "routes/home-gallery-html",
+          "similarity": 65.9684111399065
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 80.0274074011472,
+      "note": "start page: 85% (1440 px: 89% alike (layout 95%, detail 84%; page height 4907 vs 4891 px); 768 px: 89% alike (layout 93%, detail 86%; page height 9168 vs 9143 px); 390 px: 76% alike (layout 83%, detail 70%; page height 8561 vs 8555 px); text 69% alike; missing words: tel, bandung, jakarta, telkomuniversity, purwokerto, surabaya, geger, halimun, kalong, minangkabau, 0812, 80000; structure 70% alike; missing parts: 4 images) | /home/catalog.html: 84% (1440 px: 82% alike (layout 91%, detail 73%; page height 4690 vs 4660 px); 768 px: 87% alike (layout 91%, detail 84%; page height 9440 vs 9456 px); 390 px: 83% alike (layout 86%, detail 81%; page height 12000 vs 12000 px); text 80% alike; missing headings: \"AETHER\", \"ANALISIS LAYANAN E KONSELING APLIKASI HALODOC MENGGUNAKAN MODEL TTF DAN TECHNO COMPLEXITY..\"; missing words: telkomuniversity, tel, telkom, bandung, jakarta, 0812, 80000, 0811, 0821, 1910, 545, batu; structure 90% alike; missing parts: 7 images) | /home/servicesandfacilities.html: 82% (1440 px: 81% alike (layout 92%, detail 71%; page height 2910 vs 2910 px); 768 px: 82% alike (layout 92%, detail 71%; page height 5505 vs 5492 px); 390 px: 82% alike (layout 91%, detail 72%; page height 6498 vs 6504 px); text 74% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 81% alike; missing parts: 7 images) | /home/infografis.html: 83% (1440 px: 83% alike (layout 92%, detail 74%; page height 3227 vs 3224 px); 768 px: 90% alike (layout 96%, detail 83%; page height 5795 vs 5752 px); 390 px: 77% alike (layout 86%, detail 68%; page height 7580 vs 7599 px); text 73% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 84% alike; missing parts: 7 images) | /home/gallery.html: 66% (1440 px: 68% alike (layout 66%, detail 71%; page height 9327 vs 9318 px); 768 px: 60% alike (layout 58%, detail 61%; page height 10094 vs 9978 px); 390 px: 70% alike (layout 70%, detail 70%; page height 8012 vs 8035 px); text 71% alike; missing words: telkomuniversity, jakarta, tel, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 85% alike; missing parts: 7 images)",
+      "artifacts": [
+        "checks\\round-0\\screenshot-1440.png",
+        "checks\\round-0\\screenshot-768.png",
+        "checks\\round-0\\screenshot-390.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-390.png"
+      ],
+      "at_ms": 1795223251715,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 84.99276225531844
+        },
+        {
+          "name": "/home/catalog.html",
+          "dir": "routes/home-catalog-html",
+          "similarity": 84.34285551213088
+        },
+        {
+          "name": "/home/servicesandfacilities.html",
+          "dir": "routes/home-servicesandfacilities-html",
+          "similarity": 81.53853369144811
+        },
+        {
+          "name": "/home/infografis.html",
+          "dir": "routes/home-infografis-html",
+          "similarity": 83.29447440693214
+        },
+        {
+          "name": "/home/gallery.html",
+          "dir": "routes/home-gallery-html",
+          "similarity": 65.9684111399065
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 9,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 80.0274074011472,
+      "note": "start page: 85% (1440 px: 89% alike (layout 95%, detail 84%; page height 4907 vs 4891 px); 768 px: 89% alike (layout 93%, detail 86%; page height 9168 vs 9143 px); 390 px: 76% alike (layout 83%, detail 70%; page height 8561 vs 8555 px); text 69% alike; missing words: tel, bandung, jakarta, telkomuniversity, purwokerto, surabaya, geger, halimun, kalong, minangkabau, 0812, 80000; structure 70% alike; missing parts: 4 images) | /home/catalog.html: 84% (1440 px: 82% alike (layout 91%, detail 73%; page height 4690 vs 4660 px); 768 px: 87% alike (layout 91%, detail 84%; page height 9440 vs 9456 px); 390 px: 83% alike (layout 86%, detail 81%; page height 12000 vs 12000 px); text 80% alike; missing headings: \"AETHER\", \"ANALISIS LAYANAN E KONSELING APLIKASI HALODOC MENGGUNAKAN MODEL TTF DAN TECHNO COMPLEXITY..\"; missing words: telkomuniversity, tel, telkom, bandung, jakarta, 0812, 80000, 0811, 0821, 1910, 545, batu; structure 90% alike; missing parts: 7 images) | /home/servicesandfacilities.html: 82% (1440 px: 81% alike (layout 92%, detail 71%; page height 2910 vs 2910 px); 768 px: 82% alike (layout 92%, detail 71%; page height 5505 vs 5492 px); 390 px: 82% alike (layout 91%, detail 72%; page height 6498 vs 6504 px); text 74% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 81% alike; missing parts: 7 images) | /home/infografis.html: 83% (1440 px: 83% alike (layout 92%, detail 74%; page height 3227 vs 3224 px); 768 px: 90% alike (layout 96%, detail 83%; page height 5795 vs 5752 px); 390 px: 77% alike (layout 86%, detail 68%; page height 7580 vs 7599 px); text 73% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 84% alike; missing parts: 7 images) | /home/gallery.html: 66% (1440 px: 68% alike (layout 66%, detail 71%; page height 9327 vs 9318 px); 768 px: 60% alike (layout 58%, detail 61%; page height 10094 vs 9978 px); 390 px: 70% alike (layout 70%, detail 70%; page height 8012 vs 8035 px); text 71% alike; missing words: telkomuniversity, jakarta, tel, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 85% alike; missing parts: 7 images)",
+      "artifacts": [
+        "checks\\round-0\\screenshot-1440.png",
+        "checks\\round-0\\screenshot-768.png",
+        "checks\\round-0\\screenshot-390.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-390.png"
+      ],
+      "at_ms": 1795223251715,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 84.99276225531844
+        },
+        {
+          "name": "/home/catalog.html",
+          "dir": "routes/home-catalog-html",
+          "similarity": 84.34285551213088
+        },
+        {
+          "name": "/home/servicesandfacilities.html",
+          "dir": "routes/home-servicesandfacilities-html",
+          "similarity": 81.53853369144811
+        },
+        {
+          "name": "/home/infografis.html",
+          "dir": "routes/home-infografis-html",
+          "similarity": 83.29447440693214
+        },
+        {
+          "name": "/home/gallery.html",
+          "dir": "routes/home-gallery-html",
+          "similarity": 65.9684111399065
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 10,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 80.0274074011472,
+      "note": "start page: 85% (1440 px: 89% alike (layout 95%, detail 84%; page height 4907 vs 4891 px); 768 px: 89% alike (layout 93%, detail 86%; page height 9168 vs 9143 px); 390 px: 76% alike (layout 83%, detail 70%; page height 8561 vs 8555 px); text 69% alike; missing words: tel, bandung, jakarta, telkomuniversity, purwokerto, surabaya, geger, halimun, kalong, minangkabau, 0812, 80000; structure 70% alike; missing parts: 4 images) | /home/catalog.html: 84% (1440 px: 82% alike (layout 91%, detail 73%; page height 4690 vs 4660 px); 768 px: 87% alike (layout 91%, detail 84%; page height 9440 vs 9456 px); 390 px: 83% alike (layout 86%, detail 81%; page height 12000 vs 12000 px); text 80% alike; missing headings: \"AETHER\", \"ANALISIS LAYANAN E KONSELING APLIKASI HALODOC MENGGUNAKAN MODEL TTF DAN TECHNO COMPLEXITY..\"; missing words: telkomuniversity, tel, telkom, bandung, jakarta, 0812, 80000, 0811, 0821, 1910, 545, batu; structure 90% alike; missing parts: 7 images) | /home/servicesandfacilities.html: 82% (1440 px: 81% alike (layout 92%, detail 71%; page height 2910 vs 2910 px); 768 px: 82% alike (layout 92%, detail 71%; page height 5505 vs 5492 px); 390 px: 82% alike (layout 91%, detail 72%; page height 6498 vs 6504 px); text 74% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 81% alike; missing parts: 7 images) | /home/infografis.html: 83% (1440 px: 83% alike (layout 92%, detail 74%; page height 3227 vs 3224 px); 768 px: 90% alike (layout 96%, detail 83%; page height 5795 vs 5752 px); 390 px: 77% alike (layout 86%, detail 68%; page height 7580 vs 7599 px); text 73% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 84% alike; missing parts: 7 images) | /home/gallery.html: 66% (1440 px: 68% alike (layout 66%, detail 71%; page height 9327 vs 9318 px); 768 px: 60% alike (layout 58%, detail 61%; page height 10094 vs 9978 px); 390 px: 70% alike (layout 70%, detail 70%; page height 8012 vs 8035 px); text 71% alike; missing words: telkomuniversity, jakarta, tel, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 85% alike; missing parts: 7 images)",
+      "artifacts": [
+        "checks\\round-0\\screenshot-1440.png",
+        "checks\\round-0\\screenshot-768.png",
+        "checks\\round-0\\screenshot-390.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-390.png"
+      ],
+      "at_ms": 1795223251715,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 84.99276225531844
+        },
+        {
+          "name": "/home/catalog.html",
+          "dir": "routes/home-catalog-html",
+          "similarity": 84.34285551213088
+        },
+        {
+          "name": "/home/servicesandfacilities.html",
+          "dir": "routes/home-servicesandfacilities-html",
+          "similarity": 81.53853369144811
+        },
+        {
+          "name": "/home/infografis.html",
+          "dir": "routes/home-infografis-html",
+          "similarity": 83.29447440693214
+        },
+        {
+          "name": "/home/gallery.html",
+          "dir": "routes/home-gallery-html",
+          "similarity": 65.9684111399065
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 11,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 80.02131434878524,
+      "note": "start page: 85% (1440 px: 89% alike (layout 95%, detail 84%; page height 4907 vs 4891 px); 768 px: 89% alike (layout 93%, detail 86%; page height 9168 vs 9143 px); 390 px: 76% alike (layout 83%, detail 70%; page height 8561 vs 8555 px); text 69% alike; missing words: tel, bandung, jakarta, telkomuniversity, purwokerto, surabaya, geger, halimun, kalong, minangkabau, 0812, 80000; structure 70% alike; missing parts: 4 images) | /home/catalog.html: 84% (1440 px: 82% alike (layout 91%, detail 73%; page height 4690 vs 4660 px); 768 px: 87% alike (layout 91%, detail 84%; page height 9440 vs 9456 px); 390 px: 83% alike (layout 86%, detail 81%; page height 12000 vs 12000 px); text 80% alike; missing headings: \"AETHER\", \"ANALISIS LAYANAN E KONSELING APLIKASI HALODOC MENGGUNAKAN MODEL TTF DAN TECHNO COMPLEXITY..\"; missing words: telkomuniversity, tel, telkom, bandung, jakarta, 0812, 80000, 0811, 0821, 1910, 545, batu; structure 90% alike; missing parts: 7 images) | /home/servicesandfacilities.html: 82% (1440 px: 81% alike (layout 92%, detail 71%; page height 2910 vs 2910 px); 768 px: 82% alike (layout 92%, detail 71%; page height 5505 vs 5492 px); 390 px: 82% alike (layout 91%, detail 72%; page height 6498 vs 6504 px); text 74% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 81% alike; missing parts: 7 images) | /home/infografis.html: 83% (1440 px: 83% alike (layout 92%, detail 74%; page height 3227 vs 3224 px); 768 px: 90% alike (layout 96%, detail 83%; page height 5795 vs 5752 px); 390 px: 77% alike (layout 86%, detail 68%; page height 7580 vs 7599 px); text 73% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 84% alike; missing parts: 7 images) | /home/gallery.html: 66% (1440 px: 68% alike (layout 66%, detail 71%; page height 9327 vs 9318 px); 768 px: 60% alike (layout 58%, detail 61%; page height 10094 vs 9978 px); 390 px: 70% alike (layout 70%, detail 70%; page height 8012 vs 8035 px); text 71% alike; missing words: telkomuniversity, jakarta, tel, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 85% alike; missing parts: 7 images)",
+      "artifacts": [
+        "checks\\round-0\\screenshot-1440.png",
+        "checks\\round-0\\screenshot-768.png",
+        "checks\\round-0\\screenshot-390.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-390.png"
+      ],
+      "at_ms": 1795224663165,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 84.96229754558597
+        },
+        {
+          "name": "/home/catalog.html",
+          "dir": "routes/home-catalog-html",
+          "similarity": 84.34285567451504
+        },
+        {
+          "name": "/home/servicesandfacilities.html",
+          "dir": "routes/home-servicesandfacilities-html",
+          "similarity": 81.5385329769866
+        },
+        {
+          "name": "/home/infografis.html",
+          "dir": "routes/home-infografis-html",
+          "similarity": 83.29447440693214
+        },
+        {
+          "name": "/home/gallery.html",
+          "dir": "routes/home-gallery-html",
+          "similarity": 65.9684111399065
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 12,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 80.02131434878524,
+      "note": "start page: 85% (1440 px: 89% alike (layout 95%, detail 84%; page height 4907 vs 4891 px); 768 px: 89% alike (layout 93%, detail 86%; page height 9168 vs 9143 px); 390 px: 76% alike (layout 83%, detail 70%; page height 8561 vs 8555 px); text 69% alike; missing words: tel, bandung, jakarta, telkomuniversity, purwokerto, surabaya, geger, halimun, kalong, minangkabau, 0812, 80000; structure 70% alike; missing parts: 4 images) | /home/catalog.html: 84% (1440 px: 82% alike (layout 91%, detail 73%; page height 4690 vs 4660 px); 768 px: 87% alike (layout 91%, detail 84%; page height 9440 vs 9456 px); 390 px: 83% alike (layout 86%, detail 81%; page height 12000 vs 12000 px); text 80% alike; missing headings: \"AETHER\", \"ANALISIS LAYANAN E KONSELING APLIKASI HALODOC MENGGUNAKAN MODEL TTF DAN TECHNO COMPLEXITY..\"; missing words: telkomuniversity, tel, telkom, bandung, jakarta, 0812, 80000, 0811, 0821, 1910, 545, batu; structure 90% alike; missing parts: 7 images) | /home/servicesandfacilities.html: 82% (1440 px: 81% alike (layout 92%, detail 71%; page height 2910 vs 2910 px); 768 px: 82% alike (layout 92%, detail 71%; page height 5505 vs 5492 px); 390 px: 82% alike (layout 91%, detail 72%; page height 6498 vs 6504 px); text 74% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 81% alike; missing parts: 7 images) | /home/infografis.html: 83% (1440 px: 83% alike (layout 92%, detail 74%; page height 3227 vs 3224 px); 768 px: 90% alike (layout 96%, detail 83%; page height 5795 vs 5752 px); 390 px: 77% alike (layout 86%, detail 68%; page height 7580 vs 7599 px); text 73% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 84% alike; missing parts: 7 images) | /home/gallery.html: 66% (1440 px: 68% alike (layout 66%, detail 71%; page height 9327 vs 9318 px); 768 px: 60% alike (layout 58%, detail 61%; page height 10094 vs 9978 px); 390 px: 70% alike (layout 70%, detail 70%; page height 8012 vs 8035 px); text 71% alike; missing words: telkomuniversity, jakarta, tel, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 85% alike; missing parts: 7 images)",
+      "artifacts": [
+        "checks\\round-0\\screenshot-1440.png",
+        "checks\\round-0\\screenshot-768.png",
+        "checks\\round-0\\screenshot-390.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-390.png"
+      ],
+      "at_ms": 1795224663165,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 84.96229754558597
+        },
+        {
+          "name": "/home/catalog.html",
+          "dir": "routes/home-catalog-html",
+          "similarity": 84.34285567451504
+        },
+        {
+          "name": "/home/servicesandfacilities.html",
+          "dir": "routes/home-servicesandfacilities-html",
+          "similarity": 81.5385329769866
+        },
+        {
+          "name": "/home/infografis.html",
+          "dir": "routes/home-infografis-html",
+          "similarity": 83.29447440693214
+        },
+        {
+          "name": "/home/gallery.html",
+          "dir": "routes/home-gallery-html",
+          "similarity": 65.9684111399065
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 13,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 80.0154357982047,
+      "note": "start page: 85% (1440 px: 89% alike (layout 95%, detail 84%; page height 4907 vs 4891 px); 768 px: 89% alike (layout 93%, detail 86%; page height 9168 vs 9143 px); 390 px: 76% alike (layout 83%, detail 70%; page height 8561 vs 8555 px); text 69% alike; missing words: tel, bandung, jakarta, telkomuniversity, purwokerto, surabaya, geger, halimun, kalong, minangkabau, 0812, 80000; structure 70% alike; missing parts: 4 images) | /home/catalog.html: 84% (1440 px: 82% alike (layout 91%, detail 73%; page height 4690 vs 4660 px); 768 px: 87% alike (layout 91%, detail 84%; page height 9440 vs 9456 px); 390 px: 83% alike (layout 86%, detail 81%; page height 12000 vs 12000 px); text 80% alike; missing headings: \"AETHER\", \"ANALISIS LAYANAN E KONSELING APLIKASI HALODOC MENGGUNAKAN MODEL TTF DAN TECHNO COMPLEXITY..\"; missing words: telkomuniversity, tel, telkom, bandung, jakarta, 0812, 80000, 0811, 0821, 1910, 545, batu; structure 90% alike; missing parts: 7 images) | /home/servicesandfacilities.html: 82% (1440 px: 81% alike (layout 92%, detail 71%; page height 2910 vs 2910 px); 768 px: 82% alike (layout 92%, detail 71%; page height 5505 vs 5492 px); 390 px: 82% alike (layout 91%, detail 72%; page height 6498 vs 6504 px); text 74% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 81% alike; missing parts: 7 images) | /home/infografis.html: 83% (1440 px: 83% alike (layout 92%, detail 74%; page height 3227 vs 3224 px); 768 px: 90% alike (layout 96%, detail 83%; page height 5795 vs 5752 px); 390 px: 77% alike (layout 86%, detail 68%; page height 7580 vs 7599 px); text 73% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 84% alike; missing parts: 7 images) | /home/gallery.html: 66% (1440 px: 68% alike (layout 66%, detail 71%; page height 9327 vs 9318 px); 768 px: 60% alike (layout 58%, detail 61%; page height 10094 vs 9978 px); 390 px: 70% alike (layout 70%, detail 70%; page height 8012 vs 8035 px); text 71% alike; missing words: telkomuniversity, jakarta, tel, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 85% alike; missing parts: 7 images)",
+      "artifacts": [
+        "checks\\round-0\\screenshot-1440.png",
+        "checks\\round-0\\screenshot-768.png",
+        "checks\\round-0\\screenshot-390.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-390.png"
+      ],
+      "at_ms": 1796987321104,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 84.93290495506737
+        },
+        {
+          "name": "/home/catalog.html",
+          "dir": "routes/home-catalog-html",
+          "similarity": 84.34285551213088
+        },
+        {
+          "name": "/home/servicesandfacilities.html",
+          "dir": "routes/home-servicesandfacilities-html",
+          "similarity": 81.5385329769866
+        },
+        {
+          "name": "/home/infografis.html",
+          "dir": "routes/home-infografis-html",
+          "similarity": 83.29447440693214
+        },
+        {
+          "name": "/home/gallery.html",
+          "dir": "routes/home-gallery-html",
+          "similarity": 65.9684111399065
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 14,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 80.0154357982047,
+      "note": "start page: 85% (1440 px: 89% alike (layout 95%, detail 84%; page height 4907 vs 4891 px); 768 px: 89% alike (layout 93%, detail 86%; page height 9168 vs 9143 px); 390 px: 76% alike (layout 83%, detail 70%; page height 8561 vs 8555 px); text 69% alike; missing words: tel, bandung, jakarta, telkomuniversity, purwokerto, surabaya, geger, halimun, kalong, minangkabau, 0812, 80000; structure 70% alike; missing parts: 4 images) | /home/catalog.html: 84% (1440 px: 82% alike (layout 91%, detail 73%; page height 4690 vs 4660 px); 768 px: 87% alike (layout 91%, detail 84%; page height 9440 vs 9456 px); 390 px: 83% alike (layout 86%, detail 81%; page height 12000 vs 12000 px); text 80% alike; missing headings: \"AETHER\", \"ANALISIS LAYANAN E KONSELING APLIKASI HALODOC MENGGUNAKAN MODEL TTF DAN TECHNO COMPLEXITY..\"; missing words: telkomuniversity, tel, telkom, bandung, jakarta, 0812, 80000, 0811, 0821, 1910, 545, batu; structure 90% alike; missing parts: 7 images) | /home/servicesandfacilities.html: 82% (1440 px: 81% alike (layout 92%, detail 71%; page height 2910 vs 2910 px); 768 px: 82% alike (layout 92%, detail 71%; page height 5505 vs 5492 px); 390 px: 82% alike (layout 91%, detail 72%; page height 6498 vs 6504 px); text 74% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 81% alike; missing parts: 7 images) | /home/infografis.html: 83% (1440 px: 83% alike (layout 92%, detail 74%; page height 3227 vs 3224 px); 768 px: 90% alike (layout 96%, detail 83%; page height 5795 vs 5752 px); 390 px: 77% alike (layout 86%, detail 68%; page height 7580 vs 7599 px); text 73% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 84% alike; missing parts: 7 images) | /home/gallery.html: 66% (1440 px: 68% alike (layout 66%, detail 71%; page height 9327 vs 9318 px); 768 px: 60% alike (layout 58%, detail 61%; page height 10094 vs 9978 px); 390 px: 70% alike (layout 70%, detail 70%; page height 8012 vs 8035 px); text 71% alike; missing words: telkomuniversity, jakarta, tel, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 85% alike; missing parts: 7 images)",
+      "artifacts": [
+        "checks\\round-0\\screenshot-1440.png",
+        "checks\\round-0\\screenshot-768.png",
+        "checks\\round-0\\screenshot-390.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-390.png"
+      ],
+      "at_ms": 1796987321104,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 84.93290495506737
+        },
+        {
+          "name": "/home/catalog.html",
+          "dir": "routes/home-catalog-html",
+          "similarity": 84.34285551213088
+        },
+        {
+          "name": "/home/servicesandfacilities.html",
+          "dir": "routes/home-servicesandfacilities-html",
+          "similarity": 81.5385329769866
+        },
+        {
+          "name": "/home/infografis.html",
+          "dir": "routes/home-infografis-html",
+          "similarity": 83.29447440693214
+        },
+        {
+          "name": "/home/gallery.html",
+          "dir": "routes/home-gallery-html",
+          "similarity": 65.9684111399065
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 15,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 80.49269205923977,
+      "note": "start page: 85% (1440 px: 89% alike (layout 95%, detail 84%; page height 4907 vs 4891 px); 768 px: 89% alike (layout 93%, detail 86%; page height 9168 vs 9143 px); 390 px: 76% alike (layout 83%, detail 70%; page height 8561 vs 8555 px); text 69% alike; missing words: tel, bandung, jakarta, telkomuniversity, purwokerto, surabaya, geger, halimun, kalong, minangkabau, 0812, 80000; structure 70% alike; missing parts: 4 images) | /home/catalog.html: 84% (1440 px: 82% alike (layout 91%, detail 73%; page height 4690 vs 4660 px); 768 px: 87% alike (layout 91%, detail 84%; page height 9440 vs 9456 px); 390 px: 83% alike (layout 86%, detail 81%; page height 12000 vs 12000 px); text 80% alike; missing headings: \"AETHER\", \"ANALISIS LAYANAN E KONSELING APLIKASI HALODOC MENGGUNAKAN MODEL TTF DAN TECHNO COMPLEXITY..\"; missing words: telkomuniversity, tel, telkom, bandung, jakarta, 0812, 80000, 0811, 0821, 1910, 545, batu; structure 90% alike; missing parts: 7 images) | /home/servicesandfacilities.html: 82% (1440 px: 81% alike (layout 92%, detail 71%; page height 2910 vs 2910 px); 768 px: 82% alike (layout 92%, detail 71%; page height 5505 vs 5492 px); 390 px: 82% alike (layout 91%, detail 72%; page height 6498 vs 6504 px); text 74% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 81% alike; missing parts: 7 images) | /home/infografis.html: 86% (1440 px: 83% alike (layout 92%, detail 74%; page height 3227 vs 3224 px); 768 px: 90% alike (layout 96%, detail 83%; page height 5795 vs 5752 px); 390 px: 84% alike (layout 90%, detail 79%; page height 7580 vs 7590 px); text 73% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 84% alike; missing parts: 7 images) | /home/gallery.html: 66% (1440 px: 68% alike (layout 66%, detail 71%; page height 9327 vs 9318 px); 768 px: 60% alike (layout 58%, detail 61%; page height 10094 vs 9978 px); 390 px: 70% alike (layout 70%, detail 70%; page height 8012 vs 8035 px); text 71% alike; missing words: telkomuniversity, jakarta, tel, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 85% alike; missing parts: 7 images)",
+      "artifacts": [
+        "checks\\round-0\\screenshot-1440.png",
+        "checks\\round-0\\screenshot-768.png",
+        "checks\\round-0\\screenshot-390.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-390.png"
+      ],
+      "at_ms": 1796987413959,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 84.956995955158
+        },
+        {
+          "name": "/home/catalog.html",
+          "dir": "routes/home-catalog-html",
+          "similarity": 84.34285551213088
+        },
+        {
+          "name": "/home/servicesandfacilities.html",
+          "dir": "routes/home-servicesandfacilities-html",
+          "similarity": 81.5385329769866
+        },
+        {
+          "name": "/home/infografis.html",
+          "dir": "routes/home-infografis-html",
+          "similarity": 85.65666471201688
+        },
+        {
+          "name": "/home/gallery.html",
+          "dir": "routes/home-gallery-html",
+          "similarity": 65.9684111399065
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 16,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 80.60989522763224,
+      "note": "start page: 85% (1440 px: 89% alike (layout 95%, detail 84%; page height 4907 vs 4891 px); 768 px: 89% alike (layout 93%, detail 86%; page height 9168 vs 9143 px); 390 px: 77% alike (layout 83%, detail 70%; page height 8561 vs 8555 px); text 69% alike; missing words: tel, bandung, jakarta, telkomuniversity, purwokerto, surabaya, geger, halimun, kalong, minangkabau, 0812, 80000; structure 70% alike; missing parts: 4 images) | /home/catalog.html: 84% (1440 px: 82% alike (layout 91%, detail 73%; page height 4690 vs 4660 px); 768 px: 87% alike (layout 91%, detail 84%; page height 9440 vs 9456 px); 390 px: 83% alike (layout 86%, detail 81%; page height 12000 vs 12000 px); text 80% alike; missing headings: \"AETHER\", \"ANALISIS LAYANAN E KONSELING APLIKASI HALODOC MENGGUNAKAN MODEL TTF DAN TECHNO COMPLEXITY..\"; missing words: telkomuniversity, tel, telkom, bandung, jakarta, 0812, 80000, 0811, 0821, 1910, 545, batu; structure 90% alike; missing parts: 7 images) | /home/servicesandfacilities.html: 82% (1440 px: 81% alike (layout 92%, detail 71%; page height 2910 vs 2910 px); 768 px: 82% alike (layout 92%, detail 71%; page height 5505 vs 5492 px); 390 px: 83% alike (layout 92%, detail 74%; page height 6498 vs 6501 px); text 74% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 81% alike; missing parts: 7 images) | /home/infografis.html: 86% (1440 px: 83% alike (layout 92%, detail 74%; page height 3227 vs 3224 px); 768 px: 90% alike (layout 96%, detail 83%; page height 5795 vs 5752 px); 390 px: 84% alike (layout 90%, detail 79%; page height 7580 vs 7590 px); text 73% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 84% alike; missing parts: 7 images) | /home/gallery.html: 66% (1440 px: 68% alike (layout 66%, detail 71%; page height 9327 vs 9318 px); 768 px: 60% alike (layout 58%, detail 61%; page height 10094 vs 9978 px); 390 px: 70% alike (layout 70%, detail 70%; page height 8012 vs 8035 px); text 71% alike; missing words: telkomuniversity, jakarta, tel, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 85% alike; missing parts: 7 images)",
+      "artifacts": [
+        "checks\\round-0\\screenshot-1440.png",
+        "checks\\round-0\\screenshot-768.png",
+        "checks\\round-0\\screenshot-390.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-390.png"
+      ],
+      "at_ms": 1796987481418,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 85.01458487001418
+        },
+        {
+          "name": "/home/catalog.html",
+          "dir": "routes/home-catalog-html",
+          "similarity": 84.34285551213088
+        },
+        {
+          "name": "/home/servicesandfacilities.html",
+          "dir": "routes/home-servicesandfacilities-html",
+          "similarity": 82.06695990409276
+        },
+        {
+          "name": "/home/infografis.html",
+          "dir": "routes/home-infografis-html",
+          "similarity": 85.65666471201688
+        },
+        {
+          "name": "/home/gallery.html",
+          "dir": "routes/home-gallery-html",
+          "similarity": 65.9684111399065
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 17,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 80.60989522763224,
+      "note": "start page: 85% (1440 px: 89% alike (layout 95%, detail 84%; page height 4907 vs 4891 px); 768 px: 89% alike (layout 93%, detail 86%; page height 9168 vs 9143 px); 390 px: 77% alike (layout 83%, detail 70%; page height 8561 vs 8555 px); text 69% alike; missing words: tel, bandung, jakarta, telkomuniversity, purwokerto, surabaya, geger, halimun, kalong, minangkabau, 0812, 80000; structure 70% alike; missing parts: 4 images) | /home/catalog.html: 84% (1440 px: 82% alike (layout 91%, detail 73%; page height 4690 vs 4660 px); 768 px: 87% alike (layout 91%, detail 84%; page height 9440 vs 9456 px); 390 px: 83% alike (layout 86%, detail 81%; page height 12000 vs 12000 px); text 80% alike; missing headings: \"AETHER\", \"ANALISIS LAYANAN E KONSELING APLIKASI HALODOC MENGGUNAKAN MODEL TTF DAN TECHNO COMPLEXITY..\"; missing words: telkomuniversity, tel, telkom, bandung, jakarta, 0812, 80000, 0811, 0821, 1910, 545, batu; structure 90% alike; missing parts: 7 images) | /home/servicesandfacilities.html: 82% (1440 px: 81% alike (layout 92%, detail 71%; page height 2910 vs 2910 px); 768 px: 82% alike (layout 92%, detail 71%; page height 5505 vs 5492 px); 390 px: 83% alike (layout 92%, detail 74%; page height 6498 vs 6501 px); text 74% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 81% alike; missing parts: 7 images) | /home/infografis.html: 86% (1440 px: 83% alike (layout 92%, detail 74%; page height 3227 vs 3224 px); 768 px: 90% alike (layout 96%, detail 83%; page height 5795 vs 5752 px); 390 px: 84% alike (layout 90%, detail 79%; page height 7580 vs 7590 px); text 73% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 84% alike; missing parts: 7 images) | /home/gallery.html: 66% (1440 px: 68% alike (layout 66%, detail 71%; page height 9327 vs 9318 px); 768 px: 60% alike (layout 58%, detail 61%; page height 10094 vs 9978 px); 390 px: 70% alike (layout 70%, detail 70%; page height 8012 vs 8035 px); text 71% alike; missing words: telkomuniversity, jakarta, tel, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 85% alike; missing parts: 7 images)",
+      "artifacts": [
+        "checks\\round-0\\screenshot-1440.png",
+        "checks\\round-0\\screenshot-768.png",
+        "checks\\round-0\\screenshot-390.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-390.png"
+      ],
+      "at_ms": 1796987481418,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 85.01458487001418
+        },
+        {
+          "name": "/home/catalog.html",
+          "dir": "routes/home-catalog-html",
+          "similarity": 84.34285551213088
+        },
+        {
+          "name": "/home/servicesandfacilities.html",
+          "dir": "routes/home-servicesandfacilities-html",
+          "similarity": 82.06695990409276
+        },
+        {
+          "name": "/home/infografis.html",
+          "dir": "routes/home-infografis-html",
+          "similarity": 85.65666471201688
+        },
+        {
+          "name": "/home/gallery.html",
+          "dir": "routes/home-gallery-html",
+          "similarity": 65.9684111399065
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 18,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 80.84102782265244,
+      "note": "start page: 85% (1440 px: 89% alike (layout 95%, detail 84%; page height 4907 vs 4891 px); 768 px: 89% alike (layout 93%, detail 86%; page height 9168 vs 9143 px); 390 px: 76% alike (layout 83%, detail 70%; page height 8561 vs 8555 px); text 69% alike; missing words: tel, bandung, jakarta, telkomuniversity, purwokerto, surabaya, geger, halimun, kalong, minangkabau, 0812, 80000; structure 70% alike; missing parts: 4 images) | /home/catalog.html: 84% (1440 px: 82% alike (layout 91%, detail 73%; page height 4690 vs 4660 px); 768 px: 87% alike (layout 91%, detail 84%; page height 9440 vs 9456 px); 390 px: 83% alike (layout 86%, detail 81%; page height 12000 vs 12000 px); text 80% alike; missing headings: \"AETHER\", \"ANALISIS LAYANAN E KONSELING APLIKASI HALODOC MENGGUNAKAN MODEL TTF DAN TECHNO COMPLEXITY..\"; missing words: telkomuniversity, tel, telkom, bandung, jakarta, 0812, 80000, 0811, 0821, 1910, 545, batu; structure 90% alike; missing parts: 7 images) | /home/servicesandfacilities.html: 82% (1440 px: 81% alike (layout 92%, detail 71%; page height 2910 vs 2910 px); 768 px: 82% alike (layout 92%, detail 71%; page height 5505 vs 5492 px); 390 px: 83% alike (layout 92%, detail 74%; page height 6498 vs 6501 px); text 74% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 81% alike; missing parts: 7 images) | /home/infografis.html: 86% (1440 px: 83% alike (layout 92%, detail 74%; page height 3227 vs 3224 px); 768 px: 90% alike (layout 96%, detail 83%; page height 5795 vs 5752 px); 390 px: 84% alike (layout 90%, detail 79%; page height 7580 vs 7590 px); text 73% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 84% alike; missing parts: 7 images) | /home/gallery.html: 67% (1440 px: 68% alike (layout 66%, detail 71%; page height 9327 vs 9318 px); 768 px: 60% alike (layout 58%, detail 61%; page height 10094 vs 9978 px); 390 px: 74% alike (layout 71%, detail 76%; page height 8012 vs 8025 px); text 71% alike; missing words: telkomuniversity, jakarta, tel, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 85% alike; missing parts: 7 images)",
+      "artifacts": [
+        "checks\\round-0\\screenshot-1440.png",
+        "checks\\round-0\\screenshot-768.png",
+        "checks\\round-0\\screenshot-390.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-390.png"
+      ],
+      "at_ms": 1796987675110,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 84.95586670859866
+        },
+        {
+          "name": "/home/catalog.html",
+          "dir": "routes/home-catalog-html",
+          "similarity": 84.34285551213088
+        },
+        {
+          "name": "/home/servicesandfacilities.html",
+          "dir": "routes/home-servicesandfacilities-html",
+          "similarity": 82.06696061855428
+        },
+        {
+          "name": "/home/infografis.html",
+          "dir": "routes/home-infografis-html",
+          "similarity": 85.65666471201688
+        },
+        {
+          "name": "/home/gallery.html",
+          "dir": "routes/home-gallery-html",
+          "similarity": 67.18279156196148
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 19,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 80.84102782265244,
+      "note": "start page: 85% (1440 px: 89% alike (layout 95%, detail 84%; page height 4907 vs 4891 px); 768 px: 89% alike (layout 93%, detail 86%; page height 9168 vs 9143 px); 390 px: 76% alike (layout 83%, detail 70%; page height 8561 vs 8555 px); text 69% alike; missing words: tel, bandung, jakarta, telkomuniversity, purwokerto, surabaya, geger, halimun, kalong, minangkabau, 0812, 80000; structure 70% alike; missing parts: 4 images) | /home/catalog.html: 84% (1440 px: 82% alike (layout 91%, detail 73%; page height 4690 vs 4660 px); 768 px: 87% alike (layout 91%, detail 84%; page height 9440 vs 9456 px); 390 px: 83% alike (layout 86%, detail 81%; page height 12000 vs 12000 px); text 80% alike; missing headings: \"AETHER\", \"ANALISIS LAYANAN E KONSELING APLIKASI HALODOC MENGGUNAKAN MODEL TTF DAN TECHNO COMPLEXITY..\"; missing words: telkomuniversity, tel, telkom, bandung, jakarta, 0812, 80000, 0811, 0821, 1910, 545, batu; structure 90% alike; missing parts: 7 images) | /home/servicesandfacilities.html: 82% (1440 px: 81% alike (layout 92%, detail 71%; page height 2910 vs 2910 px); 768 px: 82% alike (layout 92%, detail 71%; page height 5505 vs 5492 px); 390 px: 83% alike (layout 92%, detail 74%; page height 6498 vs 6501 px); text 74% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 81% alike; missing parts: 7 images) | /home/infografis.html: 86% (1440 px: 83% alike (layout 92%, detail 74%; page height 3227 vs 3224 px); 768 px: 90% alike (layout 96%, detail 83%; page height 5795 vs 5752 px); 390 px: 84% alike (layout 90%, detail 79%; page height 7580 vs 7590 px); text 73% alike; missing words: telkomuniversity, tel, jakarta, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 84% alike; missing parts: 7 images) | /home/gallery.html: 67% (1440 px: 68% alike (layout 66%, detail 71%; page height 9327 vs 9318 px); 768 px: 60% alike (layout 58%, detail 61%; page height 10094 vs 9978 px); 390 px: 74% alike (layout 71%, detail 76%; page height 8012 vs 8025 px); text 71% alike; missing words: telkomuniversity, jakarta, tel, bandung, 0812, 80000, 0811, 1910, 545, batu, buah, cengkareng; structure 85% alike; missing parts: 7 images)",
+      "artifacts": [
+        "checks\\round-0\\screenshot-1440.png",
+        "checks\\round-0\\screenshot-768.png",
+        "checks\\round-0\\screenshot-390.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-catalog-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-servicesandfacilities-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-infografis-html\\screenshot-390.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-1440.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-768.png",
+        "checks\\round-0\\routes/home-gallery-html\\screenshot-390.png"
+      ],
+      "at_ms": 1796987675110,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 84.95586670859866
+        },
+        {
+          "name": "/home/catalog.html",
+          "dir": "routes/home-catalog-html",
+          "similarity": 84.34285551213088
+        },
+        {
+          "name": "/home/servicesandfacilities.html",
+          "dir": "routes/home-servicesandfacilities-html",
+          "similarity": 82.06696061855428
+        },
+        {
+          "name": "/home/infografis.html",
+          "dir": "routes/home-infografis-html",
+          "similarity": 85.65666471201688
+        },
+        {
+          "name": "/home/gallery.html",
+          "dir": "routes/home-gallery-html",
+          "similarity": 67.18279156196148
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/catalog.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/servicesandfacilities.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/infografis.html doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/home/gallery.html doesn't scroll sideways at 390 px",
+          "passed": true
+        }
+      ]
     }
   ],
   "agent_session": "312d9280-92c2-4b04-ad16-a2c946d80745",
@@ -300,7 +1804,7 @@
   "agent_session_deep": false,
   "capture_deep": false,
   "allowed_actions": [],
-  "last_reply": "Footer location cards are a few pixels short on each card; adjusting that, then the final check.The footer tweak helped desktop but hurt tablet, so I'm keeping it for desktop only.This round I made the slide dots proper labelled lists, matched the remaining footer and catalog colours, and tightened the desktop footer card spacing. All the size, colour, list and unnamed-button notes from the checker are now gone. The site is still 79% alike overall (desktop home page now 89%), short of the 90% target.\n\nWhat still differs:\n- **Gallery on tablet (58%):** I couldn't find the cause. The original page is wider than the screen there and scrolls sideways; mine deliberately doesn't, which may be part of it.\n- **Home page on phones (74%):** still the lowest of the main pages.\n- **Words and pictures:** the dummy names, addresses and journal titles you asked for, plus the drawn placeholder pictures, keep the text and picture-detail scores down. That will stay unless real or generated content is used.",
+  "last_reply": "Tidak ada perubahan di putaran ini. Website sama dengan yang dicek di akhir putaran lalu, jadi pengecekan tidak saya ulang; hasilnya tetap 81% mirip dengan aslinya, di bawah target 90%.\n\nGallery di tablet (60%) tetap paling rendah dan penyebabnya belum bisa saya pastikan. Sisa perbedaan lainnya terutama karena data dummy dan gambar pengganti yang Anda minta.",
   "asset_budget_usd": 5.0,
   "generate_assets": false
 }

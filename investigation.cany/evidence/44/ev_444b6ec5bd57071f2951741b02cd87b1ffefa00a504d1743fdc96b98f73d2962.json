@@ -1,0 +1,57 @@
+{
+  "id": "ev_444b6ec5bd57071f2951741b02cd87b1ffefa00a504d1743fdc96b98f73d2962",
+  "subject": {
+    "kind": "website",
+    "name": "http://127.0.0.1:9865/home/servicesandfacilities.html"
+  },
+  "operation": "web_site_open",
+  "params": {
+    "height": 900,
+    "url": "http://127.0.0.1:9865/home/servicesandfacilities.html",
+    "width": 1440
+  },
+  "result": {
+    "browser": "Chrome/158.0.8127.108",
+    "facts": {
+      "forms": 0,
+      "height": 2910,
+      "images": 0,
+      "lang": "id",
+      "links": 94,
+      "ready": "complete",
+      "title": "Services & Facilities - Open Library",
+      "url": "http://127.0.0.1:9865/home/servicesandfacilities.html",
+      "width": 1425
+    },
+    "health": null,
+    "title": "Services & Facilities - Open Library",
+    "url": "http://127.0.0.1:9865/home/servicesandfacilities.html"
+  },
+  "summary": "Opened http://127.0.0.1:9865/home/servicesandfacilities.html: \"Services & Facilities - Open Library\".",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": true,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "private_profile",
+      "message": "A fresh private browser: pages behind a login show their signed-out state."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:9865/home/servicesandfacilities.html"
+    }
+  ],
+  "links": []
+}

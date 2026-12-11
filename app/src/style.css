@@ -621,3 +621,16 @@ body.pg-catalog { font-size: 13px; }
   .foot-logos { gap: 13px; }
   .foot-bottom h4 { margin-top: 36px; }
 }
+@media (max-width: 767px) { .locs { gap: 40px; } .g-box { padding-bottom: 0; } }
+@media (max-width: 767px) { .an-card { padding-bottom: 33px; } .ne-card { padding-bottom: 35px; } .camps { margin-top: 16px; } }
+@media (min-width: 992px) {
+  .rv-book { font-size: 12px; }
+  .rv-meta span:first-child { flex: 1; }
+  .rv-meta span:last-child { flex: 0 0 52px; }
+  .rv { padding: 20px 20px; }
+}
+@media (min-width: 768px) and (max-width: 991px) { .locs { gap: 44px; } .loc { padding: 19px 24px; } .dbr { display: none; } }
+@media (max-width: 767px) { .svc-grid.g { gap: 21px; } }
+@media (max-width: 767px) { .svc-grid { gap: 21px; } }
+@media (max-width: 767px) { .g-box { margin-top: 16px; } }
+
