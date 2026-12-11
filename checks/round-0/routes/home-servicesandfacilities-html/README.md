@@ -1,11 +1,11 @@
-# Capture of http://127.0.0.1:58375/home/servicesandfacilities.html
+# Capture of http://127.0.0.1:62219/home/servicesandfacilities.html
 
 - Title: Services & Facilities - Open Library
-- Page size at the first width: 1425×2910 CSS px
+- Page size at the first width: 1425×2907 CSS px
 
 ## Files
 
-- `screenshot-1440.png` — 1440×2910 px screenshot
+- `screenshot-1440.png` — 1440×2907 px screenshot
 - `screenshot-768.png` — 768×5492 px screenshot
 - `screenshot-390.png` — 390×6501 px screenshot
 - `capture.json` — design tokens, the layout at each width (`layouts`), layout outline (positions in CSS px), headings, links, forms, picture sizes and visible text

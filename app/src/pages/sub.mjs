@@ -1,59 +1,58 @@
 import { icon } from '../icons.mjs';
 import { crumbs } from '../layout.mjs';
-import { CATALOG, REVIEWS, SUBJECTS, SERVICES, FACILITIES, GUIDES, GALLERY } from '../data.mjs';
+import { SERVICES, FACILITIES, GUIDES, GALLERY } from '../data.mjs';
 
-function cover(dark) {
-  return `<img class="cover-img" src="/assets/${dark ? 'cover-dark' : 'cover'}.svg" alt="Cover" width="109" height="164">`;
+// Search box shared by home, catalog and detail. `big` = hero version on the home page.
+export function searchBox({ big = false, value = '' } = {}) {
+  return `<form class="sbox${big ? ' big' : ''}" action="/home/catalog.html" role="search" autocomplete="off">
+  <label class="sr-only" for="q${big ? 'h' : ''}">Cari koleksi</label>
+  <div class="sbox-field">
+    ${icon('search', big ? 22 : 18)}
+    <input id="q${big ? 'h' : ''}" type="search" name="q" value="${value}" placeholder="Cari judul, topik, atau penulis, mis. machine learning" enterkeyhint="search"
+      role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="ac${big ? 'h' : ''}">
+    <button class="sbox-clear" type="button" aria-label="Hapus kata kunci" hidden>${icon('x', 14)}</button>
+  </div>
+  <button class="sbox-go" type="submit">Cari</button>
+  <ul class="ac" id="ac${big ? 'h' : ''}" role="listbox" hidden></ul>
+</form>`;
 }
 
-function pager(cls) {
-  return `<ul class="pager ${cls}"><li><a href="/">«</a></li><li><a class="on" href="/">1</a></li><li><a href="/">2</a></li><li><a href="/">3</a></li><li><a href="/">4</a></li><li><a href="/">5</a></li><li><a href="/">»</a></li></ul>`;
-}
-
+// Catalog = search results page (HMW 1, 2, 6). Results are rendered by catalog-ui.mjs.
 export function catalogBody() {
-  const books = CATALOG.map((b) => `<div class="bk">
-    <div class="bk-l">${cover(b.cover === 'dark')}<span class="bk-code">${b.code}</span></div>
-    <div class="bk-r">
-      <h3><a href="/">${b.title}</a></h3>
-      <p class="bk-au">${icon('user', 12)}${b.author}</p>
-      <p class="bk-m">${icon('building', 12)}${b.pub}</p>
-      <p class="bk-m">${icon('bookmark', 12)}${b.type}</p>
-      <p class="bk-m">${icon('tag', 12)}${b.ddc}</p>
-      <p class="bk-av">${b.avail}</p>
-      ${b.dl ? `<p class="bk-dl">${b.dl}</p>` : ''}
-    </div>
-  </div>`).join('');
-  const reviews = REVIEWS.map((r) => `<div class="rv">
-    <a class="rv-book" href="/">${icon('book', 11)}<span>${r.book}</span></a>
-    <h4>${r.title}</h4>
-    <blockquote>${r.quote}</blockquote>
-    <div class="rv-meta"><span>${icon('usercircle', 11)}${r.user}</span><span>${icon('calendar', 11)}${r.date}</span></div>
-  </div>`).join('');
-  const subjects = SUBJECTS.map(([s, n]) => `<li><a href="/"><span>${s}</span><em>${n}</em></a></li>`).join('');
-  return `<main class="wrap sheet catalog">
-  ${crumbs('Catalog')}
-  <h1>Catalog</h1>
-  <div class="cat-grid">
-    <div class="cat-main">
-      <div class="cat-search"><form class="sgroup"><input type="text" placeholder="Judul, kode, pengarang, penerbit..."><button class="sb green" type="submit">${icon('search', 15)}<span>Search</span></button><button class="sb blue" type="button">${icon('sliders', 15)}<span>Advanced</span></button></form></div>
-      <div class="cat-info">${icon('info', 16)}Menampilkan total <b>185.802</b> koleksi</div>
-      <form class="cat-sort"><label>Urutkan berdasarkan</label><select><option>Tanggal masuk: terbaru</option><option>Tanggal masuk: terlama</option><option>Tahun terbit: terbaru</option><option>Tahun terbit: terlama</option><option>Judul: A-Z</option></select></form>
-      ${pager('sm')}
-      <div class="books">${books}</div>
-      ${pager('lg')}
-    </div>
-    <aside class="cat-side">
-      <div class="side-card">
-        <h3>${icon('star', 22, 'gold')}Ulasan Terbaru</h3>
-        ${reviews}
-      </div>
-      <div class="side-card subj">
-        <h3>${icon('squares', 20, 'blue')}Subjek Populer</h3>
-        <ul>${subjects}</ul>
-      </div>
+  return `<main class="wrap sheet catalog2">
+  ${crumbs('Katalog')}
+  <h1 class="sr-only">Katalog</h1>
+  <div class="c2-search">${searchBox()}</div>
+  <div class="c2-notice" id="notice" aria-live="polite"></div>
+  <div class="c2-grid">
+    <aside class="c2-filters" id="filters" aria-label="Saring hasil">
+      <div class="fs-head"><h2>Saring hasil</h2><button class="fs-close" type="button" aria-label="Tutup filter">${icon('x', 16)}</button></div>
+      <div id="facets"></div>
+      <div class="fs-foot"><button class="btn ghost" type="button" data-reset>Reset</button><button class="btn primary fs-apply" type="button">Tampilkan hasil</button></div>
     </aside>
+    <section class="c2-main" aria-label="Hasil pencarian">
+      <div class="c2-bar">
+        <p class="c2-count" id="count" aria-live="polite">Memuat koleksi…</p>
+        <div class="c2-tools">
+          <button class="btn ghost fs-open" type="button">${icon('sliders', 15)}Filter<span class="fs-n" hidden></span></button>
+          <label class="sort"><span>Urutkan</span><select id="sort"></select></label>
+        </div>
+      </div>
+      <div class="chips-active" id="active"></div>
+      <ol class="results" id="results"></ol>
+      <nav class="pager2" id="pager" aria-label="Halaman hasil"></nav>
+    </section>
   </div>
 </main>`;
+}
+
+// Detail page shell, filled by catalog-ui.mjs from ?id= (HMW 3, 4).
+export function detailBody() {
+  return `<main class="wrap sheet detail2" id="detail">
+  ${crumbs([['Katalog', '/home/catalog.html'], 'Detail koleksi'])}
+  <p class="c2-count">Memuat…</p>
+</main>
+<div class="reader" id="reader" hidden role="dialog" aria-modal="true" aria-label="Pembaca dokumen"></div>`;
 }
 
 function svcCard(s) {
@@ -71,8 +70,8 @@ function svcCard(s) {
 
 export function servicesBody() {
   return `<main class="wrap sheet services">
-  ${crumbs('Services &amp; Facilities')}
-  <h1>Services &amp; Facilities</h1>
+  ${crumbs('Layanan &amp; Fasilitas')}
+  <h1>Layanan &amp; Fasilitas</h1>
   <p class="lead">Panduan cepat dan direktori lengkap layanan akademik serta fasilitas perpustakaan. Gunakan bilah pencarian atau pilih tab di bawah:</p>
   <label class="qsearch">${icon('search', 20)}<input type="text" placeholder="Cari cepat (cth: Peminjaman, Ruang Diskusi, NOVA, Kindle, Plagiasi)..." data-filter=".svc"></label>
   <div class="tabs" role="tablist"><button class="tab on" data-tab="akademik" type="button">${icon('squares', 15)}<span>Layanan Akademik</span></button><button class="tab" data-tab="fasilitas" type="button">${icon('hotel', 15)}<span>Fasilitas Perpustakaan</span></button></div>
@@ -83,8 +82,8 @@ export function servicesBody() {
 
 export function guidesBody() {
   return `<main class="wrap sheet guides">
-  ${crumbs('Library Guides (Infographics)')}
-  <h1>Library Guides (Infographics)</h1>
+  ${crumbs('Panduan Perpustakaan')}
+  <h1>Panduan Perpustakaan</h1>
   <p class="lead">Infografis lengkap panduan dan layanan perpustakaan. Ketik di bawah untuk mencari cepat:</p>
   <label class="qsearch">${icon('search', 20)}<input type="text" placeholder="Cari layanan (cth: Peminjaman, Plagiasi, Skripsi, Capstone, NOVA)..." data-filter=".svc"></label>
   <div class="svc-grid g">${GUIDES.map(svcCard).join('')}</div>
@@ -105,8 +104,8 @@ export function galleryBody() {
     return `<p class="gb g-img" ${st}>${photo(b.v)}</p>`;
   }).join('');
   return `<main class="wrap sheet gallery">
-  ${crumbs('Main Open Library Gallery')}
-  <h1>Main Open Library Gallery</h1>
+  ${crumbs('Galeri')}
+  <h1>Galeri Open Library</h1>
   <div class="views">${icon('eye', 13)}Dilihat 8.851 kali</div>
   <div class="g-box">${blocks}</div>
 </main>`;

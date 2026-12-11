@@ -1,4 +1,4 @@
-# Capture of http://127.0.0.1:58375/
+# Capture of http://127.0.0.1:62219/
 
 - Title: Open Library - University
 - Page size at the first width: 1425×4891 CSS px
@@ -7,7 +7,7 @@
 
 - `screenshot-1440.png` — 1440×4891 px screenshot
 - `screenshot-768.png` — 768×9143 px screenshot
-- `screenshot-390.png` — 390×8555 px screenshot
+- `screenshot-390.png` — 390×8562 px screenshot
 - `capture.json` — design tokens, the layout at each width (`layouts`), layout outline (positions in CSS px), headings, links, forms, picture sizes and visible text
 
 Clean room: only what a visitor sees was kept. The page's HTML, CSS rules, scripts, requests and errors weren't read.
@@ -62,7 +62,7 @@ Headings 0/25/19 px, text 15 px.
 
 - header: padding 0 15 0 0, background #dc2626
 - main "Jelajahi Koleksi Kami": padding 0 0 0 0, 2 per row
-- section "Jelajahi Koleksi Kami": padding 24 21 24 21, gap 32, 2 per row, background #ffffff
+- section "Jelajahi Koleksi Kami": padding 24 21 27 21, gap 32, 2 per row, background #ffffff
 - section "Survei Kepuasan Pengguna": padding 0 0 0 0, 2 per row, background #ffffff
 - section "Quick Access Menu": padding 20 17 22 17, 4 per row, background #ffffff
 - section "Latest Catalog": padding 17 17 22 17, 3 per row, background #ffffff

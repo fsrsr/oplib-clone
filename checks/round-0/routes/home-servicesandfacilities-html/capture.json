@@ -473,7 +473,7 @@
         },
         {
           "background": "#fdfdfc",
-          "h": 1005,
+          "h": 1002,
           "heading": "Services & Facilities",
           "pad": [
             31,
@@ -498,10 +498,10 @@
           "per_row": 4,
           "tag": "footer",
           "w": 1425,
-          "y": 1206
+          "y": 1203
         }
       ],
-      "page_h": 2910,
+      "page_h": 2907,
       "page_w": 1425,
       "type": {
         "body": 14,
@@ -639,239 +639,239 @@
   ],
   "links": [
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "University Open Library"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Home"
     },
     {
-      "href": "http://127.0.0.1:58375/home/catalog.html",
+      "href": "http://127.0.0.1:62219/home/catalog.html",
       "text": "Catalog"
     },
     {
-      "href": "http://127.0.0.1:58375/home/servicesandfacilities.html",
+      "href": "http://127.0.0.1:62219/home/servicesandfacilities.html",
       "text": "Services & Facilities"
     },
     {
-      "href": "http://127.0.0.1:58375/home/infografis.html",
+      "href": "http://127.0.0.1:62219/home/infografis.html",
       "text": "Library Guides"
     },
     {
-      "href": "http://127.0.0.1:58375/home/gallery.html",
+      "href": "http://127.0.0.1:62219/home/gallery.html",
       "text": "Gallery"
     },
     {
-      "href": "http://127.0.0.1:58375/home/gallery.html",
+      "href": "http://127.0.0.1:62219/home/gallery.html",
       "text": "Main Open Library Gallery"
     },
     {
-      "href": "http://127.0.0.1:58375/home/gallery.html",
+      "href": "http://127.0.0.1:62219/home/gallery.html",
       "text": "North Campus Gallery"
     },
     {
-      "href": "http://127.0.0.1:58375/home/gallery.html",
+      "href": "http://127.0.0.1:62219/home/gallery.html",
       "text": "West Campus Gallery"
     },
     {
-      "href": "http://127.0.0.1:58375/home/gallery.html",
+      "href": "http://127.0.0.1:62219/home/gallery.html",
       "text": "Central Campus Gallery"
     },
     {
-      "href": "http://127.0.0.1:58375/home/gallery.html",
+      "href": "http://127.0.0.1:62219/home/gallery.html",
       "text": "East Campus Gallery"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "News & Info"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "News & Information"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Important Information"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "About Us"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Profile"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Innovation"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Achievement"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Kaleidoscope"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Sign Up"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "ID"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "EN"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Home"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Aplikasi NOVA AI (Openlibrary Resume & Comparison AI) AI"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Unggah & Approval Karya Ilmiah"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Unggah Laporan KP"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Unggah Laporan Capstone"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Cek Similarity (Plagiasi)"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Akses Koleksi Digital"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Open Educational Resources"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Open Courseware"
     },
     {
-      "href": "http://127.0.0.1:58375/",
-      "text": "University Press & ISBN"
+      "href": "http://127.0.0.1:62219/",
+      "text": "Uni Press & ISBN"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Layanan Sirkulasi"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Pembayaran Denda Online"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Surat Bebas Pustaka (SBKP)"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Book Delivery Service"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Daftar Non-Sivitas Akademika"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "AI Assistant (Chatbot 24/7) BOT"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Ask a Librarian"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Layanan Referensi"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Document Delivery (DDS)"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Document Selection Info"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Layanan Kelas Literasi"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "User Education (Maba)"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Layanan Library Tour"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Lokasi & Jam Operasional"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Layanan Lost & Found"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Aplikasi Point Dosen"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Ruang Diskusi"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Area Baca Utama"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Mini Teater"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Ruang Belajar Mandiri"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "PC Pengunjung"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Kindle & E-Reader"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Wi-Fi Kampus"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Self Service Printing"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Assistive Technology"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Akses Kursi Roda"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "0800-1000-110"
     },
     {
@@ -883,15 +883,15 @@
       "text": "bebaspustaka@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Telegram"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "0800-1000-110"
     },
     {
@@ -903,15 +903,15 @@
       "text": "bebaspustaka@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Telegram"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "0800-1000-110"
     },
     {
@@ -923,15 +923,15 @@
       "text": "bebaspustaka@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Telegram"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "0800-1000-110"
     },
     {
@@ -943,15 +943,15 @@
       "text": "bebaspustaka@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Telegram"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "0800-2000-0294"
     },
     {
@@ -959,11 +959,11 @@
       "text": "librarybarat@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "0800-2000-0294"
     },
     {
@@ -971,11 +971,11 @@
       "text": "librarybarat@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "0800-2000-0294"
     },
     {
@@ -983,11 +983,11 @@
       "text": "librarybarat@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "0800-3000-1393"
     },
     {
@@ -995,11 +995,11 @@
       "text": "library-tengah@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "0800-4000-2311"
     },
     {
@@ -1007,11 +1007,11 @@
       "text": "librarytimur@example.ac.id"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Instagram"
     },
     {
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "text": "Pilih Bahasa​▼"
     }
   ],
@@ -1041,7 +1041,7 @@
       "color": "#334155",
       "depth": 3,
       "font": "14px 400",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "University Open Library"
     },
@@ -1095,7 +1095,7 @@
       "color": "#ffffff",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Home"
     },
@@ -1109,7 +1109,7 @@
       "color": "#ffffff",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/home/catalog.html",
+      "href": "http://127.0.0.1:62219/home/catalog.html",
       "tag": "a",
       "text": "Catalog"
     },
@@ -1124,7 +1124,7 @@
       "color": "#dc2626",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/home/servicesandfacilities.html",
+      "href": "http://127.0.0.1:62219/home/servicesandfacilities.html",
       "tag": "a",
       "text": "Services & Facilities"
     },
@@ -1138,7 +1138,7 @@
       "color": "#ffffff",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/home/infografis.html",
+      "href": "http://127.0.0.1:62219/home/infografis.html",
       "tag": "a",
       "text": "Library Guides"
     },
@@ -1152,7 +1152,7 @@
       "color": "#ffffff",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/home/gallery.html",
+      "href": "http://127.0.0.1:62219/home/gallery.html",
       "tag": "a",
       "text": "Gallery"
     },
@@ -1178,7 +1178,7 @@
       "color": "#ffffff",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "News & Info"
     },
@@ -1204,7 +1204,7 @@
       "color": "#ffffff",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "About Us"
     },
@@ -1245,7 +1245,7 @@
       "color": "#ffffff",
       "depth": 4,
       "font": "14px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Sign Up"
     },
@@ -1260,7 +1260,7 @@
       "color": "#dc2626",
       "depth": 5,
       "font": "13px 700",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "ID"
     },
@@ -1274,14 +1274,14 @@
       "color": "#ffffff",
       "depth": 5,
       "font": "13px 700",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "EN"
     },
     {
       "background": "#fdfdfc",
       "box": {
-        "h": 1005,
+        "h": 1002,
         "w": 1300,
         "x": 63,
         "y": 120
@@ -1302,7 +1302,7 @@
       "color": "#718096",
       "depth": 4,
       "font": "13px 400",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Home"
     },
@@ -1454,7 +1454,7 @@
         "h": 18,
         "w": 18,
         "x": 124,
-        "y": 494
+        "y": 491
       },
       "color": "#b31217",
       "depth": 7,
@@ -1466,7 +1466,7 @@
         "h": 20,
         "w": 212,
         "x": 165,
-        "y": 493
+        "y": 490
       },
       "color": "#0f172a",
       "depth": 6,
@@ -1480,12 +1480,12 @@
         "h": 56,
         "w": 356,
         "x": 115,
-        "y": 554
+        "y": 551
       },
       "color": "#1e1b4b",
       "depth": 5,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Aplikasi NOVA AI (Openlibrary Resume & Comparison AI) AI"
     },
@@ -1494,7 +1494,7 @@
         "h": 14,
         "w": 14,
         "x": 128,
-        "y": 575
+        "y": 572
       },
       "color": "#6366f1",
       "depth": 6,
@@ -1506,12 +1506,12 @@
         "h": 56,
         "w": 173,
         "x": 115,
-        "y": 618
+        "y": 615
       },
       "color": "#334155",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Unggah & Approval Karya Ilmiah"
     },
@@ -1520,7 +1520,7 @@
         "h": 13,
         "w": 13,
         "x": 262,
-        "y": 640
+        "y": 637
       },
       "color": "#a0aec0",
       "depth": 7,
@@ -1532,12 +1532,12 @@
         "h": 56,
         "w": 173,
         "x": 298,
-        "y": 618
+        "y": 615
       },
       "color": "#334155",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Unggah Laporan KP"
     },
@@ -1546,7 +1546,7 @@
         "h": 13,
         "w": 13,
         "x": 446,
-        "y": 640
+        "y": 637
       },
       "color": "#a0aec0",
       "depth": 7,
@@ -1558,12 +1558,12 @@
         "h": 56,
         "w": 173,
         "x": 115,
-        "y": 682
+        "y": 679
       },
       "color": "#334155",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Unggah Laporan Capstone"
     },
@@ -1572,7 +1572,7 @@
         "h": 13,
         "w": 13,
         "x": 262,
-        "y": 704
+        "y": 701
       },
       "color": "#a0aec0",
       "depth": 7,
@@ -1584,12 +1584,12 @@
         "h": 56,
         "w": 173,
         "x": 298,
-        "y": 682
+        "y": 679
       },
       "color": "#334155",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Cek Similarity (Plagiasi)"
     },
@@ -1598,7 +1598,7 @@
         "h": 13,
         "w": 13,
         "x": 446,
-        "y": 704
+        "y": 701
       },
       "color": "#a0aec0",
       "depth": 7,
@@ -1610,12 +1610,12 @@
         "h": 56,
         "w": 173,
         "x": 115,
-        "y": 746
+        "y": 743
       },
       "color": "#334155",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Akses Koleksi Digital"
     },
@@ -1624,7 +1624,7 @@
         "h": 13,
         "w": 13,
         "x": 262,
-        "y": 768
+        "y": 765
       },
       "color": "#a0aec0",
       "depth": 7,
@@ -1636,12 +1636,12 @@
         "h": 56,
         "w": 173,
         "x": 298,
-        "y": 746
+        "y": 743
       },
       "color": "#334155",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Open Educational Resources"
     },
@@ -1650,7 +1650,7 @@
         "h": 13,
         "w": 13,
         "x": 446,
-        "y": 768
+        "y": 765
       },
       "color": "#a0aec0",
       "depth": 7,
@@ -1659,15 +1659,15 @@
     },
     {
       "box": {
-        "h": 56,
+        "h": 40,
         "w": 173,
         "x": 115,
-        "y": 810
+        "y": 807
       },
       "color": "#334155",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Open Courseware"
     },
@@ -1676,7 +1676,7 @@
         "h": 13,
         "w": 13,
         "x": 262,
-        "y": 832
+        "y": 821
       },
       "color": "#a0aec0",
       "depth": 7,
@@ -1685,24 +1685,24 @@
     },
     {
       "box": {
-        "h": 56,
+        "h": 40,
         "w": 173,
         "x": 298,
-        "y": 810
+        "y": 807
       },
       "color": "#334155",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
-      "text": "University Press & ISBN"
+      "text": "Uni Press & ISBN"
     },
     {
       "box": {
         "h": 13,
         "w": 13,
         "x": 446,
-        "y": 832
+        "y": 821
       },
       "color": "#a0aec0",
       "depth": 7,
@@ -1714,7 +1714,7 @@
         "h": 18,
         "w": 18,
         "x": 544,
-        "y": 494
+        "y": 491
       },
       "color": "#b31217",
       "depth": 7,
@@ -1726,7 +1726,7 @@
         "h": 20,
         "w": 213,
         "x": 585,
-        "y": 493
+        "y": 490
       },
       "color": "#0f172a",
       "depth": 6,
@@ -1739,12 +1739,12 @@
         "h": 40,
         "w": 356,
         "x": 535,
-        "y": 554
+        "y": 551
       },
       "color": "#334155",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Layanan Sirkulasi"
     },
@@ -1753,7 +1753,7 @@
         "h": 13,
         "w": 13,
         "x": 866,
-        "y": 568
+        "y": 565
       },
       "color": "#a0aec0",
       "depth": 7,
@@ -1765,12 +1765,12 @@
         "h": 40,
         "w": 356,
         "x": 535,
-        "y": 602
+        "y": 599
       },
       "color": "#334155",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Pembayaran Denda Online"
     },
@@ -1779,7 +1779,7 @@
         "h": 13,
         "w": 13,
         "x": 866,
-        "y": 616
+        "y": 613
       },
       "color": "#a0aec0",
       "depth": 7,
@@ -1791,12 +1791,12 @@
         "h": 40,
         "w": 356,
         "x": 535,
-        "y": 650
+        "y": 647
       },
       "color": "#334155",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Surat Bebas Pustaka (SBKP)"
     },
@@ -1805,7 +1805,7 @@
         "h": 13,
         "w": 13,
         "x": 866,
-        "y": 664
+        "y": 661
       },
       "color": "#a0aec0",
       "depth": 7,
@@ -1817,12 +1817,12 @@
         "h": 40,
         "w": 356,
         "x": 535,
-        "y": 698
+        "y": 695
       },
       "color": "#334155",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Book Delivery Service"
     },
@@ -1831,7 +1831,7 @@
         "h": 13,
         "w": 13,
         "x": 866,
-        "y": 712
+        "y": 709
       },
       "color": "#a0aec0",
       "depth": 7,
@@ -1843,12 +1843,12 @@
         "h": 40,
         "w": 356,
         "x": 535,
-        "y": 746
+        "y": 743
       },
       "color": "#334155",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Daftar Non-Sivitas Akademika"
     },
@@ -1857,7 +1857,7 @@
         "h": 13,
         "w": 13,
         "x": 866,
-        "y": 760
+        "y": 757
       },
       "color": "#a0aec0",
       "depth": 7,
@@ -1869,7 +1869,7 @@
         "h": 18,
         "w": 18,
         "x": 964,
-        "y": 494
+        "y": 491
       },
       "color": "#b31217",
       "depth": 7,
@@ -1881,7 +1881,7 @@
         "h": 20,
         "w": 223,
         "x": 1005,
-        "y": 493
+        "y": 490
       },
       "color": "#0f172a",
       "depth": 6,
@@ -1895,12 +1895,12 @@
         "h": 56,
         "w": 356,
         "x": 955,
-        "y": 554
+        "y": 551
       },
       "color": "#1e1b4b",
       "depth": 5,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "AI Assistant (Chatbot 24/7) BOT"
     },
@@ -1909,7 +1909,7 @@
         "h": 14,
         "w": 14,
         "x": 968,
-        "y": 575
+        "y": 572
       },
       "color": "#6366f1",
       "depth": 6,
@@ -1921,12 +1921,12 @@
         "h": 40,
         "w": 173,
         "x": 955,
-        "y": 618
+        "y": 615
       },
       "color": "#334155",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Ask a Librarian"
     },
@@ -1935,7 +1935,7 @@
         "h": 13,
         "w": 13,
         "x": 1102,
-        "y": 632
+        "y": 629
       },
       "color": "#a0aec0",
       "depth": 7,
@@ -1947,12 +1947,12 @@
         "h": 40,
         "w": 173,
         "x": 1138,
-        "y": 618
+        "y": 615
       },
       "color": "#334155",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Layanan Referensi"
     },
@@ -1961,7 +1961,7 @@
         "h": 13,
         "w": 13,
         "x": 1286,
-        "y": 632
+        "y": 629
       },
       "color": "#a0aec0",
       "depth": 7,
@@ -1973,12 +1973,12 @@
         "h": 56,
         "w": 173,
         "x": 955,
-        "y": 666
+        "y": 663
       },
       "color": "#334155",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Document Delivery (DDS)"
     },
@@ -1987,7 +1987,7 @@
         "h": 13,
         "w": 13,
         "x": 1102,
-        "y": 688
+        "y": 685
       },
       "color": "#a0aec0",
       "depth": 7,
@@ -1999,12 +1999,12 @@
         "h": 56,
         "w": 173,
         "x": 1138,
-        "y": 666
+        "y": 663
       },
       "color": "#334155",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Document Selection Info"
     },
@@ -2013,7 +2013,7 @@
         "h": 13,
         "w": 13,
         "x": 1286,
-        "y": 688
+        "y": 685
       },
       "color": "#a0aec0",
       "depth": 7,
@@ -2025,12 +2025,12 @@
         "h": 56,
         "w": 173,
         "x": 955,
-        "y": 730
+        "y": 727
       },
       "color": "#334155",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Layanan Kelas Literasi"
     },
@@ -2039,7 +2039,7 @@
         "h": 13,
         "w": 13,
         "x": 1102,
-        "y": 752
+        "y": 749
       },
       "color": "#a0aec0",
       "depth": 7,
@@ -2051,12 +2051,12 @@
         "h": 56,
         "w": 173,
         "x": 1138,
-        "y": 730
+        "y": 727
       },
       "color": "#334155",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "User Education (Maba)"
     },
@@ -2065,7 +2065,7 @@
         "h": 13,
         "w": 13,
         "x": 1286,
-        "y": 752
+        "y": 749
       },
       "color": "#a0aec0",
       "depth": 7,
@@ -2077,12 +2077,12 @@
         "h": 56,
         "w": 173,
         "x": 955,
-        "y": 794
+        "y": 791
       },
       "color": "#334155",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Layanan Library Tour"
     },
@@ -2091,7 +2091,7 @@
         "h": 13,
         "w": 13,
         "x": 1102,
-        "y": 816
+        "y": 813
       },
       "color": "#a0aec0",
       "depth": 7,
@@ -2103,12 +2103,12 @@
         "h": 56,
         "w": 173,
         "x": 1138,
-        "y": 794
+        "y": 791
       },
       "color": "#334155",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Lokasi & Jam Operasional"
     },
@@ -2117,7 +2117,7 @@
         "h": 13,
         "w": 13,
         "x": 1286,
-        "y": 816
+        "y": 813
       },
       "color": "#a0aec0",
       "depth": 7,
@@ -2129,12 +2129,12 @@
         "h": 40,
         "w": 356,
         "x": 955,
-        "y": 858
+        "y": 855
       },
       "color": "#334155",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Layanan Lost & Found"
     },
@@ -2143,7 +2143,7 @@
         "h": 13,
         "w": 13,
         "x": 1286,
-        "y": 872
+        "y": 869
       },
       "color": "#a0aec0",
       "depth": 7,
@@ -2155,7 +2155,7 @@
         "h": 18,
         "w": 18,
         "x": 124,
-        "y": 973
+        "y": 970
       },
       "color": "#b31217",
       "depth": 7,
@@ -2167,7 +2167,7 @@
         "h": 20,
         "w": 232,
         "x": 165,
-        "y": 972
+        "y": 969
       },
       "color": "#0f172a",
       "depth": 6,
@@ -2180,12 +2180,12 @@
         "h": 40,
         "w": 356,
         "x": 115,
-        "y": 1033
+        "y": 1030
       },
       "color": "#334155",
       "depth": 6,
       "font": "13px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Aplikasi Point Dosen"
     },
@@ -2194,7 +2194,7 @@
         "h": 13,
         "w": 13,
         "x": 446,
-        "y": 1047
+        "y": 1044
       },
       "color": "#a0aec0",
       "depth": 7,
@@ -2207,7 +2207,7 @@
         "h": 1704,
         "w": 1425,
         "x": 0,
-        "y": 1206
+        "y": 1203
       },
       "color": "#334155",
       "depth": 2,
@@ -2220,7 +2220,7 @@
         "h": 32,
         "w": 1335,
         "x": 45,
-        "y": 1265
+        "y": 1262
       },
       "color": "#ffffff",
       "depth": 4,
@@ -2233,7 +2233,7 @@
         "h": 91,
         "w": 261,
         "x": 70,
-        "y": 1489
+        "y": 1486
       },
       "color": "#ffffff",
       "depth": 6,
@@ -2246,7 +2246,7 @@
         "h": 17,
         "w": 17,
         "x": 70,
-        "y": 1493
+        "y": 1490
       },
       "color": "#25d366",
       "depth": 8,
@@ -2258,12 +2258,12 @@
         "h": 25,
         "w": 87,
         "x": 99,
-        "y": 1489
+        "y": 1486
       },
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "0800-1000-110"
     },
@@ -2272,7 +2272,7 @@
         "h": 16,
         "w": 16,
         "x": 70,
-        "y": 1529
+        "y": 1526
       },
       "color": "#dc2626",
       "depth": 8,
@@ -2284,7 +2284,7 @@
         "h": 17,
         "w": 126,
         "x": 98,
-        "y": 1526
+        "y": 1523
       },
       "color": "#ffffff",
       "depth": 9,
@@ -2298,7 +2298,7 @@
         "h": 17,
         "w": 168,
         "x": 98,
-        "y": 1551
+        "y": 1548
       },
       "color": "#ffffff",
       "depth": 9,
@@ -2312,12 +2312,12 @@
         "h": 35,
         "w": 127,
         "x": 70,
-        "y": 1666
+        "y": 1663
       },
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -2326,7 +2326,7 @@
         "h": 13,
         "w": 13,
         "x": 96,
-        "y": 1677
+        "y": 1674
       },
       "color": "#ffffff",
       "depth": 8,
@@ -2339,12 +2339,12 @@
         "h": 35,
         "w": 127,
         "x": 205,
-        "y": 1666
+        "y": 1663
       },
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Telegram"
     },
@@ -2353,7 +2353,7 @@
         "h": 13,
         "w": 13,
         "x": 233,
-        "y": 1677
+        "y": 1674
       },
       "color": "#ffffff",
       "depth": 8,
@@ -2365,7 +2365,7 @@
         "h": 91,
         "w": 261,
         "x": 411,
-        "y": 1489
+        "y": 1486
       },
       "color": "#ffffff",
       "depth": 6,
@@ -2378,7 +2378,7 @@
         "h": 17,
         "w": 17,
         "x": 411,
-        "y": 1493
+        "y": 1490
       },
       "color": "#25d366",
       "depth": 8,
@@ -2390,12 +2390,12 @@
         "h": 25,
         "w": 87,
         "x": 440,
-        "y": 1489
+        "y": 1486
       },
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "0800-1000-110"
     },
@@ -2404,7 +2404,7 @@
         "h": 16,
         "w": 16,
         "x": 411,
-        "y": 1529
+        "y": 1526
       },
       "color": "#dc2626",
       "depth": 8,
@@ -2416,7 +2416,7 @@
         "h": 17,
         "w": 126,
         "x": 439,
-        "y": 1526
+        "y": 1523
       },
       "color": "#ffffff",
       "depth": 9,
@@ -2430,7 +2430,7 @@
         "h": 17,
         "w": 168,
         "x": 439,
-        "y": 1551
+        "y": 1548
       },
       "color": "#ffffff",
       "depth": 9,
@@ -2444,12 +2444,12 @@
         "h": 35,
         "w": 127,
         "x": 411,
-        "y": 1666
+        "y": 1663
       },
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -2458,7 +2458,7 @@
         "h": 13,
         "w": 13,
         "x": 438,
-        "y": 1677
+        "y": 1674
       },
       "color": "#ffffff",
       "depth": 8,
@@ -2471,12 +2471,12 @@
         "h": 35,
         "w": 127,
         "x": 546,
-        "y": 1666
+        "y": 1663
       },
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Telegram"
     },
@@ -2485,7 +2485,7 @@
         "h": 13,
         "w": 13,
         "x": 575,
-        "y": 1677
+        "y": 1674
       },
       "color": "#ffffff",
       "depth": 8,
@@ -2497,7 +2497,7 @@
         "h": 91,
         "w": 261,
         "x": 753,
-        "y": 1489
+        "y": 1486
       },
       "color": "#ffffff",
       "depth": 6,
@@ -2510,7 +2510,7 @@
         "h": 17,
         "w": 17,
         "x": 753,
-        "y": 1493
+        "y": 1490
       },
       "color": "#25d366",
       "depth": 8,
@@ -2522,12 +2522,12 @@
         "h": 25,
         "w": 87,
         "x": 782,
-        "y": 1489
+        "y": 1486
       },
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "0800-1000-110"
     },
@@ -2536,7 +2536,7 @@
         "h": 16,
         "w": 16,
         "x": 753,
-        "y": 1529
+        "y": 1526
       },
       "color": "#dc2626",
       "depth": 8,
@@ -2548,7 +2548,7 @@
         "h": 17,
         "w": 126,
         "x": 781,
-        "y": 1526
+        "y": 1523
       },
       "color": "#ffffff",
       "depth": 9,
@@ -2562,7 +2562,7 @@
         "h": 17,
         "w": 168,
         "x": 781,
-        "y": 1551
+        "y": 1548
       },
       "color": "#ffffff",
       "depth": 9,
@@ -2576,12 +2576,12 @@
         "h": 35,
         "w": 127,
         "x": 753,
-        "y": 1666
+        "y": 1663
       },
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -2590,7 +2590,7 @@
         "h": 13,
         "w": 13,
         "x": 779,
-        "y": 1677
+        "y": 1674
       },
       "color": "#ffffff",
       "depth": 8,
@@ -2603,12 +2603,12 @@
         "h": 35,
         "w": 127,
         "x": 887,
-        "y": 1666
+        "y": 1663
       },
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Telegram"
     },
@@ -2617,7 +2617,7 @@
         "h": 13,
         "w": 13,
         "x": 916,
-        "y": 1677
+        "y": 1674
       },
       "color": "#ffffff",
       "depth": 8,
@@ -2629,7 +2629,7 @@
         "h": 91,
         "w": 261,
         "x": 1094,
-        "y": 1489
+        "y": 1486
       },
       "color": "#ffffff",
       "depth": 6,
@@ -2642,7 +2642,7 @@
         "h": 17,
         "w": 17,
         "x": 1094,
-        "y": 1493
+        "y": 1490
       },
       "color": "#25d366",
       "depth": 8,
@@ -2654,12 +2654,12 @@
         "h": 25,
         "w": 87,
         "x": 1123,
-        "y": 1489
+        "y": 1486
       },
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "0800-1000-110"
     },
@@ -2668,7 +2668,7 @@
         "h": 16,
         "w": 16,
         "x": 1094,
-        "y": 1529
+        "y": 1526
       },
       "color": "#dc2626",
       "depth": 8,
@@ -2680,7 +2680,7 @@
         "h": 17,
         "w": 126,
         "x": 1122,
-        "y": 1526
+        "y": 1523
       },
       "color": "#ffffff",
       "depth": 9,
@@ -2694,7 +2694,7 @@
         "h": 17,
         "w": 168,
         "x": 1122,
-        "y": 1551
+        "y": 1548
       },
       "color": "#ffffff",
       "depth": 9,
@@ -2708,12 +2708,12 @@
         "h": 35,
         "w": 127,
         "x": 1094,
-        "y": 1666
+        "y": 1663
       },
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -2722,7 +2722,7 @@
         "h": 13,
         "w": 13,
         "x": 1120,
-        "y": 1677
+        "y": 1674
       },
       "color": "#ffffff",
       "depth": 8,
@@ -2735,12 +2735,12 @@
         "h": 35,
         "w": 127,
         "x": 1228,
-        "y": 1666
+        "y": 1663
       },
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Telegram"
     },
@@ -2749,7 +2749,7 @@
         "h": 13,
         "w": 13,
         "x": 1257,
-        "y": 1677
+        "y": 1674
       },
       "color": "#ffffff",
       "depth": 8,
@@ -2761,7 +2761,7 @@
         "h": 99,
         "w": 261,
         "x": 70,
-        "y": 1979
+        "y": 1976
       },
       "color": "#ffffff",
       "depth": 6,
@@ -2774,7 +2774,7 @@
         "h": 17,
         "w": 17,
         "x": 70,
-        "y": 1983
+        "y": 1980
       },
       "color": "#25d366",
       "depth": 8,
@@ -2786,12 +2786,12 @@
         "h": 25,
         "w": 95,
         "x": 99,
-        "y": 1979
+        "y": 1976
       },
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "0800-2000-0294"
     },
@@ -2800,7 +2800,7 @@
         "h": 16,
         "w": 16,
         "x": 70,
-        "y": 2016
+        "y": 2013
       },
       "color": "#dc2626",
       "depth": 8,
@@ -2812,7 +2812,7 @@
         "h": 16,
         "w": 16,
         "x": 70,
-        "y": 2052
+        "y": 2049
       },
       "color": "#dc2626",
       "depth": 8,
@@ -2824,7 +2824,7 @@
         "h": 17,
         "w": 155,
         "x": 98,
-        "y": 2049
+        "y": 2046
       },
       "color": "#ffffff",
       "depth": 9,
@@ -2838,12 +2838,12 @@
         "h": 35,
         "w": 261,
         "x": 70,
-        "y": 2149
+        "y": 2146
       },
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -2852,7 +2852,7 @@
         "h": 13,
         "w": 13,
         "x": 164,
-        "y": 2160
+        "y": 2157
       },
       "color": "#ffffff",
       "depth": 8,
@@ -2864,7 +2864,7 @@
         "h": 99,
         "w": 261,
         "x": 411,
-        "y": 1913
+        "y": 1910
       },
       "color": "#ffffff",
       "depth": 6,
@@ -2877,7 +2877,7 @@
         "h": 17,
         "w": 17,
         "x": 411,
-        "y": 1917
+        "y": 1914
       },
       "color": "#25d366",
       "depth": 8,
@@ -2889,12 +2889,12 @@
         "h": 25,
         "w": 95,
         "x": 440,
-        "y": 1913
+        "y": 1910
       },
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "0800-2000-0294"
     },
@@ -2903,7 +2903,7 @@
         "h": 16,
         "w": 16,
         "x": 411,
-        "y": 1950
+        "y": 1947
       },
       "color": "#dc2626",
       "depth": 8,
@@ -2915,7 +2915,7 @@
         "h": 16,
         "w": 16,
         "x": 411,
-        "y": 1986
+        "y": 1983
       },
       "color": "#dc2626",
       "depth": 8,
@@ -2927,7 +2927,7 @@
         "h": 17,
         "w": 155,
         "x": 439,
-        "y": 1983
+        "y": 1980
       },
       "color": "#ffffff",
       "depth": 9,
@@ -2941,12 +2941,12 @@
         "h": 35,
         "w": 261,
         "x": 411,
-        "y": 2149
+        "y": 2146
       },
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -2955,7 +2955,7 @@
         "h": 13,
         "w": 13,
         "x": 505,
-        "y": 2160
+        "y": 2157
       },
       "color": "#ffffff",
       "depth": 8,
@@ -2967,7 +2967,7 @@
         "h": 99,
         "w": 261,
         "x": 753,
-        "y": 1937
+        "y": 1934
       },
       "color": "#ffffff",
       "depth": 6,
@@ -2980,7 +2980,7 @@
         "h": 17,
         "w": 17,
         "x": 753,
-        "y": 1941
+        "y": 1938
       },
       "color": "#25d366",
       "depth": 8,
@@ -2992,12 +2992,12 @@
         "h": 25,
         "w": 95,
         "x": 782,
-        "y": 1937
+        "y": 1934
       },
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "0800-2000-0294"
     },
@@ -3006,7 +3006,7 @@
         "h": 16,
         "w": 16,
         "x": 753,
-        "y": 1974
+        "y": 1971
       },
       "color": "#dc2626",
       "depth": 8,
@@ -3018,7 +3018,7 @@
         "h": 16,
         "w": 16,
         "x": 753,
-        "y": 2010
+        "y": 2007
       },
       "color": "#dc2626",
       "depth": 8,
@@ -3030,7 +3030,7 @@
         "h": 17,
         "w": 155,
         "x": 781,
-        "y": 2007
+        "y": 2004
       },
       "color": "#ffffff",
       "depth": 9,
@@ -3044,12 +3044,12 @@
         "h": 35,
         "w": 261,
         "x": 753,
-        "y": 2149
+        "y": 2146
       },
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -3058,7 +3058,7 @@
         "h": 13,
         "w": 13,
         "x": 846,
-        "y": 2160
+        "y": 2157
       },
       "color": "#ffffff",
       "depth": 8,
@@ -3070,7 +3070,7 @@
         "h": 66,
         "w": 261,
         "x": 1094,
-        "y": 1895
+        "y": 1892
       },
       "color": "#ffffff",
       "depth": 6,
@@ -3083,7 +3083,7 @@
         "h": 17,
         "w": 17,
         "x": 1094,
-        "y": 1899
+        "y": 1896
       },
       "color": "#25d366",
       "depth": 8,
@@ -3095,12 +3095,12 @@
         "h": 25,
         "w": 95,
         "x": 1123,
-        "y": 1895
+        "y": 1892
       },
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "0800-3000-1393"
     },
@@ -3109,7 +3109,7 @@
         "h": 16,
         "w": 16,
         "x": 1094,
-        "y": 1935
+        "y": 1932
       },
       "color": "#dc2626",
       "depth": 8,
@@ -3121,7 +3121,7 @@
         "h": 17,
         "w": 171,
         "x": 1122,
-        "y": 1932
+        "y": 1929
       },
       "color": "#ffffff",
       "depth": 9,
@@ -3135,12 +3135,12 @@
         "h": 35,
         "w": 261,
         "x": 1094,
-        "y": 2149
+        "y": 2146
       },
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -3149,7 +3149,7 @@
         "h": 13,
         "w": 13,
         "x": 1187,
-        "y": 2160
+        "y": 2157
       },
       "color": "#ffffff",
       "depth": 8,
@@ -3161,7 +3161,7 @@
         "h": 66,
         "w": 261,
         "x": 70,
-        "y": 2375
+        "y": 2372
       },
       "color": "#ffffff",
       "depth": 6,
@@ -3174,7 +3174,7 @@
         "h": 17,
         "w": 17,
         "x": 70,
-        "y": 2379
+        "y": 2376
       },
       "color": "#25d366",
       "depth": 8,
@@ -3186,12 +3186,12 @@
         "h": 25,
         "w": 95,
         "x": 99,
-        "y": 2375
+        "y": 2372
       },
       "color": "#ffffff",
       "depth": 8,
       "font": "13px 400",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "0800-4000-2311"
     },
@@ -3200,7 +3200,7 @@
         "h": 16,
         "w": 16,
         "x": 70,
-        "y": 2415
+        "y": 2412
       },
       "color": "#dc2626",
       "depth": 8,
@@ -3212,7 +3212,7 @@
         "h": 17,
         "w": 156,
         "x": 98,
-        "y": 2412
+        "y": 2409
       },
       "color": "#ffffff",
       "depth": 9,
@@ -3226,12 +3226,12 @@
         "h": 35,
         "w": 261,
         "x": 70,
-        "y": 2512
+        "y": 2509
       },
       "color": "#ffffff",
       "depth": 7,
       "font": "12px 600",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Instagram"
     },
@@ -3240,7 +3240,7 @@
         "h": 13,
         "w": 13,
         "x": 164,
-        "y": 2523
+        "y": 2520
       },
       "color": "#ffffff",
       "depth": 8,
@@ -3252,7 +3252,7 @@
         "h": 50,
         "w": 50,
         "x": 701,
-        "y": 2665
+        "y": 2662
       },
       "color": "#ffffff",
       "depth": 7,
@@ -3264,7 +3264,7 @@
         "h": 20,
         "w": 1335,
         "x": 45,
-        "y": 2745
+        "y": 2742
       },
       "color": "#ffffff",
       "depth": 5,
@@ -3277,7 +3277,7 @@
         "h": 31,
         "w": 1365,
         "x": 30,
-        "y": 2839
+        "y": 2836
       },
       "color": "#334155",
       "depth": 3,
@@ -3365,23 +3365,23 @@
         "h": 15,
         "w": 87,
         "x": -9999,
-        "y": 2910
+        "y": 2907
       },
       "color": "#000000",
       "depth": 3,
       "font": "13.3333px 400",
-      "href": "http://127.0.0.1:58375/",
+      "href": "http://127.0.0.1:62219/",
       "tag": "a",
       "text": "Pilih Bahasa​▼"
     }
   ],
   "page": {
-    "h": 2910,
+    "h": 2907,
     "w": 1425
   },
-  "text": "University Open Library Home Catalog Services & Facilities Library Guides Gallery News & Info About Us Login (SSO) Sign Up ID | EN Home Services & Facilities Services & Facilities Panduan cepat dan direktori lengkap layanan akademik serta fasilitas perpustakaan. Gunakan bilah pencarian atau pilih tab di bawah: Layanan Akademik Fasilitas Perpustakaan Akademik & Riset Digital AKADEMIK Aplikasi NOVA AI (Openlibrary Resume & Comparison AI) AI Unggah & Approval Karya Ilmiah Unggah Laporan KP Unggah Laporan Capstone Cek Similarity (Plagiasi) Akses Koleksi Digital Open Educational Resources Open Courseware University Press & ISBN Administrasi & Sirkulasi SIRKULASI Layanan Sirkulasi Pembayaran Denda Online Surat Bebas Pustaka (SBKP) Book Delivery Service Daftar Non-Sivitas Akademika Bantuan & Edukasi EDUKASI AI Assistant (Chatbot 24/7) BOT Ask a Librarian Layanan Referensi Document Delivery (DDS) Document Selection Info Layanan Kelas Literasi User Education (Maba) Layanan Library Tour Lokasi & Jam Operasional Layanan Lost & Found Layanan Eksklusif Dosen DOSEN Aplikasi Point Dosen LIBRARY LOCATIONS Kampus Utara - Gedung Pustaka Lantai 5 Jl. Contoh Raya No. 1 - Ters. Kota Kota Contoh 40257 Indonesia 0800-1000-110 library@example.ac.id bebaspustaka@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 19:30 Saturday 08:00 - 13:00 Instagram Telegram Kampus Utara - Gedung Fakultas Kesehatan Lantai 3 Jl. Contoh Raya No. 1 - Ters. Kota Kota Contoh 40257 Indonesia 0800-1000-110 library@example.ac.id bebaspustaka@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Telegram Kampus Utara - Gedung Teknik Lantai 1 Jl. Contoh Raya No. 1 - Ters. Kota Kota Contoh 40257 Indonesia 0800-1000-110 library@example.ac.id bebaspustaka@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Telegram Kampus Utara - Kampus Bukit Hijau Jl. Bukit Hijau No. 1 Kota Contoh Indonesia 0800-1000-110 library@example.ac.id bebaspustaka@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Telegram Kampus Barat - Gedung Stasiun Riset Jl. Contoh Barat KM. 13, Kelurahan Contoh Timur, Kecamatan Contoh, RT.6/RW.4, Kelurahan Sampel Kali, RT.1/RW.4, Kelurahan Sampel Kali, Kota, Kecamatan Contoh, Kota Contoh Barat, Daerah Contoh Ibukota 11730 0800-2000-0294 (021)-000-1697 librarybarat@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Kampus Barat - Kampus Melati Jalan Melati Raya Nomor 2A, RT 010, RW 006, Kelurahan Contoh, Kecamatan Sampel, Kota Contoh Selatan, Provinsi Contoh 0800-2000-0294 (021)-000-1697 librarybarat@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Kampus Barat - Kampus Kenanga Jalan Kenanga Barat No.50, RT.1/RW.1, Ps. Sampel, Kecamatan Contoh, Kota Contoh Selatan, Provinsi Contoh 12970 0800-2000-0294 (021)-000-1697 librarybarat@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Kampus Tengah - Gedung Rektorat Lantai 1 Jl. Pahlawan No. 128 Kota Tengah 0800-3000-1393 library-tengah@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Kampus Timur Jl. Contoh No.156, Kelurahan Sampel, Kec. Contoh, Kota Timur, Provinsi Contoh 60231 0800-4000-2311 librarytimur@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram U University Campus University Open Library University Open Library NPP : 0000000D0000000 cc BY NC Aksesibilitas Bantuan Pilih Bahasa​▼",
+  "text": "University Open Library Home Catalog Services & Facilities Library Guides Gallery News & Info About Us Login (SSO) Sign Up ID | EN Home Services & Facilities Services & Facilities Panduan cepat dan direktori lengkap layanan akademik serta fasilitas perpustakaan. Gunakan bilah pencarian atau pilih tab di bawah: Layanan Akademik Fasilitas Perpustakaan Akademik & Riset Digital AKADEMIK Aplikasi NOVA AI (Openlibrary Resume & Comparison AI) AI Unggah & Approval Karya Ilmiah Unggah Laporan KP Unggah Laporan Capstone Cek Similarity (Plagiasi) Akses Koleksi Digital Open Educational Resources Open Courseware Uni Press & ISBN Administrasi & Sirkulasi SIRKULASI Layanan Sirkulasi Pembayaran Denda Online Surat Bebas Pustaka (SBKP) Book Delivery Service Daftar Non-Sivitas Akademika Bantuan & Edukasi EDUKASI AI Assistant (Chatbot 24/7) BOT Ask a Librarian Layanan Referensi Document Delivery (DDS) Document Selection Info Layanan Kelas Literasi User Education (Maba) Layanan Library Tour Lokasi & Jam Operasional Layanan Lost & Found Layanan Eksklusif Dosen DOSEN Aplikasi Point Dosen LIBRARY LOCATIONS Kampus Utara - Gedung Pustaka Lantai 5 Jl. Contoh Raya No. 1 - Ters. Kota Kota Contoh 40257 Indonesia 0800-1000-110 library@example.ac.id bebaspustaka@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 19:30 Saturday 08:00 - 13:00 Instagram Telegram Kampus Utara - Gedung Fakultas Kesehatan Lantai 3 Jl. Contoh Raya No. 1 - Ters. Kota Kota Contoh 40257 Indonesia 0800-1000-110 library@example.ac.id bebaspustaka@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Telegram Kampus Utara - Gedung Teknik Lantai 1 Jl. Contoh Raya No. 1 - Ters. Kota Kota Contoh 40257 Indonesia 0800-1000-110 library@example.ac.id bebaspustaka@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Telegram Kampus Utara - Kampus Bukit Hijau Jl. Bukit Hijau No. 1 Kota Contoh Indonesia 0800-1000-110 library@example.ac.id bebaspustaka@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Telegram Kampus Barat - Gedung Stasiun Riset Jl. Contoh Barat KM. 13, Kelurahan Contoh Timur, Kecamatan Contoh, RT.6/RW.4, Kelurahan Sampel Kali, RT.1/RW.4, Kelurahan Sampel Kali, Kota, Kecamatan Contoh, Kota Contoh Barat, Daerah Contoh Ibukota 11730 0800-2000-0294 (021)-000-1697 librarybarat@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Kampus Barat - Kampus Melati Jalan Melati Raya Nomor 2A, RT 010, RW 006, Kelurahan Contoh, Kecamatan Sampel, Kota Contoh Selatan, Provinsi Contoh 0800-2000-0294 (021)-000-1697 librarybarat@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Kampus Barat - Kampus Kenanga Jalan Kenanga Barat No.50, RT.1/RW.1, Ps. Sampel, Kecamatan Contoh, Kota Contoh Selatan, Provinsi Contoh 12970 0800-2000-0294 (021)-000-1697 librarybarat@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Kampus Tengah - Gedung Rektorat Lantai 1 Jl. Pahlawan No. 128 Kota Tengah 0800-3000-1393 library-tengah@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram Kampus Timur Jl. Contoh No.156, Kelurahan Sampel, Kec. Contoh, Kota Timur, Provinsi Contoh 60231 0800-4000-2311 librarytimur@example.ac.id OPERATIONAL HOURS Monday - Friday 08:00 - 16:30 Instagram U University Campus University Open Library University Open Library NPP : 0000000D0000000 cc BY NC Aksesibilitas Bantuan Pilih Bahasa​▼",
   "title": "Services & Facilities - Open Library",
-  "url": "http://127.0.0.1:58375/home/servicesandfacilities.html",
+  "url": "http://127.0.0.1:62219/home/servicesandfacilities.html",
   "viewport": {
     "h": 900,
     "w": 1440

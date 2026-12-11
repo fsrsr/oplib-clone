@@ -1,155 +1,88 @@
+// Redesigned home page (HMW 5): one clear job above the fold (search),
+// then the few tasks people actually come for. Secondary content is
+// moved down and collapsed instead of competing for attention.
 import { icon } from '../icons.mjs';
-import { QUICK, LATEST, LOCATIONS, NEWS, ERES, NETWORKS, ANALYTICS, TODAY } from '../data.mjs';
+import { TOP_TASKS, QUICK, LOCATIONS, NEWS, ERES, NETWORKS, ANALYTICS, TODAY } from '../data.mjs';
+import { CATALOG_ITEMS } from '../catalog-data.mjs';
+import { ACCESS as ACCESS_LABEL } from '../search.mjs';
+import { searchBox } from './sub.mjs';
 
-function chunk(arr, n) {
-  const out = [];
-  for (let i = 0; i < arr.length; i += n) out.push(arr.slice(i, i + n));
-  return out;
-}
+const EXAMPLES = ['machine learning', 'keamanan jaringan', 'COBIT 2019', 'UMKM', 'user experience'];
 
-// Deterministic QR-like pattern for the banner placeholder.
-function qr(seed) {
-  let s = seed;
-  const rnd = () => ((s = (s * 9301 + 49297) % 233280) / 233280);
-  const N = 25;
-  let cells = '';
-  const finder = (x, y) => {
-    for (const [ox, oy] of [[0, 0], [N - 7, 0], [0, N - 7]]) {
-      const dx = x - ox, dy = y - oy;
-      if (dx >= 0 && dx < 7 && dy >= 0 && dy < 7) {
-        return dx === 0 || dx === 6 || dy === 0 || dy === 6 || (dx >= 2 && dx <= 4 && dy >= 2 && dy <= 4) ? 1 : 0;
-      }
-    }
-    return -1;
-  };
-  for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) {
-    const f = finder(x, y);
-    const on = f === -1 ? rnd() > 0.5 : f === 1;
-    if (on) cells += `<rect x="${x}" y="${y}" width="1.02" height="1.02"/>`;
-  }
-  return `<svg class="qr" viewBox="0 0 ${N} ${N}" preserveAspectRatio="xMidYMid meet">${cells}</svg>`;
-}
-
-function banner() {
-  return `<section class="wrap hero">
-  <div class="hero-track">
-    <a class="slide s1 active" href="/">
-      <div class="slide-art">
-        <div class="slide-top"><span class="mini-logo">▣ University</span><span class="mini-logo">◉ Open Library</span></div>
-        <h2 class="slide-title">Survei Kepuasan Pengguna</h2>
-        <p class="slide-sub">Open Library</p>
-        <p class="slide-box">Partisipasi dan masukan Anda sangat berarti untuk membantu<br>meningkatkan kualitas layanan dan fasilitas terbaik di Open Library.</p>
-        <p class="slide-url">https://example.com/survei-perpustakaan-2026</p>
-        <div class="slide-foot"><span>OPEN LIBRARY<br><small>Kampus Utama</small></span><span class="chips"><i></i><i></i><i></i><i></i><i></i></span></div>
-      </div>
-      <div class="slide-qr">${qr(7)}</div>
-    </a>
-    <a class="slide s2" href="/">
-      <div class="slide-art">
-        <div class="slide-top"><span class="mini-logo">▣ University</span><span class="mini-logo">◉ Open Library</span></div>
-        <p class="slide-sub2">Survei</p>
-        <h2 class="slide-title t2">LITERASI DAN PENGGUNAAN AI</h2>
-        <p class="slide-box b2">Dapatkan souvenir menarik dari Open Library<br><small>Partisipasi dan masukan Anda sangat berarti untuk mendukung perkembangan literasi digital.</small></p>
-        <div class="slide-foot f2"><span class="chips"><i></i><i></i><i></i><i></i><i></i></span></div>
-      </div>
-      <div class="slide-qr">${qr(19)}</div>
-    </a>
-  </div>
-  <span class="hero-nav prev" aria-hidden="true"></span><span class="hero-nav next" aria-hidden="true"></span>
-</section>
-<ol class="dots hero-dots"><li><button class="on" aria-label="Slide 1"></button></li><li><button aria-label="Slide 2"></button></li></ol>`;
-}
-
-function sectionHead(ic, title, extra = '') {
-  return `<div class="sec-head"><h3>${ic}<span>${title}</span></h3>${extra}</div>`;
-}
-
-function quick() {
-  const pages = chunk(QUICK, 6).map((p) => `<div class="qa-page">${p.map(([l, ic, c]) => `<a class="qa" href="/"><span class="qa-ic" style="color:${c}">${icon(ic, 26)}</span><span class="qa-l">${l.replace('\n', '<br>')}</span></a>`).join('')}</div>`).join('');
-  return `<section class="wrap card qa-card">
-  ${sectionHead(icon('grid', 18, 'red'), 'Quick Access Menu')}
-  <div class="qa-viewport"><div class="qa-track">${pages}</div></div>
-  <ol class="dots qa-dots"><li><button class="on" aria-label="Halaman 1"></button></li><li><button aria-label="Halaman 2"></button></li><li><button aria-label="Halaman 3"></button></li><li><button aria-label="Halaman 4"></button></li></ol>
+function hero() {
+  return `<section class="wrap h2-hero">
+  <h1>Cari referensi untuk tugas &amp; penelitianmu</h1>
+  <p class="h2-sub">${CATALOG_ITEMS.length} koleksi contoh · skripsi, jurnal, e-book, dan buku cetak</p>
+  ${searchBox({ big: true })}
+  <div class="h2-try"><span>Coba:</span>${EXAMPLES.map((q) => `<a class="chip" href="/home/catalog.html?q=${encodeURIComponent(q)}">${q}</a>`).join('')}</div>
+  <p class="h2-hint">${icon('sparkle', 14)}Boleh pakai Bahasa Indonesia atau Inggris, dan salah ketik akan dikoreksi otomatis.</p>
 </section>`;
 }
 
-function cover() {
-  return `<img class="cover-img" src="/assets/cover.svg" alt="Cover" width="160" height="220">`;
+function tasks() {
+  return `<section class="wrap h2-sec" aria-labelledby="t-tasks">
+  <div class="h2-head"><h2 id="t-tasks">Layanan yang sering dipakai</h2><a class="link" href="/home/servicesandfacilities.html">Semua layanan (${QUICK.length}) ${icon('arrow', 12)}</a></div>
+  <div class="tasks">${TOP_TASKS.map(([l, ic, c, d]) => `<a class="task" href="/home/servicesandfacilities.html"><span class="task-ic" style="color:${c}">${icon(ic, 24)}</span><span><b>${l}</b><small>${d}</small></span></a>`).join('')}</div>
+</section>`;
 }
 
 function latest() {
-  const pages = chunk(LATEST, 6).map((p) => `<div class="lc-page">${p.map((b) => `<a class="book" href="/home/catalog.html"><div class="book-img">${cover()}<span class="date-badge">${icon('calfill', 11)}${b.date}</span></div><p>${b.title}</p></a>`).join('')}</div>`).join('');
-  return `<section class="wrap card lc-card">
-  ${sectionHead(icon('bookfill', 20, 'red'), 'Latest Catalog')}
-  <div class="lc-viewport"><div class="lc-track" style="transform:translateX(-100%)">${pages}</div></div>
-  <ol class="dots lc-dots"><li><button aria-label="Halaman 1"></button></li><li><button class="on" aria-label="Halaman 2"></button></li><li><button aria-label="Halaman 3"></button></li></ol>
+  const items = [...CATALOG_ITEMS].sort((a, b) => b.added.localeCompare(a.added)).slice(0, 10);
+  return `<section class="wrap h2-sec" aria-labelledby="t-new">
+  <div class="h2-head"><h2 id="t-new">Baru ditambahkan</h2><a class="link" href="/home/catalog.html?sort=newest">Lihat semua ${icon('arrow', 12)}</a></div>
+  <ul class="shelf">${items.map((it) => `<li><a class="shelf-it" href="/home/detail.html?id=${it.id}">
+    <img src="/assets/${it.cover === 'dark' ? 'cover-dark' : 'cover'}.svg" alt="" width="120" height="165" loading="lazy">
+    <span class="tag t-${it.type}">${it.typeLabel}</span>
+    <b>${it.title}</b>
+    <small>${it.year} · <span class="accs a-${ACCESS_LABEL[it.access].c}">${ACCESS_LABEL[it.access].l}</span></small>
+  </a></li>`).join('')}</ul>
 </section>`;
 }
 
-function hoursCard(l) {
-  return `<div class="hc"><div class="hc-top"><div class="hc-pills"><span class="reg">${icon('pin', 11)}${l.region}</span><span class="buka">BUKA</span></div><h4>${l.short || l.name.replace(/<br[^>]*>/, ' ')}</h4></div><div class="hc-bot">${icon('clockfill', 14, 'green')}<b>${l.open}</b></div></div>`;
-}
-
-function hours() {
-  const set = LOCATIONS.map(hoursCard).join('');
-  return `<section class="wrap card oh-card">
-  ${sectionHead(icon('clock', 20, 'red'), "Today's Operational Hours", `<span class="sec-date">${TODAY}</span><a class="outline-btn" href="/">View Schedule Details ${icon('arrow', 12)}</a>`)}
-  <div class="marquee"><div class="marquee-track">${set}${set}${set}</div></div>
-</section>`;
-}
-
-function newsAndResources() {
-  const news = NEWS.map(([t, d, v]) => `<li><a href="/"><span class="nt">${t}</span><span class="nm">${icon('calendar', 12)}${d}<span class="gap"></span>${icon('eye', 12)}${v}</span></a></li>`).join('');
-  const eres = ERES.map(([h, k], i) => `<a class="er${k ? ' ' + k : ''}" href="/"><img src="/assets/logos/e${i}.svg" alt="E-resource ${i + 1}" width="109" height="41"></a>`).join('');
-  const net = (arr, p) => arr.map((h, i) => `<a class="nw" href="/"><img src="/assets/logos/${p}${i}.svg" alt="Network logo" width="115" height="36"></a>`).join('');
-  return `<section class="wrap card ne-card">
-  <div class="news-col">
-    ${sectionHead(icon('news', 20, 'red'), '<a href="/">News &amp; Info</a>')}
-    <ul class="news">${news}</ul>
-    <a class="more-btn" href="/">More News ${icon('arrow', 12)}</a>
+function infoRow() {
+  const main = LOCATIONS[0];
+  const others = LOCATIONS.slice(1).map((l) => `<li><span>${l.name.replace(/<br[^>]*>/, ' ')}</span><b>${l.open}</b></li>`).join('');
+  const news = NEWS.slice(0, 3).map(([t, d]) => `<li><a href="/"><span>${t}</span><small>${d}</small></a></li>`).join('');
+  return `<section class="wrap h2-cols">
+  <div class="h2-card">
+    <h2>${icon('clock', 18, 'red')}Jam buka hari ini</h2>
+    <p class="today">${TODAY.replace('Friday', 'Jumat').replace('November', 'November')}</p>
+    <p class="open-now"><span class="dot"></span><b>Buka</b> ${main.open} · ${main.short || main.name}</p>
+    <details class="more"><summary>Lokasi lain (${LOCATIONS.length - 1})</summary><ul class="hours">${others}</ul></details>
   </div>
-  <div class="er-col">
-    ${sectionHead(icon('globe', 20, 'red'), '<a href="/">Library E-Resources &amp; Networks</a>', `<div class="er-btns"><a class="sm-btn" href="/">${icon('filedown', 12)}Subject Guide</a><button class="sm-btn" type="button">${icon('list', 12)}Detail List</button><a class="sm-btn" href="/">${icon('filedown', 12)}Subscribed Title</a></div>`)}
-    <div class="er-grid">${eres}</div>
-    <div class="nets">
-      <div class="ng ng-campus"><div class="ng-l">University</div><div class="ng-items">${net(NETWORKS.campus, 'campus')}</div></div>
-      <div class="ng ng-integ"><div class="ng-l">Terintegrasi</div><div class="ng-items">${net(NETWORKS.integ, 'integ')}</div></div>
-      <div class="ng ng-natl"><div class="ng-l">Perpusnas</div><div class="ng-items">${net(NETWORKS.natl, 'natl')}</div></div>
-      <div class="ng ng-acc"><div class="ng-l red">Terakreditasi</div>
-        <div class="acc-box">
-          <div class="acc"><span class="rosette">A</span><b>Akreditasi A</b><small>Perpustakaan Nasional</small></div>
-          <div class="acc"><span class="iso">${icon('check', 30)}</span><b>ISO 9001:2008</b><small>Certified</small></div>
-        </div>
-      </div>
-    </div>
+  <div class="h2-card">
+    <h2>${icon('news', 18, 'red')}Berita terbaru</h2>
+    <ul class="news2">${news}</ul>
+    <a class="link" href="/">Semua berita ${icon('arrow', 12)}</a>
   </div>
 </section>`;
 }
 
-function analytics() {
+// Kept, but folded away: useful for some users, noise for most first-time visitors.
+function secondary() {
+  const eres = ERES.map(([, k], i) => `<a class="er${k ? ' ' + k : ''}" href="/"><img src="/assets/logos/e${i}.svg" alt="E-resource ${i + 1}" width="109" height="41" loading="lazy"></a>`).join('');
+  const net = (arr, p) => arr.map((h, i) => `<a class="nw" href="/"><img src="/assets/logos/${p}${i}.svg" alt="Logo jaringan" width="115" height="36" loading="lazy"></a>`).join('');
   const tot = ANALYTICS.total.map(([ic, n, l]) => `<div class="tstat"><span class="tic">${icon(ic, 16)}</span><span><b>${n}</b><small>${l}</small></span></div>`).join('');
-  const kinds = [['users', 'Kunjungan', 'r'], ['bookopen', 'Pinjam', 'b'], ['returnbox', 'Kembali', 'g'], ['doorfill', 'Ruangan', 'p']];
-  const camp = ANALYTICS.campus.map(([name, vals]) => `<div class="camp"><h5>${name}</h5><div class="cstats">${vals.map((v, i) => `<div class="cs${v === 'N/A' ? ' na' : ''}"><span class="cic ${kinds[i][2]}">${icon(kinds[i][0], 14)}</span><b>${v}</b><small>${kinds[i][1]}</small></div>`).join('')}</div></div>`).join('');
-  return `<section class="wrap card an-card">
-  ${sectionHead(icon('pulse', 20, 'red'), "Today's Analytics", `<span class="sec-date">${TODAY}</span><a class="outline-btn" href="/">View Analytics Details ${icon('arrow', 12)}</a>`)}
-  <div class="total"><div class="total-h"><h4>Semua Kampus</h4><span class="tk">TOTAL KESELURUHAN</span></div><div class="tstats">${tot}</div></div>
-  <p class="swipe-hint">${icon('swap', 13)}Geser ke kiri/kanan untuk melihat cabang</p>
-  <div class="camps">${camp}</div>
-  <p class="an-note">* Data diperbarui secara dinamis untuk aktivitas fisik dan digital hari ini.</p>
-</section>`;
+  return `<section class="wrap h2-sec h2-fold">
+  <details class="fold">
+    <summary><span>${icon('globe', 18, 'red')}<b>E-Resources &amp; jaringan perpustakaan</b><small>Database jurnal langganan, repositori, dan mitra</small></span>${icon('caret', 12)}</summary>
+    <div class="fold-body"><div class="er-grid">${eres}</div>
+      <div class="nets2">${net(NETWORKS.campus, 'campus')}${net(NETWORKS.integ, 'integ')}${net(NETWORKS.natl, 'natl')}</div></div>
+  </details>
+  <details class="fold">
+    <summary><span>${icon('pulse', 18, 'red')}<b>Statistik hari ini</b><small>Kunjungan, peminjaman, dan akses digital</small></span>${icon('caret', 12)}</summary>
+    <div class="fold-body"><div class="tstats">${tot}</div></div>
+  </details>
+</section>
+<section class="wrap h2-survey"><a href="/">${icon('chat', 18)}<span><b>Survei Kepuasan Pengguna 2026</b> · bantu kami memperbaiki layanan (±3 menit)</span>${icon('arrow', 12)}</a></section>`;
 }
 
 export function homeBody() {
-  return `<main class="home">
-<section class="wrap card search-card">
-  <div class="sc-text"><h2>Jelajahi Koleksi Kami</h2><p>Temukan <b>275.479</b> koleksi dari <b>185.683</b> judul</p></div>
-  <form class="sgroup" action="/home/catalog.html"><input type="text" name="q" placeholder="Judul, kode, penulis, penerbit..."><button class="sb green" type="submit">${icon('search', 16)}<span>Search</span></button><button class="sb blue" type="button">${icon('sliders', 16)}<span>Advanced</span></button></form>
-</section>
-${banner()}
-${quick()}
+  return `<main class="home2">
+${hero()}
+${tasks()}
 ${latest()}
-${hours()}
-${newsAndResources()}
-${analytics()}
+${infoRow()}
+${secondary()}
 </main>`;
 }

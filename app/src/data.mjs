@@ -4,31 +4,30 @@ export const ORG = 'University Open Library';
 export const NPP = 'NPP : 0000000D0000000';
 export const TODAY = 'Friday, 20 November 2026';
 
+// Menu labels simplified and kept in one language (HMW 6; "bahasa tidak konsisten", Faishal R8).
 export const NAV = [
-  { label: 'Home', href: '/', key: 'home' },
-  { label: 'Catalog', href: '/home/catalog.html', key: 'catalog' },
-  { label: 'Services & Facilities', href: '/home/servicesandfacilities.html', key: 'services' },
-  { label: 'Library Guides', href: '/home/infografis.html', key: 'guides' },
+  { label: 'Beranda', href: '/', key: 'home' },
+  { label: 'Katalog', href: '/home/catalog.html', key: 'catalog' },
+  { label: 'Layanan', href: '/home/servicesandfacilities.html', key: 'services' },
+  { label: 'Panduan', href: '/home/infografis.html', key: 'guides' },
   {
-    label: 'Gallery', key: 'gallery', href: '/home/gallery.html', menu: [
-      ['Main Open Library Gallery', '/home/gallery.html'],
-      ['North Campus Gallery', '/home/gallery.html'],
-      ['West Campus Gallery', '/home/gallery.html'],
-      ['Central Campus Gallery', '/home/gallery.html'],
-      ['East Campus Gallery', '/home/gallery.html'],
+    label: 'Tentang', key: 'about', href: '/', menu: [
+      ['Galeri', '/home/gallery.html'],
+      ['Berita & Informasi', '/'],
+      ['Profil Perpustakaan', '/'],
+      ['Inovasi & Prestasi', '/'],
     ],
   },
-  {
-    label: 'News & Info', key: 'news', href: '/', menu: [
-      ['News & Information', '/'],
-      ['Important Information', '/'],
-    ],
-  },
-  {
-    label: 'About Us', key: 'about', href: '/', menu: [
-      ['Profile', '/'], ['Innovation', '/'], ['Achievement', '/'], ['Kaleidoscope', '/'],
-    ],
-  },
+];
+
+// The six most used services, shown on the redesigned home page (HMW 5).
+export const TOP_TASKS = [
+  ['Reservasi Ruangan', 'door', '#0284c7', 'Pesan ruang diskusi atau carrel'],
+  ['Unggah Karya Ilmiah', 'upload', '#0284c7', 'Skripsi, TA, Capstone, laporan KP'],
+  ['Status Bebas Pustaka', 'filecheck', '#0d9488', 'Cek syarat SBKP untuk wisuda'],
+  ['Bayar Denda', 'money', '#dc2626', 'Lihat dan lunasi denda pinjaman'],
+  ['Tanya Pustakawan', 'headset', '#0d9488', 'Chat langsung saat jam layanan'],
+  ['Akses dari Luar Kampus', 'globe', '#475569', 'Buka e-journal langganan dari rumah'],
 ];
 
 export const QUICK = [
@@ -59,10 +58,10 @@ export const QUICK = [
 ];
 
 const T = [
-  'ANALISIS KELAYAKAN PENGEMBANGAN USAHA KECIL', 'ANALISIS KESTABILAN DAN POSTUR TUBUH ATLET', 'ANALISIS KINERJA DALAM MENJAGA STANDAR MUTU',
-  'ANALISIS PENGARUH BUDAYA ORGANISASI DIGITAL', 'ANALISIS PENGARUH TEKANAN DAN DURASI PROSES', 'ANALISIS JARINGAN OPTIK ADAPTIF MODERN',
   'Analisis dan Implementasi Keamanan Aplikasi Web', 'Analisis dan Implementasi Keamanan Jaringan', 'ANALISIS DAN IMPLEMENTASI KEAMANAN SERVER',
   'ANALISIS DIGITAL STORYTELLING PADA KONTEN', 'ANALISIS EFEKTIVITAS SISTEM ABSENSI DIGITAL', 'ANALISIS KELAYAKAN DAN PERANCANGAN TOKO',
+  'ANALISIS KELAYAKAN PENGEMBANGAN USAHA KECIL', 'ANALISIS KESTABILAN DAN POSTUR TUBUH ATLET', 'ANALISIS KINERJA DALAM MENJAGA STANDAR MUTU',
+  'ANALISIS PENGARUH BUDAYA ORGANISASI DIGITAL', 'ANALISIS PENGARUH TEKANAN DAN DURASI PROSES', 'ANALISIS JARINGAN OPTIK ADAPTIF MODERN',
   'ANALISIS RUGI-RUGI PADA SISTEM PEMBANGKIT', 'ANALISIS SENTIMEN ULASAN ONLINE PRODUK', 'Analisis Sistem Penggajian Berbasis Web',
   'ANALISIS STUDI KELAYAKAN USAHA MIKRO', 'ANALYSIS OF ADAPTIVE NETWORK DESIGN', 'ANTENA PENERIMA UNTUK ENERGI TERBARUKAN',
 ];
@@ -162,7 +161,7 @@ export const REVIEWS = [
 export const SUBJECTS = [['#N/A', 3797], ['TUGAS AKHIR', 3130], ['WEB PROGRAMMING', 1936], ['NOVELS', 1658], ['Machine Learning', 1614], ['ACCOUNTING', 1483], ['ARTIFICIAL INTELLIGENCE', 1472], ['Transmisi Telekomunikasi', 1285], ['Rekayasa Perangkat Lunak', 1238], ['SCIENCE FICTION', 1228]];
 
 export const SERVICES = [
-  { icon: 'laptop', title: 'Akademik & Riset Digital', badge: 'AKADEMIK', hl: ['Aplikasi NOVA AI (Openlibrary Resume & Comparison AI)', 'AI', 'robot'], cols: 2, links: ['Unggah & Approval Karya Ilmiah', 'Unggah Laporan KP', 'Unggah Laporan Capstone', 'Cek Similarity (Plagiasi)', 'Akses Koleksi Digital', 'Open Educational Resources', 'Open Courseware', 'University Press & ISBN'] },
+  { icon: 'laptop', title: 'Akademik & Riset Digital', badge: 'AKADEMIK', hl: ['Aplikasi NOVA AI (Openlibrary Resume & Comparison AI)', 'AI', 'robot'], cols: 2, links: ['Unggah & Approval Karya Ilmiah', 'Unggah Laporan KP', 'Unggah Laporan Capstone', 'Cek Similarity (Plagiasi)', 'Akses Koleksi Digital', 'Open Educational Resources', 'Open Courseware', 'Uni Press & ISBN'] },
   { icon: 'notebook', title: 'Administrasi & Sirkulasi', badge: 'SIRKULASI', cols: 1, links: ['Layanan Sirkulasi', 'Pembayaran Denda Online', 'Surat Bebas Pustaka (SBKP)', 'Book Delivery Service', 'Daftar Non-Sivitas Akademika'] },
   { icon: 'headset', title: 'Bantuan & Edukasi', badge: 'EDUKASI', hl: ['AI Assistant (Chatbot 24/7)', 'BOT', 'robot'], cols: 2, links: ['Ask a Librarian', 'Layanan Referensi', 'Document Delivery (DDS)', 'Document Selection Info', 'Layanan Kelas Literasi', 'User Education (Maba)', 'Layanan Library Tour', 'Lokasi & Jam Operasional', ['Layanan Lost & Found', 'full']] },
   { icon: 'star', title: 'Layanan Eksklusif Dosen', badge: 'DOSEN', cols: 1, links: ['Aplikasi Point Dosen'] },

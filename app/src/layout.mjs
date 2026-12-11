@@ -23,8 +23,7 @@ export function header(active) {
   <a class="brand" href="/" aria-label="Open Library home">${logo()}</a>
   <nav class="mainnav"><ul class="nav">${items}</ul></nav>
   <div class="actions">
-    <button class="pill-btn green" type="button">Login (SSO)</button>
-    <a class="pill-btn blue" href="/">Sign Up</a>
+    <button class="pill-btn green sso-btn" type="button">Masuk (SSO)</button>
     <div class="lang"><a href="/" class="on">ID</a><span>|</span><a href="/">EN</a></div>
   </div>
   <button class="burger" type="button" aria-label="Menu" aria-expanded="false">${icon('menu', 26)}</button>
@@ -73,8 +72,12 @@ export function footer() {
 </div>`;
 }
 
-export function page({ title, active, body, depth = 0 }) {
-  const rel = depth ? '../' : '';
+// Thin bar that links each redesigned page to its "before" (clone) twin, for A/B demos.
+function ribbon(path) {
+  return `<div class="ab-ribbon"><span><b>Versi baru</b> · hasil redesign berdasarkan HMW</span><a href="/before${path}">Lihat versi lama &rarr;</a></div>`;
+}
+
+export function page({ title, active, body, path = '/', modules = [] }) {
   return `<!doctype html>
 <html lang="id">
 <head>
@@ -83,16 +86,20 @@ export function page({ title, active, body, depth = 0 }) {
 <title>${title}</title>
 <link rel="stylesheet" href="/assets/style.css">
 </head>
-<body class="pg-${active || 'home'}">
+<body class="pg-${active || 'home'} v2">
+${ribbon(path)}
 ${header(active)}
 ${body}
 ${footer()}
 <div class="gt-widget" aria-hidden="true"><a href="/">Pilih Bahasa&#8203;&#9660;</a></div>
 <script src="/assets/main.js" defer></script>
+${modules.map((m) => `<script type="module" src="/assets/${m}"></script>`).join('\n')}
 </body>
 </html>`;
 }
 
 export function crumbs(current) {
-  return `<div class="crumbs"><a href="/">${icon('home', 13)}Home</a>${icon('chevron', 12, 'chev')}<b>${current}</b></div>`;
+  const mid = Array.isArray(current) ? current.slice(0, -1) : [];
+  const last = Array.isArray(current) ? current[current.length - 1] : current;
+  return `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">${icon('home', 13)}Beranda</a>${mid.map(([l, h]) => `${icon('chevron', 12, 'chev')}<a href="${h}">${l}</a>`).join('')}${icon('chevron', 12, 'chev')}<b>${last}</b></nav>`;
 }

@@ -1,44 +1,54 @@
-# Open Library – rebuild (static site)
+# Open Library: redesign berbasis HMW (situs statis)
 
-A static website with 5 pages: Home, Catalog, Services & Facilities, Library Guides (Infographics), and Gallery.
-All content (names, addresses, journals, photos, logos) is **dummy data / placeholders**.
+Prototipe redesign Open Library untuk mata kuliah UX. Ada dua versi di satu situs:
 
-## Requirements
-- [Node.js](https://nodejs.org/) version 18 or newer (includes `npm`).
+- **Versi baru** (`/`): hasil redesign yang menjawab 6 How Might We dari wawancara 44 responden.
+- **Versi lama** (`/before/`): clone awal, dibekukan sebagai pembanding (A/B). Setiap halaman punya pita di atas untuk berpindah versi.
 
-## How to run
+Semua konten (nama, alamat, judul, jurnal, logo) adalah **data dummy**.
+
+## Menjalankan
 ```bash
-npm install        # install dependencies (only once)
-npm run build      # build the website into the dist/ folder
-npm run preview    # open http://localhost:8081 in your browser
+npm install        # sekali saja
+npm run build      # membuat situs ke folder dist/
+npm run preview    # buka http://localhost:8081
+npm test           # tes skenario pencarian dari wawancara
 ```
-Stop the preview with `Ctrl + C`.
+> Jangan membuka `dist/index.html` dengan klik dua kali. Situs harus dijalankan lewat server (`npm run preview`).
 
-> Note: don't open `dist/index.html` by double-clicking it — the CSS/images use root paths (`/assets/...`),
-> so the site has to be served through a server (`npm run preview`, or any static hosting).
+## HMW → fitur
+| HMW | Masalah (responden) | Fitur di versi baru | Tempat mencoba |
+|---|---|---|---|
+| 1 Mesin pencari cerdas | Exact match, typo "phyton" 0 hasil, sinonim/EN tidak dikenali (80%) | Stemming ringan ID/EN, sinonim ID↔EN (`network security` → "Keamanan Jaringan"), koreksi typo + "Cari persis", autocomplete, saran saat hasil 0 | Katalog: `phyton`, `network security`, `pembelajaran mesin` |
+| 2 Halaman hasil | Tidak ada urutan relevansi, harus buka satu per satu | Urutan **Paling relevan** (BM25), kata yang cocok di-highlight, cuplikan abstrak, "Lihat ringkasan" di tempat, label akses jelas | Katalog |
+| 3 Detail di HP | Teks kecil, harus zoom/geser (77%) | Halaman detail satu kolom, teks ≥16px, tombol aksi sticky di bawah, status akses dengan alasan dan langkah berikutnya | `home/detail.html?id=…` di lebar 390px |
+| 4 PDF viewer mobile | PDF terpotong, pindah ke laptop | Pembaca teks reflow: daftar isi per bab, A−/A+, tema terang/sepia/gelap, progres baca; mode "PDF asli" untuk pembanding | Tombol **Baca** di halaman detail |
+| 5 Beranda sederhana | Beranda padat, kolom cari tidak menonjol (75%) | Search jadi hero di atas lipatan + contoh kueri; 24 menu → 6 layanan teratas; e-resources & statistik dilipat | Beranda |
+| 6 Menu & filter sederhana | Filter teknis, menu membingungkan | 3 grup filter berbahasa awam dengan jumlah hasil, chip filter aktif + reset, bottom sheet di HP; menu 7 → 5 label satu bahasa | Katalog (tombol Filter di HP), header |
 
-## Pages
-| Path | Page |
+Temuan sekunder yang ikut dijawab: status akses ambigu ("Tidak Tersedia" vs "Perlu Login") → label + penjelasan; skripsi terpisah per bab → daftar isi dalam satu pembaca.
+
+Login SSO hanya simulasi: tombol "Masuk (SSO)" menyimpan status di `sessionStorage` agar alur akses penuh bisa didemokan.
+
+## Halaman
+| Path | Halaman |
 |---|---|
-| `/` | Home |
-| `/home/catalog.html` | Catalog |
-| `/home/servicesandfacilities.html` | Services & Facilities |
-| `/home/infografis.html` | Library Guides |
-| `/home/gallery.html` | Gallery |
+| `/` | Beranda (baru) |
+| `/home/catalog.html?q=…` | Hasil pencarian (state di URL: `q`, `type`, `year`, `access`, `sort`, `page`, `exact`) |
+| `/home/detail.html?id=…` | Detail koleksi + pembaca |
+| `/home/servicesandfacilities.html`, `/home/infografis.html`, `/home/gallery.html` | Layanan, Panduan, Galeri |
+| `/before/…` | Clone lama |
 
-## Folder structure
+## Struktur
 ```
-build.mjs          builds the HTML pages + copies assets into dist/
-serve.mjs          small server for local preview
-src/data.mjs       all dummy data (edit the content here)
-src/layout.mjs     header, footer, floating buttons
-src/pages/         content of each page
-src/style.css      all styling (colours, fonts, phone/tablet layouts)
-src/main.js        interactivity (slider, tabs, search, phone menu)
-src/svg.mjs        placeholder images (covers, logos, gallery photos)
-src/icons.mjs      icons
+build.mjs              membuat dist/ (versi baru + /before/) dan assets/catalog.json
+serve.mjs              server preview lokal
+src/catalog-data.mjs   82 koleksi dummy untuk pencarian
+src/search.mjs         mesin pencari (tanpa DOM, dites dengan node --test)
+src/catalog-ui.mjs     UI di browser: autocomplete, hasil, filter, detail, pembaca
+src/pages/             isi halaman versi baru
+src/layout.mjs         header, footer, pita A/B
+src/style.css          gaya clone + bagian "REDESIGN (v2)"
+src/before/            salinan beku clone lama
+test/search.test.mjs   skenario uji dari wawancara
 ```
-
-## Deploy
-Upload the contents of the `dist/` folder (after `npm run build`) to any static hosting
-(GitHub Pages, Netlify, Vercel, etc.).

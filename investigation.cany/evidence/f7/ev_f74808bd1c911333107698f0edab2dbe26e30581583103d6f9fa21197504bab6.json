@@ -1,0 +1,488 @@
+{
+  "id": "ev_f74808bd1c911333107698f0edab2dbe26e30581583103d6f9fa21197504bab6",
+  "subject": {
+    "kind": "website",
+    "name": "http://127.0.0.1:56414/home/servicesandfacilities.html"
+  },
+  "operation": "web_site_capture",
+  "params": {
+    "include_html": false,
+    "max_height": 12000,
+    "noise_pass": false,
+    "visitor_view": true,
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  "result": {
+    "counts": {
+      "forms": 0,
+      "headings": 8,
+      "images": 0,
+      "links": 94,
+      "outline": 180
+    },
+    "design": {
+      "backgrounds": [
+        {
+          "count": 11,
+          "value": "#ffffff"
+        },
+        {
+          "count": 9,
+          "value": "#ffffff08"
+        },
+        {
+          "count": 8,
+          "value": "#fef2f2"
+        },
+        {
+          "count": 4,
+          "value": "#24a1de1a"
+        },
+        {
+          "count": 3,
+          "value": "#aab2ab"
+        },
+        {
+          "count": 2,
+          "value": "#f8faff"
+        },
+        {
+          "count": 2,
+          "value": "#e0e7ff"
+        },
+        {
+          "count": 1,
+          "value": "#e2dcc5"
+        },
+        {
+          "count": 1,
+          "value": "#dc2626"
+        },
+        {
+          "count": 1,
+          "value": "#5cb85c"
+        },
+        {
+          "count": 1,
+          "value": "#337ab7"
+        },
+        {
+          "count": 1,
+          "value": "#fdfdfc"
+        },
+        {
+          "count": 1,
+          "value": "#f1f5f9"
+        },
+        {
+          "count": 1,
+          "value": "#a29e8d"
+        },
+        {
+          "count": 1,
+          "value": "#1a1a1a"
+        },
+        {
+          "count": 1,
+          "value": "#ffffff33"
+        }
+      ],
+      "font_sizes": [
+        {
+          "count": 73,
+          "value": "13px"
+        },
+        {
+          "count": 22,
+          "value": "12px"
+        },
+        {
+          "count": 20,
+          "value": "9.5px"
+        },
+        {
+          "count": 11,
+          "value": "17px"
+        },
+        {
+          "count": 5,
+          "value": "14px"
+        },
+        {
+          "count": 5,
+          "value": "10px"
+        },
+        {
+          "count": 4,
+          "value": "15px"
+        },
+        {
+          "count": 4,
+          "value": "9px"
+        },
+        {
+          "count": 2,
+          "value": "13.5px"
+        },
+        {
+          "count": 2,
+          "value": "22px"
+        },
+        {
+          "count": 2,
+          "value": "11px"
+        },
+        {
+          "count": 1,
+          "value": "24px"
+        },
+        {
+          "count": 1,
+          "value": "20px"
+        },
+        {
+          "count": 1,
+          "value": "18px"
+        },
+        {
+          "count": 1,
+          "value": "13.3333px"
+        }
+      ],
+      "font_weights": [
+        {
+          "count": 49,
+          "value": "400"
+        },
+        {
+          "count": 47,
+          "value": "600"
+        },
+        {
+          "count": 44,
+          "value": "700"
+        },
+        {
+          "count": 13,
+          "value": "800"
+        },
+        {
+          "count": 1,
+          "value": "900"
+        }
+      ],
+      "fonts": [
+        {
+          "count": 88,
+          "value": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif"
+        },
+        {
+          "count": 62,
+          "value": "\"Plus Jakarta Sans\", sans-serif"
+        },
+        {
+          "count": 4,
+          "value": "Arial, sans-serif"
+        }
+      ],
+      "max_widths": [],
+      "radii": [
+        {
+          "count": 27,
+          "value": "8px"
+        },
+        {
+          "count": 24,
+          "value": "6px"
+        },
+        {
+          "count": 14,
+          "value": "16px"
+        },
+        {
+          "count": 6,
+          "value": "10px"
+        },
+        {
+          "count": 5,
+          "value": "50px"
+        },
+        {
+          "count": 4,
+          "value": "50%"
+        },
+        {
+          "count": 2,
+          "value": "12px"
+        },
+        {
+          "count": 2,
+          "value": "20px"
+        },
+        {
+          "count": 1,
+          "value": "4px 4px 17px 17px"
+        }
+      ],
+      "shadows": [
+        {
+          "count": 4,
+          "value": "rgba(0, 0, 0, 0.04) 0px 4px 10px 0px"
+        },
+        {
+          "count": 2,
+          "value": "rgba(0, 0, 0, 0.2) 0px 2px 5px 0px"
+        },
+        {
+          "count": 1,
+          "value": "rgba(0, 0, 0, 0.12) 0px 4px 12px 0px"
+        },
+        {
+          "count": 1,
+          "value": "rgba(0, 0, 0, 0.04) 0px 4px 20px 0px"
+        },
+        {
+          "count": 1,
+          "value": "rgba(0, 0, 0, 0.06) 0px 2px 6px 0px"
+        }
+      ],
+      "spacing": [
+        {
+          "count": 127,
+          "value": "8px"
+        },
+        {
+          "count": 96,
+          "value": "12px"
+        },
+        {
+          "count": 72,
+          "value": "6px"
+        },
+        {
+          "count": 51,
+          "value": "11px"
+        },
+        {
+          "count": 49,
+          "value": "5px"
+        },
+        {
+          "count": 35,
+          "value": "4px"
+        },
+        {
+          "count": 29,
+          "value": "10px"
+        },
+        {
+          "count": 28,
+          "value": "1px"
+        },
+        {
+          "count": 20,
+          "value": "18px"
+        },
+        {
+          "count": 20,
+          "value": "24px"
+        },
+        {
+          "count": 18,
+          "value": "20px"
+        },
+        {
+          "count": 17,
+          "value": "16px"
+        },
+        {
+          "count": 12,
+          "value": "25px"
+        },
+        {
+          "count": 11,
+          "value": "14px"
+        },
+        {
+          "count": 9,
+          "value": "26px"
+        },
+        {
+          "count": 9,
+          "value": "7px"
+        },
+        {
+          "count": 8,
+          "value": "30px"
+        },
+        {
+          "count": 8,
+          "value": "15px"
+        },
+        {
+          "count": 7,
+          "value": "3px"
+        },
+        {
+          "count": 6,
+          "value": "9px"
+        },
+        {
+          "count": 6,
+          "value": "31px"
+        },
+        {
+          "count": 6,
+          "value": "2px"
+        },
+        {
+          "count": 3,
+          "value": "15.5625px"
+        },
+        {
+          "count": 2,
+          "value": "22px"
+        }
+      ],
+      "text_colors": [
+        {
+          "count": 63,
+          "value": "#ffffff"
+        },
+        {
+          "count": 23,
+          "value": "#334155"
+        },
+        {
+          "count": 10,
+          "value": "#888888"
+        },
+        {
+          "count": 10,
+          "value": "#e0e0e0"
+        },
+        {
+          "count": 10,
+          "value": "#aaaaaa"
+        },
+        {
+          "count": 9,
+          "value": "#999999"
+        },
+        {
+          "count": 5,
+          "value": "#b31217"
+        },
+        {
+          "count": 4,
+          "value": "#0f172a"
+        },
+        {
+          "count": 4,
+          "value": "#000000"
+        },
+        {
+          "count": 2,
+          "value": "#dc2626"
+        },
+        {
+          "count": 2,
+          "value": "#1a202c"
+        },
+        {
+          "count": 2,
+          "value": "#64748b"
+        },
+        {
+          "count": 2,
+          "value": "#1e1b4b"
+        },
+        {
+          "count": 2,
+          "value": "#4338ca"
+        },
+        {
+          "count": 2,
+          "value": "#e5e7eb"
+        },
+        {
+          "count": 1,
+          "value": "#718096"
+        }
+      ]
+    },
+    "files": [
+      "README.md",
+      "capture.json"
+    ],
+    "html_bytes": 0,
+    "output_directory": "C:\\Users\\ASUS\\Documents\\Craft Anything\\openlibrary-telkomuniversity-ac-id\\checks\\round-0\\routes/home-servicesandfacilities-html",
+    "screenshots": [
+      {
+        "css_width": 1440,
+        "cut": false,
+        "file": "screenshot-1440.png",
+        "height": 2910,
+        "sha256": "9eb000b61e87604e422fd64323f99d6e98f8ab3c55bf9884fccfabe36fb97d5f",
+        "width": 1440
+      },
+      {
+        "css_width": 768,
+        "cut": false,
+        "file": "screenshot-768.png",
+        "height": 5492,
+        "sha256": "db5766b0927738e5d54da00dd9835a05c36731ed851778eae669dfa1332df66a",
+        "width": 768
+      },
+      {
+        "css_width": 390,
+        "cut": false,
+        "file": "screenshot-390.png",
+        "height": 6501,
+        "sha256": "ec529409339a5721f2505426a7a479a509b0683c7848fb023a9944c1f9f073fe",
+        "width": 390
+      }
+    ],
+    "title": "Services & Facilities - Open Library",
+    "url": "http://127.0.0.1:56414/home/servicesandfacilities.html"
+  },
+  "summary": "Captured http://127.0.0.1:56414/home/servicesandfacilities.html: 3 screenshot(s), 180 outline items, 8 headings, 0 images, 94 links, 0 forms → C:\\Users\\ASUS\\Documents\\Craft Anything\\openlibrary-telkomuniversity-ac-id\\checks\\round-0\\routes/home-servicesandfacilities-html.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": true,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "one_state",
+      "message": "One state of the page: menus, dialogs and content behind interactions are not opened."
+    },
+    {
+      "code": "visitor_view",
+      "message": "Clean room: only what a visitor sees was kept (screenshots, visible text, measured layout and styles); not the page's HTML, CSS rules, scripts, requests or errors."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:56414/home/servicesandfacilities.html"
+    },
+    {
+      "kind": "path",
+      "value": "C:\\Users\\ASUS\\Documents\\Craft Anything\\openlibrary-telkomuniversity-ac-id\\checks\\round-0\\routes/home-servicesandfacilities-html"
+    }
+  ],
+  "links": []
+}
