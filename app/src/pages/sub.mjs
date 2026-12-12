@@ -1,6 +1,6 @@
 import { icon } from '../icons.mjs';
 import { crumbs } from '../layout.mjs';
-import { SERVICES, FACILITIES, GUIDES, GALLERY } from '../data.mjs';
+import { SERVICES, FACILITIES, GUIDES, GALLERY, infoHref } from '../data.mjs';
 
 // Search box shared by home, catalog and detail. `big` = hero version on the home page.
 export function searchBox({ big = false, value = '' } = {}) {
@@ -56,10 +56,10 @@ export function detailBody() {
 }
 
 function svcCard(s) {
-  const hl = s.hl ? `<a class="svc-hl" href="/">${icon(s.hl[2], 14)}<span>${s.hl[0]}</span><em>${s.hl[1]}</em></a>` : '';
+  const hl = s.hl ? `<a class="svc-hl" href="${infoHref(s.hl[0])}">${icon(s.hl[2], 14)}<span>${s.hl[0]}</span><em>${s.hl[1]}</em></a>` : '';
   const links = s.links.map((l) => {
     const [t, full] = Array.isArray(l) ? l : [l, ''];
-    return `<a class="svc-l${full ? ' full' : ''}" href="/"><span>${t}</span>${icon('arrow', 13)}</a>`;
+    return `<a class="svc-l${full ? ' full' : ''}" href="${infoHref(t)}"><span>${t}</span>${icon('arrow', 13)}</a>`;
   }).join('');
   return `<div class="svc">
   <div class="svc-h"><span class="svc-ic">${icon(s.icon, 18)}</span><h2>${s.title}</h2><span class="svc-b">${s.badge}</span></div>
@@ -108,5 +108,24 @@ export function galleryBody() {
   <h1>Galeri Open Library</h1>
   <div class="views">${icon('eye', 13)}Dilihat 8.851 kali</div>
   <div class="g-box">${blocks}</div>
+</main>`;
+}
+
+// Stand-in for pages outside the prototype (guides, news, profile...). main.js fills the title from ?t=.
+export function infoBody() {
+  return `<main class="wrap sheet info2" id="info">
+  ${crumbs('Informasi')}
+  <h1 data-t>Informasi</h1>
+  <div class="info-card">
+    <div class="info-art" aria-hidden="true">${icon('bookopen', 40)}</div>
+    <div>
+      <p class="info-lead">Halaman ini berada di luar cakupan prototipe. Di situs asli, tautan <b data-t>ini</b> membuka infografis atau halaman informasinya sendiri.</p>
+      <p class="info-sub">Prototipe ini fokus pada pencarian, hasil pencarian, halaman detail, dan pembaca di HP.</p>
+      <div class="info-acts">
+        <button class="btn ghost" type="button" data-back>Kembali</button>
+        <a class="btn primary" href="/home/catalog.html" data-q>Cari di katalog</a>
+      </div>
+    </div>
+  </div>
 </main>`;
 }

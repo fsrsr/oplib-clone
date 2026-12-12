@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { page } from './src/layout.mjs';
 import { page as pageBefore } from './src/before/layout.mjs';
 import { homeBody } from './src/pages/home.mjs';
-import { catalogBody, detailBody, servicesBody, guidesBody, galleryBody } from './src/pages/sub.mjs';
+import { catalogBody, detailBody, servicesBody, guidesBody, galleryBody, infoBody } from './src/pages/sub.mjs';
 import { homeBody as homeBefore } from './src/before/pages/home.mjs';
 import * as subBefore from './src/before/pages/sub.mjs';
 import { CATALOG_ITEMS } from './src/catalog-data.mjs';
@@ -51,6 +51,7 @@ const pages = [
   ['home/servicesandfacilities.html', '/home/servicesandfacilities.html', { title: 'Layanan & Fasilitas - Open Library', active: 'services', body: servicesBody() }],
   ['home/infografis.html', '/home/infografis.html', { title: 'Panduan - Open Library', active: 'guides', body: guidesBody() }],
   ['home/gallery.html', '/home/gallery.html', { title: 'Galeri - Open Library', active: 'about', body: galleryBody() }],
+  ['home/info.html', '/', { title: 'Informasi - Open Library', active: '', body: infoBody() }],
 ];
 for (const [file, path, opts] of pages) {
   if (file === 'index.html') opts.modules = ['catalog-ui.mjs'];

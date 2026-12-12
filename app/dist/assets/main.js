@@ -102,4 +102,92 @@
       });
     });
   });
+
+  // Small status message (shared by language switch and accessibility panel)
+  var gt = document.getElementById('gtoast');
+  function say(msg) {
+    if (!gt) return;
+    gt.textContent = msg; gt.hidden = false;
+    clearTimeout(say.t); say.t = setTimeout(function () { gt.hidden = true; }, 2600);
+  }
+
+  // Dropdown menus: click/tap to open (hover alone does not work on phones)
+  var dds = document.querySelectorAll('.has-dd');
+  function closeDd(except) {
+    dds.forEach(function (li) {
+      if (li === except) return;
+      li.classList.remove('open');
+      var b = li.querySelector('button.nav-link'); if (b) b.setAttribute('aria-expanded', 'false');
+    });
+  }
+  dds.forEach(function (li) {
+    var b = li.querySelector('button.nav-link');
+    if (!b) return;
+    b.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var open = !li.classList.contains('open');
+      closeDd(li);
+      li.classList.toggle('open', open);
+      b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+  document.addEventListener('click', function (e) { if (!e.target.closest('.has-dd')) closeDd(); });
+
+  // Language switch: only Indonesian exists in this prototype
+  document.querySelectorAll('[data-lang]').forEach(function (a) {
+    a.addEventListener('click', function (e) { e.preventDefault(); say('Versi bahasa Inggris belum tersedia di prototipe ini.'); });
+  });
+  document.querySelectorAll('.lang a.on').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); }); });
+
+  // Floating panels (accessibility, help)
+  var panels = document.querySelectorAll('.fl-panel');
+  function closePanels(except) {
+    panels.forEach(function (p) { if (p !== except) p.hidden = true; });
+    document.querySelectorAll('[data-panel]').forEach(function (b) { b.setAttribute('aria-expanded', String(!!except && b.getAttribute('data-panel') === except.id)); });
+  }
+  document.querySelectorAll('[data-panel]').forEach(function (b) {
+    b.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var p = document.getElementById(b.getAttribute('data-panel'));
+      var open = p.hidden;
+      closePanels(open ? p : null);
+      p.hidden = !open;
+      if (open) { var f = p.querySelector('button, input, a'); if (f) f.focus(); }
+    });
+  });
+  panels.forEach(function (p) {
+    p.addEventListener('click', function (e) { e.stopPropagation(); });
+    var x = p.querySelector('.flp-x'); if (x) x.addEventListener('click', function () { closePanels(null); });
+  });
+  document.addEventListener('click', function () { closePanels(null); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { closePanels(null); closeDd(); } });
+
+  // Accessibility settings, kept across pages
+  var root = document.documentElement;
+  var A11Y_KEY = 'ol-a11y';
+  var a11y;
+  try { a11y = JSON.parse(localStorage.getItem(A11Y_KEY)) || {}; } catch (err) { a11y = {}; }
+  function applyA11y() {
+    root.style.setProperty('--fsz', String((Number(a11y.fs) || 100) / 100));
+    ['contrast', 'links', 'motion'].forEach(function (k) { root.classList.toggle('a11y-' + k, !!a11y[k]); });
+    document.querySelectorAll('[data-fs]').forEach(function (b) { b.setAttribute('aria-pressed', String((a11y.fs || '100') === b.getAttribute('data-fs'))); });
+    document.querySelectorAll('[data-a11y]').forEach(function (c) { c.checked = !!a11y[c.getAttribute('data-a11y')]; });
+  }
+  function saveA11y() { try { localStorage.setItem(A11Y_KEY, JSON.stringify(a11y)); } catch (err) { /* private mode */ } applyA11y(); }
+  document.querySelectorAll('[data-fs]').forEach(function (b) { b.addEventListener('click', function () { a11y.fs = b.getAttribute('data-fs'); saveA11y(); }); });
+  document.querySelectorAll('[data-a11y]').forEach(function (c) { c.addEventListener('change', function () { a11y[c.getAttribute('data-a11y')] = c.checked; saveA11y(); }); });
+  document.querySelectorAll('[data-a11y-reset]').forEach(function (b) { b.addEventListener('click', function () { a11y = {}; saveA11y(); say('Pengaturan tampilan dikembalikan.'); }); });
+  applyA11y();
+
+  // Info placeholder page: title from ?t=
+  var info = document.getElementById('info');
+  if (info) {
+    var t = new URLSearchParams(location.search).get('t') || 'Informasi';
+    document.title = t + ' - Open Library';
+    info.querySelectorAll('[data-t]').forEach(function (el) { el.textContent = t; });
+    var last = info.querySelector('.crumbs b'); if (last) last.textContent = t;
+    var q = info.querySelector('[data-q]'); if (q) q.href = '/home/catalog.html?q=' + encodeURIComponent(t);
+    var back = info.querySelector('[data-back]');
+    if (back) back.addEventListener('click', function () { if (history.length > 1) history.back(); else location.href = '/'; });
+  }
 })();

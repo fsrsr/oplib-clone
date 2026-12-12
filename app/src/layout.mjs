@@ -1,5 +1,5 @@
 import { icon } from './icons.mjs';
-import { NAV, LOCATIONS, ORG, NPP } from './data.mjs';
+import { NAV, LOCATIONS, ORG, NPP, infoHref } from './data.mjs';
 
 // Placeholder brand mark (an owl-ish badge + two-line wordmark), drawn in CSS/SVG.
 export function logo(cls = '') {
@@ -17,14 +17,17 @@ export function header(active) {
     const menu = n.menu
       ? `<ul class="dd">${n.menu.map(([l, h]) => `<li><a href="${h}">${l}</a></li>`).join('')}</ul>`
       : '';
-    return `<li class="nav-item${n.menu ? ' has-dd' : ''}"><a class="nav-link${active === n.key ? ' active' : ''}" href="${n.href}">${n.label}${caret}</a>${menu}</li>`;
+    const link = n.menu
+      ? `<button class="nav-link${active === n.key ? ' active' : ''}" type="button" aria-expanded="false" aria-haspopup="true">${n.label}${caret}</button>`
+      : `<a class="nav-link${active === n.key ? ' active' : ''}" href="${n.href}">${n.label}</a>`;
+    return `<li class="nav-item${n.menu ? ' has-dd' : ''}">${link}${menu}</li>`;
   }).join('');
   return `<header class="topbar wrap">
   <a class="brand" href="/" aria-label="Open Library home">${logo()}</a>
   <nav class="mainnav"><ul class="nav">${items}</ul></nav>
   <div class="actions">
     <button class="pill-btn green sso-btn" type="button">Masuk (SSO)</button>
-    <div class="lang"><a href="/" class="on">ID</a><span>|</span><a href="/">EN</a></div>
+    <div class="lang"><a href="#" class="on" aria-current="true">ID</a><span>|</span><a href="#" data-lang="en">EN</a></div>
   </div>
   <button class="burger" type="button" aria-label="Menu" aria-expanded="false">${icon('menu', 26)}</button>
 </header>`;
@@ -37,15 +40,15 @@ function locCard(l) {
   <h5>${l.name}</h5>
   <div class="addr">${l.addr.join('<br>')}</div>
   <ul class="contact">
-    <li>${icon('whatsapp', 17, 'wa')}<a href="/">${l.wa}</a></li>
+    <li>${icon('whatsapp', 17, 'wa')}<a href="${infoHref('WhatsApp Layanan Perpustakaan')}">${l.wa}</a></li>
     ${l.fax ? `<li>${icon('printer', 16, 'red')}<span>${l.fax}</span></li>` : ''}
     <li>${icon('mail', 16, 'red mail')}<span>${emails}</span></li>
   </ul>
   <div class="ophead">OPERATIONAL HOURS</div>
   <table class="optable">${hours}</table>
   <div class="socials${l.tg ? '' : ' one'}">
-    <a class="soc ig" href="/">${icon('instagram', 13)}Instagram</a>
-    ${l.tg ? `<a class="soc tg" href="/">${icon('telegram', 13)}Telegram</a>` : ''}
+    <a class="soc ig" href="${infoHref('Instagram Perpustakaan')}">${icon('instagram', 13)}Instagram</a>
+    ${l.tg ? `<a class="soc tg" href="${infoHref('Telegram Perpustakaan')}">${icon('telegram', 13)}Telegram</a>` : ''}
   </div>
 </div>`;
 }
@@ -65,11 +68,27 @@ export function footer() {
 </footer>
 <div class="floaters">
   <button class="fl-close" type="button" aria-label="Tutup">${icon('x', 12)}</button>
-  <button class="fl-btn blue" type="button" aria-label="Aksesibilitas">${icon('access', 22)}</button>
+  <button class="fl-btn blue" type="button" aria-label="Aksesibilitas" aria-expanded="false" aria-controls="p-a11y" data-panel="p-a11y">${icon('access', 22)}</button>
   <span class="fl-label blue">Aksesibilitas</span>
-  <button class="fl-btn green" type="button" aria-label="Bantuan">${icon('help', 22)}</button>
+  <button class="fl-btn green" type="button" aria-label="Bantuan" aria-expanded="false" aria-controls="p-help" data-panel="p-help">${icon('help', 22)}</button>
   <span class="fl-label green">Bantuan</span>
-</div>`;
+</div>
+<div class="fl-panel" id="p-a11y" role="dialog" aria-label="Pengaturan aksesibilitas" hidden>
+  <div class="flp-h"><b>Aksesibilitas</b><button type="button" class="flp-x" aria-label="Tutup">${icon('x', 14)}</button></div>
+  <p class="flp-l">Ukuran teks</p>
+  <div class="flp-seg" role="group" aria-label="Ukuran teks"><button type="button" data-fs="100">A</button><button type="button" data-fs="115">A+</button><button type="button" data-fs="130">A++</button></div>
+  <label class="flp-t"><input type="checkbox" data-a11y="contrast"> Kontras tinggi</label>
+  <label class="flp-t"><input type="checkbox" data-a11y="links"> Garis bawahi tautan</label>
+  <label class="flp-t"><input type="checkbox" data-a11y="motion"> Kurangi animasi</label>
+  <button type="button" class="btn ghost flp-reset" data-a11y-reset>Kembalikan ke awal</button>
+</div>
+<div class="fl-panel" id="p-help" role="dialog" aria-label="Bantuan" hidden>
+  <div class="flp-h"><b>Butuh bantuan?</b><button type="button" class="flp-x" aria-label="Tutup">${icon('x', 14)}</button></div>
+  <a class="flp-a" href="${infoHref('Tanya Pustakawan')}">${icon('headset', 16)}<span><b>Tanya pustakawan</b><small>Chat saat jam layanan</small></span></a>
+  <a class="flp-a" href="/home/infografis.html">${icon('bookopen', 16)}<span><b>Panduan perpustakaan</b><small>Peminjaman, SBKP, e-resources</small></span></a>
+  <a class="flp-a" href="/home/catalog.html">${icon('search', 16)}<span><b>Tips mencari koleksi</b><small>Bahasa ID/EN dan salah ketik tetap ketemu</small></span></a>
+</div>
+<div class="toast" id="gtoast" role="status" hidden></div>`;
 }
 
 // Thin bar that links each redesigned page to its "before" (clone) twin, for A/B demos.

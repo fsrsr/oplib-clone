@@ -4,6 +4,9 @@ export const ORG = 'University Open Library';
 export const NPP = 'NPP : 0000000D0000000';
 export const TODAY = 'Friday, 20 November 2026';
 
+// Placeholder page for links whose real target is outside this prototype.
+export const infoHref = (t) => `/home/info.html?t=${encodeURIComponent(t)}`;
+
 // Menu labels simplified and kept in one language (HMW 6; "bahasa tidak konsisten", Faishal R8).
 export const NAV = [
   { label: 'Beranda', href: '/', key: 'home' },
@@ -11,11 +14,11 @@ export const NAV = [
   { label: 'Layanan', href: '/home/servicesandfacilities.html', key: 'services' },
   { label: 'Panduan', href: '/home/infografis.html', key: 'guides' },
   {
-    label: 'Tentang', key: 'about', href: '/', menu: [
+    label: 'Tentang', key: 'about', href: '#', menu: [
       ['Galeri', '/home/gallery.html'],
-      ['Berita & Informasi', '/'],
-      ['Profil Perpustakaan', '/'],
-      ['Inovasi & Prestasi', '/'],
+      ['Berita & Informasi', infoHref('Berita & Informasi')],
+      ['Profil Perpustakaan', infoHref('Profil Perpustakaan')],
+      ['Inovasi & Prestasi', infoHref('Inovasi & Prestasi')],
     ],
   },
 ];

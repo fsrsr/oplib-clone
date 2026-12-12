@@ -28,6 +28,14 @@ npm test           # tes skenario pencarian dari wawancara
 
 Temuan sekunder yang ikut dijawab: status akses ambigu ("Tidak Tersedia" vs "Perlu Login") → label + penjelasan; skripsi terpisah per bab → daftar isi dalam satu pembaca.
 
+Interaksi pendukung di semua halaman versi baru:
+- Menu "Tentang" dibuka dengan klik/tap (bekerja di HP, bukan hanya hover).
+- Tombol **Aksesibilitas** membuka panel ukuran teks (100/115/130%), kontras tinggi, garis bawah tautan, dan kurangi animasi. Pengaturan disimpan di `localStorage` (`ol-a11y`), sejalan dengan HMW 3.
+- Tombol **Bantuan** membuka pintasan ke Tanya Pustakawan, Panduan, dan tips mencari.
+- Tautan yang tujuannya di luar cakupan prototipe (infografis panduan, berita, profil, media sosial) membuka `home/info.html?t=…`, bukan kembali ke beranda.
+
+Versi `/before/` sengaja dibiarkan apa adanya (termasuk tombol yang tidak berfungsi) supaya pembanding tetap jujur.
+
 Login SSO hanya simulasi: tombol "Masuk (SSO)" menyimpan status di `sessionStorage` agar alur akses penuh bisa didemokan.
 
 ## Halaman
@@ -37,6 +45,7 @@ Login SSO hanya simulasi: tombol "Masuk (SSO)" menyimpan status di `sessionStora
 | `/home/catalog.html?q=…` | Hasil pencarian (state di URL: `q`, `type`, `year`, `access`, `sort`, `page`, `exact`) |
 | `/home/detail.html?id=…` | Detail koleksi + pembaca |
 | `/home/servicesandfacilities.html`, `/home/infografis.html`, `/home/gallery.html` | Layanan, Panduan, Galeri |
+| `/home/info.html?t=…` | Halaman pengganti untuk tautan di luar cakupan prototipe |
 | `/before/…` | Clone lama |
 
 ## Struktur
