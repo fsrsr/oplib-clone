@@ -7,7 +7,7 @@ import { CATALOG_ITEMS } from '../catalog-data.mjs';
 import { ACCESS as ACCESS_LABEL } from '../search.mjs';
 import { searchBox } from './sub.mjs';
 
-const EXAMPLES = ['machine learning', 'keamanan jaringan', 'COBIT 2019', 'UMKM', 'user experience'];
+const EXAMPLES = ['machine learning', 'cyber security', 'cloud computing', 'COBIT 2019', 'UMKM', 'user experience'];
 
 function hero() {
   return `<section class="wrap h2-hero">

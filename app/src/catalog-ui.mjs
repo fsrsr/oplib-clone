@@ -5,7 +5,7 @@ import {
 
 const esc = escapeHtml;
 const PER_PAGE = 10;
-const POPULAR = ['machine learning', 'python', 'keamanan jaringan', 'cobit 2019', 'umkm', 'user experience', 'internet of things'];
+const POPULAR = ['machine learning', 'python', 'cyber security', 'cloud computing', 'cobit 2019', 'umkm', 'user experience', 'media sosial'];
 const ic = {
   x: '<svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>',
   search: '<svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',

@@ -1,4 +1,4 @@
-// Dummy catalog (≈80 items) used by the redesigned search.
+// Dummy catalog (≈220 items: ROWS below + MORE_ROWS in catalog-data-more.mjs) used by the redesigned search.
 // Topics overlap on purpose so the interview scenarios can be demoed:
 // typos ("phyton"), English keywords on Indonesian titles, synonyms,
 // and "similar title, different content" pairs.
@@ -6,6 +6,8 @@
 // Row: [title, type, year, prodi, subject, lang, keywords, abstract, access]
 // type:   skripsi | tesis | jurnal | ebook | buku
 // access: download | sso | onsite | borrowed
+
+import { MORE_ROWS } from './catalog-data-more.mjs';
 
 const ROWS = [
   // --- Python / machine learning / data -------------------------------------------------
@@ -17,7 +19,7 @@ const ROWS = [
   ['Klasifikasi Penyakit Daun Padi Berbasis Citra Menggunakan Convolutional Neural Network', 'skripsi', 2025, 'S1 Informatika', 'Computer Vision', 'id', ['cnn', 'pengolahan citra', 'pertanian', 'deep learning'], 'Sistem mengklasifikasikan tiga jenis penyakit daun padi dari foto ponsel. Model CNN ringan MobileNetV2 dipilih agar dapat dijalankan di perangkat Android petani.', 'download'],
   ['Machine Learning Approach for Student Dropout Prediction in Higher Education', 'jurnal', 2023, 'S1 Sistem Informasi', 'Machine Learning', 'en', ['machine learning', 'dropout', 'educational data mining'], 'This paper compares decision tree, SVM, and gradient boosting to predict student dropout using academic and financial records. Feature importance analysis shows tuition arrears as the strongest predictor.', 'download'],
   ['Prediksi Harga Rumah dengan Regresi Linier Berganda Menggunakan Bahasa R', 'skripsi', 2021, 'S1 Statistika Bisnis', 'Data Science', 'id', ['regresi', 'bahasa r', 'prediksi harga', 'statistika'], 'Penelitian memodelkan harga rumah di Kota Bandung berdasarkan luas tanah, jumlah kamar, dan jarak ke pusat kota. Model regresi menghasilkan R² sebesar 0,81.', 'onsite'],
-  ['Rekomendasi Buku Perpustakaan Menggunakan Collaborative Filtering', 'skripsi', 2024, 'S1 Informatika', 'Sistem Rekomendasi', 'id', ['sistem rekomendasi', 'collaborative filtering', 'perpustakaan', 'python'], 'Riwayat peminjaman anggota perpustakaan digunakan untuk merekomendasikan buku yang relevan. Pendekatan item-based collaborative filtering diuji dengan metrik precision@10.', 'download'],
+  ['Rekomendasi Buku Perpustakaan Menggunakan Collaborative Filtering', 'skripsi', 2024, 'S1 Informatika', 'Machine Learning', 'id', ['sistem rekomendasi', 'collaborative filtering', 'perpustakaan', 'python'], 'Riwayat peminjaman anggota perpustakaan digunakan untuk merekomendasikan buku yang relevan. Pendekatan item-based collaborative filtering diuji dengan metrik precision@10.', 'download'],
   ['Chatbot Layanan Akademik Berbasis Large Language Model dan Retrieval Augmented Generation', 'skripsi', 2026, 'S1 Informatika', 'Natural Language Processing', 'id', ['chatbot', 'llm', 'rag', 'kecerdasan buatan'], 'Chatbot menjawab pertanyaan seputar layanan akademik dengan mengambil potongan dokumen pedoman kampus sebelum menghasilkan jawaban. Evaluasi pengguna menunjukkan tingkat kepuasan 4,3 dari 5.', 'sso'],
   ['Kecerdasan Buatan: Konsep Dasar dan Penerapannya', 'buku', 2020, 'Umum', 'Kecerdasan Buatan', 'id', ['kecerdasan buatan', 'artificial intelligence', 'pengantar'], 'Buku teks pengantar kecerdasan buatan yang membahas pencarian, logika, representasi pengetahuan, hingga pembelajaran mesin dasar.', 'borrowed'],
   ['Natural Language Processing untuk Bahasa Indonesia', 'ebook', 2022, 'University Press', 'Natural Language Processing', 'id', ['nlp', 'bahasa indonesia', 'stemming', 'tokenisasi'], 'Membahas tantangan pemrosesan bahasa alami untuk Bahasa Indonesia: morfologi berimbuhan, stemming, POS tagging, dan named entity recognition.', 'sso'],
@@ -143,7 +145,7 @@ function chapters(r) {
   ];
 }
 
-export const CATALOG_ITEMS = ROWS.map((r, i) => {
+export const CATALOG_ITEMS = [...ROWS, ...MORE_ROWS].map((r, i) => {
   const [title, type, year, prodi, subject, lang, keywords, abstract, access] = r;
   const author = type === 'ebook' || type === 'buku'
     ? `${FIRST[(i * 7) % FIRST.length]} ${LAST[(i * 5) % LAST.length]} & ${FIRST[(i * 3 + 4) % FIRST.length]} ${LAST[(i * 11 + 2) % LAST.length]}`

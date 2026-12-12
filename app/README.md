@@ -19,7 +19,7 @@ npm test           # tes skenario pencarian dari wawancara
 ## HMW → fitur
 | HMW | Masalah (responden) | Fitur di versi baru | Tempat mencoba |
 |---|---|---|---|
-| 1 Mesin pencari cerdas | Exact match, typo "phyton" 0 hasil, sinonim/EN tidak dikenali (80%) | Stemming ringan ID/EN, sinonim ID↔EN (`network security` → "Keamanan Jaringan"), koreksi typo + "Cari persis", autocomplete, saran saat hasil 0 | Katalog: `phyton`, `network security`, `pembelajaran mesin` |
+| 1 Mesin pencari cerdas | Exact match, typo "phyton" 0 hasil, sinonim/EN tidak dikenali (80%) | Stemming ringan ID/EN, sinonim ID↔EN (`network security` → "Keamanan Jaringan"), koreksi typo + "Cari persis", autocomplete, saran saat hasil 0 | Katalog: `phyton`, `network security`, `pembelajaran mesin`, `cyber` |
 | 2 Halaman hasil | Tidak ada urutan relevansi, harus buka satu per satu | Urutan **Paling relevan** (BM25), kata yang cocok di-highlight, cuplikan abstrak, "Lihat ringkasan" di tempat, label akses jelas | Katalog |
 | 3 Detail di HP | Teks kecil, harus zoom/geser (77%) | Halaman detail satu kolom, teks ≥16px, tombol aksi sticky di bawah, status akses dengan alasan dan langkah berikutnya | `home/detail.html?id=…` di lebar 390px |
 | 4 PDF viewer mobile | PDF terpotong, pindah ke laptop | Pembaca teks reflow: daftar isi per bab, A−/A+, tema terang/sepia/gelap, progres baca; mode "PDF asli" untuk pembanding | Tombol **Baca** di halaman detail |
@@ -52,7 +52,8 @@ Login SSO hanya simulasi: tombol "Masuk (SSO)" menyimpan status di `sessionStora
 ```
 build.mjs              membuat dist/ (versi baru + /before/) dan assets/catalog.json
 serve.mjs              server preview lokal
-src/catalog-data.mjs   82 koleksi dummy untuk pencarian
+src/catalog-data.mjs   koleksi dummy (82 item pertama)
+src/catalog-data-more.mjs  142 item tambahan (total 224, ≥3 item per subjek)
 src/search.mjs         mesin pencari (tanpa DOM, dites dengan node --test)
 src/catalog-ui.mjs     UI di browser: autocomplete, hasil, filter, detail, pembaca
 src/pages/             isi halaman versi baru

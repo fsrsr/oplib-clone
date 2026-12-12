@@ -54,6 +54,33 @@ export const SYNONYMS = [
   ['tesis', 'thesis'],
   ['jurnal', 'journal', 'artikel', 'article', 'paper'],
   ['ebook', 'e-book', 'buku elektronik'],
+  ['siber', 'cyber'],
+  ['keamanan siber', 'cybersecurity', 'cyber security'],
+  ['peretasan', 'hacking', 'hacker'],
+  ['perangkat lunak berbahaya', 'malware'],
+  ['forensik digital', 'digital forensics'],
+  ['uji penetrasi', 'penetration testing', 'pentest'],
+  ['komputasi awan', 'cloud computing', 'cloud'],
+  ['rantai pasok', 'supply chain'],
+  ['media sosial', 'social media', 'medsos'],
+  ['permainan', 'game', 'gim'],
+  ['animasi', 'animation'],
+  ['kota cerdas', 'smart city'],
+  ['robotika', 'robotics', 'robot'],
+  ['logistik', 'logistics'],
+  ['sumber daya manusia', 'sdm', 'human resource'],
+  ['akuntansi', 'accounting'],
+  ['pembelajaran daring', 'elearning', 'online learning'],
+  ['telemedis', 'telemedicine'],
+  ['rantai blok', 'blockchain'],
+  ['aksesibilitas', 'accessibility'],
+  ['ilustrasi', 'illustration'],
+  ['manufaktur', 'manufacturing'],
+  ['optimasi', 'optimization', 'optimisasi'],
+  ['kualitas', 'quality', 'mutu'],
+  ['pelanggan', 'customer', 'konsumen', 'consumer'],
+  ['karyawan', 'employee', 'pegawai'],
+  ['energi surya', 'solar', 'tenaga surya', 'panel surya'],
 ];
 
 // Words that carry no meaning for ranking.
@@ -62,7 +89,7 @@ const STOP = new Set('dan di ke dari yang untuk pada dengan dalam atau ini itu s
 // ---------------------------------------------------------------- text helpers
 export function normalize(s) {
   return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
-    .replace(/e-book/g, 'ebook').replace(/[^a-z0-9]+/g, ' ').trim();
+    .replace(/e-book/g, 'ebook').replace(/e-learning/g, 'elearning').replace(/[^a-z0-9]+/g, ' ').trim();
 }
 
 export function tokens(s) {
@@ -196,11 +223,17 @@ export function parseQuery(index, query, { exact = false } = {}) {
   const groups = [];
   const phrases = []; // { stems: [...], w }
   if (!exact) {
+    // Words already inside a longer synonym phrase are not expanded again on their own:
+    // "pembelajaran mesin" means machine learning, not "pembelajaran" = education.
+    const covered = new Set();
     for (let n = 3; n >= 1; n--) {
       for (let i = 0; i + n <= base.length; i++) {
+        const span = [...Array(n).keys()].map((k) => i + k);
+        if (span.some((k) => covered.has(k))) continue;
         const gi = index.syn.get(base.slice(i, i + n).join(' '));
         if (gi === undefined || groups.some((g) => g.gi === gi)) continue;
         groups.push({ gi, from: base.slice(i, i + n) });
+        if (n > 1) span.forEach((k) => { covered.add(k); terms.delete(base[k]); });
         const own = base.slice(i, i + n).join(' ');
         for (const p of SYNONYMS[gi]) {
           const ps = stems(p);
@@ -212,7 +245,7 @@ export function parseQuery(index, query, { exact = false } = {}) {
     }
   }
   // The user's own multi-word input also scores as a phrase bonus.
-  if (base.length > 1) phrases.push({ stems: base, w: 0.5 });
+  if (base.length > 1) phrases.push({ stems: base, w: terms.size ? 0.5 : 1 });
   return { base, terms, phrases, years, correctedQuery, synonymsUsed: groups.map((g) => SYNONYMS[g.gi]) };
 }
 
