@@ -91,9 +91,9 @@ export function footer() {
 <div class="toast" id="gtoast" role="status" hidden></div>`;
 }
 
-// Thin bar that links each redesigned page to its "before" (clone) twin, for A/B demos.
+// Thin bar that links each page to the same page on the official site, for before/after demos.
 function ribbon(path) {
-  return `<div class="ab-ribbon"><span><b>Versi baru</b> · hasil redesign berdasarkan HMW</span><a href="/before${path}">Lihat versi lama &rarr;</a></div>`;
+  return `<div class="ab-ribbon"><span><b>Prototipe redesign</b> · berdasarkan HMW</span><a href="https://openlibrary.telkomuniversity.ac.id${path}" target="_blank" rel="noopener">Bandingkan dengan situs resmi &#8599;</a></div>`;
 }
 
 export function page({ title, active, body, path = '/', modules = [] }) {

@@ -1,9 +1,7 @@
 # Open Library: redesign berbasis HMW (situs statis)
 
-Prototipe redesign Open Library untuk mata kuliah UX. Ada dua versi di satu situs:
-
-- **Versi baru** (`/`): hasil redesign yang menjawab 6 How Might We dari wawancara 44 responden.
-- **Versi lama** (`/before/`): clone awal, dibekukan sebagai pembanding (A/B). Setiap halaman punya pita di atas untuk berpindah versi.
+Prototipe redesign Open Library untuk mata kuliah UX, menjawab 6 How Might We dari wawancara 44 responden.
+Pembandingnya ("sebelum") adalah situs resmi https://openlibrary.telkomuniversity.ac.id/: pita di atas setiap halaman membuka halaman yang sama di situs resmi.
 
 Semua konten (nama, alamat, judul, jurnal, logo) adalah **data dummy**.
 
@@ -34,8 +32,6 @@ Interaksi pendukung di semua halaman versi baru:
 - Tombol **Bantuan** membuka pintasan ke Tanya Pustakawan, Panduan, dan tips mencari.
 - Tautan yang tujuannya di luar cakupan prototipe (infografis panduan, berita, profil, media sosial) membuka `home/info.html?t=…`, bukan kembali ke beranda.
 
-Versi `/before/` sengaja dibiarkan apa adanya (termasuk tombol yang tidak berfungsi) supaya pembanding tetap jujur.
-
 Login SSO hanya simulasi: tombol "Masuk (SSO)" menyimpan status di `sessionStorage` agar alur akses penuh bisa didemokan.
 
 ## Halaman
@@ -46,11 +42,10 @@ Login SSO hanya simulasi: tombol "Masuk (SSO)" menyimpan status di `sessionStora
 | `/home/detail.html?id=…` | Detail koleksi + pembaca |
 | `/home/servicesandfacilities.html`, `/home/infografis.html`, `/home/gallery.html` | Layanan, Panduan, Galeri |
 | `/home/info.html?t=…` | Halaman pengganti untuk tautan di luar cakupan prototipe |
-| `/before/…` | Clone lama |
 
 ## Struktur
 ```
-build.mjs              membuat dist/ (versi baru + /before/) dan assets/catalog.json
+build.mjs              membuat dist/ dan assets/catalog.json
 serve.mjs              server preview lokal
 src/catalog-data.mjs   koleksi dummy (82 item pertama)
 src/catalog-data-more.mjs  142 item tambahan (total 224, ≥3 item per subjek)
@@ -59,6 +54,5 @@ src/catalog-ui.mjs     UI di browser: autocomplete, hasil, filter, detail, pemba
 src/pages/             isi halaman versi baru
 src/layout.mjs         header, footer, pita A/B
 src/style.css          gaya clone + bagian "REDESIGN (v2)"
-src/before/            salinan beku clone lama
 test/search.test.mjs   skenario uji dari wawancara
 ```

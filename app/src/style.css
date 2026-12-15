@@ -882,6 +882,7 @@ mark { background: #fef08a; color: inherit; padding: 0 1px; border-radius: 2px; 
 }
 @media (max-width: 767px) {
   .ab-ribbon { font-size: 11px; gap: 8px; }
+  .ab-ribbon span { display: none; }
   .h2-hero { padding: 26px 16px 22px; text-align: left; }
   .h2-hero h1 { font-size: 25px; }
   .h2-sub { font-size: 15px; margin-bottom: 16px; }
