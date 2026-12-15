@@ -7,7 +7,7 @@ export const TODAY = 'Friday, 20 November 2026';
 // Placeholder page for links whose real target is outside this prototype.
 export const infoHref = (t) => `/home/info.html?t=${encodeURIComponent(t)}`;
 
-// Menu labels simplified and kept in one language (HMW 6; "bahasa tidak konsisten", Faishal R8).
+// Menu labels simplified and kept in one language (HMW 3; "bahasa tidak konsisten", Faishal R8).
 export const NAV = [
   { label: 'Beranda', href: '/', key: 'home' },
   { label: 'Katalog', href: '/home/catalog.html', key: 'catalog' },
@@ -23,7 +23,7 @@ export const NAV = [
   },
 ];
 
-// The six most used services, shown on the redesigned home page (HMW 5).
+// The six most used services, shown on the redesigned home page (HMW 3).
 export const TOP_TASKS = [
   ['Reservasi Ruangan', 'door', '#0284c7', 'Pesan ruang diskusi atau carrel'],
   ['Unggah Karya Ilmiah', 'upload', '#0284c7', 'Skripsi, TA, Capstone, laporan KP'],

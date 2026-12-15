@@ -1,6 +1,6 @@
 # Open Library: redesign berbasis HMW (situs statis)
 
-Prototipe redesign Open Library untuk mata kuliah UX, menjawab 6 How Might We dari wawancara 44 responden.
+Prototipe redesign Open Library untuk mata kuliah UX, menjawab 3 How Might We dari dokumen kelompok ("Kelompok 1_ Open Library.docx", Tahap 9) berdasarkan 44 responden.
 Pembandingnya ("sebelum") adalah situs resmi https://openlibrary.telkomuniversity.ac.id/: pita di atas setiap halaman membuka halaman yang sama di situs resmi.
 
 Semua konten (nama, alamat, judul, jurnal, logo) adalah **data dummy**.
@@ -14,21 +14,28 @@ npm test           # tes skenario pencarian dari wawancara
 ```
 > Jangan membuka `dist/index.html` dengan klik dua kali. Situs harus dijalankan lewat server (`npm run preview`).
 
-## HMW → fitur
-| HMW | Masalah (responden) | Fitur di versi baru | Tempat mencoba |
+## HMW → solusi
+| HMW | Masalah (responden) | Solusi di dokumen → wujud di prototipe | Tempat mencoba |
 |---|---|---|---|
-| 1 Mesin pencari cerdas | Exact match, typo "phyton" 0 hasil, sinonim/EN tidak dikenali (80%) | Stemming ringan ID/EN, sinonim ID↔EN (`network security` → "Keamanan Jaringan"), koreksi typo + "Cari persis", autocomplete, saran saat hasil 0 | Katalog: `phyton`, `network security`, `pembelajaran mesin`, `cyber` |
-| 2 Halaman hasil | Tidak ada urutan relevansi, harus buka satu per satu | Urutan **Paling relevan** (BM25), kata yang cocok di-highlight, cuplikan abstrak, "Lihat ringkasan" di tempat, label akses jelas | Katalog |
-| 3 Detail di HP | Teks kecil, harus zoom/geser (77%) | Halaman detail satu kolom, teks ≥16px, tombol aksi sticky di bawah, status akses dengan alasan dan langkah berikutnya | `home/detail.html?id=…` di lebar 390px |
-| 4 PDF viewer mobile | PDF terpotong, pindah ke laptop | Pembaca teks reflow: daftar isi per bab, A−/A+, tema terang/sepia/gelap, progres baca; mode "PDF asli" untuk pembanding | Tombol **Baca** di halaman detail |
-| 5 Beranda sederhana | Beranda padat, kolom cari tidak menonjol (75%) | Search jadi hero di atas lipatan + contoh kueri; 24 menu → 6 layanan teratas; e-resources & statistik dilipat | Beranda |
-| 6 Menu & filter sederhana | Filter teknis, menu membingungkan | 3 grup filter berbahasa awam dengan jumlah hasil, chip filter aktif + reset, bottom sheet di HP; menu 7 → 5 label satu bahasa | Katalog (tombol Filter di HP), header |
+| 1 Akurasi dan relevansi pencarian | Exact match, typo "phyton" 0 hasil, sinonim/EN tidak dikenali, tidak ada urutan relevansi (35/44, 80%) | **Search Suggestion**: autocomplete dan contoh kueri. **Typo Correction**: "Mungkin maksud Anda python" plus "Cari persis"; stemming dan sinonim ID↔EN (`network security` → "Keamanan Jaringan"). **Sort by Relevance**: "Paling relevan" (BM25) dan tahun terbit terbaru/terlama. **Informasi hasil**: judul, penulis, tahun, jenis, cuplikan abstrak ber-highlight, "Lihat ringkasan" di tempat | Katalog: `phyton`, `network security`, `pembelajaran mesin`, `cyber` |
+| 2 Pengalaman mobile dan responsivitas | Teks/tombol kecil, kartu terpotong, PDF sulit dibaca, pindah ke laptop (34/44, 77%) | **Responsive Layout** dan **Mobile-Friendly Search Result**: satu kolom, tanpa geser samping di 360px. **Optimasi Teks dan Tombol**: teks ≥16px, target sentuh 44px, tombol aksi sticky. **Mobile-Friendly PDF Viewer**: mode teks reflow (daftar isi per bab, A−/A+, tema, progres) dan mode "PDF asli" yang pas lebar layar, dengan zoom A−/A+ dan navigasi ‹ Hal. x / y › | `home/detail.html?id=…` di lebar 390px, tombol **Baca** |
+| 3 Tampilan dan navigasi | Beranda padat, kolom cari tidak menonjol, filter sulit dipahami (33/44, 75%) | **Simplified Homepage**: 24 menu → 6 layanan teratas, e-resources dan statistik dilipat. **Prominent Search Bar**: pencarian jadi hero di atas lipatan. **Simplified Navigation Menu**: 7 → 5 label satu bahasa. **User-Friendly Filter**: grup Jenis koleksi / Tahun terbit / Akses berbahasa awam dengan jumlah hasil, chip aktif + reset, bottom sheet di HP. **Consistent Interface**: satu bahasa, ikon, warna, dan ukuran di semua halaman | Beranda, header, Katalog (tombol Filter di HP) |
+
+## Skenario uji (Tahap 8)
+Catat Berhasil (Ya/Tidak), waktu (detik), kesalahan, dan skor 1–5 untuk setiap tugas.
+| Peserta | Persona | Tugas | Mulai dari | Selesai bila |
+|---|---|---|---|---|
+| P1 | Rina | Mencari jurnal tentang keamanan jaringan | Beranda | Membuka detail jurnal yang relevan |
+| P2 | Rina | Menyaring ke skripsi 5 tahun terakhir | Katalog `?q=machine learning` | Filter aktif dan hasil menyempit |
+| P3 | Dimas | Menemukan kolom pencarian | Beranda | Mengetik kueri pertama |
+| P4 | Dimas | Mencari dengan typo `phyton` | Beranda | Memakai saran "python" dan membuka hasil |
+| P5 | Dimas | Membuka dan membaca referensi lewat HP | Katalog di lebar 390px | Membaca Bab I di pembaca, atau pindah halaman di mode PDF asli |
 
 Temuan sekunder yang ikut dijawab: status akses ambigu ("Tidak Tersedia" vs "Perlu Login") → label + penjelasan; skripsi terpisah per bab → daftar isi dalam satu pembaca.
 
 Interaksi pendukung di semua halaman versi baru:
 - Menu "Tentang" dibuka dengan klik/tap (bekerja di HP, bukan hanya hover).
-- Tombol **Aksesibilitas** membuka panel ukuran teks (100/115/130%), kontras tinggi, garis bawah tautan, dan kurangi animasi. Pengaturan disimpan di `localStorage` (`ol-a11y`), sejalan dengan HMW 3.
+- Tombol **Aksesibilitas** membuka panel ukuran teks (100/115/130%), kontras tinggi, garis bawah tautan, dan kurangi animasi. Pengaturan disimpan di `localStorage` (`ol-a11y`), sejalan dengan HMW 2.
 - Tombol **Bantuan** membuka pintasan ke Tanya Pustakawan, Panduan, dan tips mencari.
 - Tautan yang tujuannya di luar cakupan prototipe (infografis panduan, berita, profil, media sosial) membuka `home/info.html?t=…`, bukan kembali ke beranda.
 

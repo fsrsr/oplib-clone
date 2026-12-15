@@ -1,4 +1,4 @@
-// Redesigned home page (HMW 5): one clear job above the fold (search),
+// Redesigned home page (HMW 3): one clear job above the fold (search),
 // then the few tasks people actually come for. Secondary content is
 // moved down and collapsed instead of competing for attention.
 import { icon } from '../icons.mjs';

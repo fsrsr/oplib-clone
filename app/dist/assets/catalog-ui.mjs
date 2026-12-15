@@ -88,7 +88,7 @@ function autocomplete(form) {
 }
 document.querySelectorAll('form.sbox').forEach(autocomplete);
 
-// ------------------------------------------------------------------ results page (HMW 1, 2, 6)
+// ------------------------------------------------------------------ results page (HMW 1, 3)
 function readState() {
   const p = new URLSearchParams(location.search);
   const filters = {};
@@ -232,7 +232,7 @@ function initResults() {
 }
 initResults();
 
-// ------------------------------------------------------------------ detail page (HMW 3)
+// ------------------------------------------------------------------ detail page (HMW 2)
 let currentDetail = null;
 const canRead = (it) => it.access === 'download' || (it.access === 'sso' && loggedIn());
 
@@ -317,7 +317,7 @@ document.addEventListener('click', async (e) => {
   else openReader(it, Number(b.dataset.read));
 });
 
-// ------------------------------------------------------------------ mobile reader (HMW 4)
+// ------------------------------------------------------------------ mobile reader (HMW 2)
 const pref = {
   get size() { return Number(localStorage.getItem('ol-rsize')) || 18; },
   set size(v) { localStorage.setItem('ol-rsize', v); },
@@ -348,19 +348,37 @@ function openReader(it, start) {
       ${chapters.map((c, i) => `<section id="rch-${i}"><h2>${esc(c.t)}</h2>${c.p.map((p) => `<p>${esc(p)}</p>`).join('')}</section>`).join('')}
       ${lockMsg}
     </article>
-    <div class="r-pdf" hidden>${Array.from({ length: Math.min(4, limit + 1) }, (_, i) => `<div class="r-page"><b>${esc(it.title)}</b><span>Halaman ${i + 1}</span>${'<i></i>'.repeat(14)}</div>`).join('')}<p class="r-pdfnote">Tampilan asli memakai tata letak A4 dan perlu diperbesar di HP. Mode teks di atas menyesuaikan lebar layar.</p></div>
-  </div>`;
+    <div class="r-pdf" hidden>${Array.from({ length: Math.min(4, limit + 1) }, (_, i) => `<div class="r-page"><b>${esc(it.title)}</b><span>Halaman ${i + 1}</span>${'<i></i>'.repeat(14)}</div>`).join('')}<p class="r-pdfnote">Halaman menyesuaikan lebar layar. Pakai A−/A+ untuk zoom (geser ke samping saat diperbesar) dan ‹ › untuk pindah halaman.</p></div>
+  </div>
+  <div class="r-pnav" hidden><button class="r-btn" data-pg="-1" aria-label="Halaman sebelumnya">‹</button><span aria-live="polite">Hal. <b>1</b> / ${Math.min(4, limit + 1)}</span><button class="r-btn" data-pg="1" aria-label="Halaman berikutnya">›</button></div>`;
   el.hidden = false;
   el.dataset.theme = pref.theme;
   el.style.setProperty('--rsize', pref.size + 'px');
+  el.style.setProperty('--pzoom', 1);
   document.body.classList.add('lock');
   const scroller = el.querySelector('.r-scroll');
   const bar = el.querySelector('.r-progress i');
-  const prog = () => { const m = scroller.scrollHeight - scroller.clientHeight; bar.style.width = (m > 0 ? (scroller.scrollTop / m) * 100 : 100) + '%'; };
+  const prog = () => {
+    const m = scroller.scrollHeight - scroller.clientHeight; bar.style.width = (m > 0 ? (scroller.scrollTop / m) * 100 : 100) + '%';
+    if (!el.querySelector('.r-pdf').hidden) el.querySelector('.r-pnav b').textContent = currentPage(el) + 1;
+  };
   scroller.addEventListener('scroll', prog, { passive: true });
   const target = el.querySelector(`#rch-${Math.min(start, limit - 1)}`);
   requestAnimationFrame(() => { if (target && start > 0) scroller.scrollTop = target.offsetTop - 8; prog(); });
   el.querySelector('[data-close]').focus();
+}
+
+// Index of the PDF page whose top is nearest above the middle of the viewport.
+function currentPage(el) {
+  const mid = el.querySelector('.r-scroll').getBoundingClientRect().top + 60;
+  const pages = [...el.querySelectorAll('.r-page')];
+  return Math.max(0, pages.filter((p) => p.getBoundingClientRect().top <= mid).length - 1);
+}
+
+function setPdfMode(el, on) {
+  el.querySelector('.r-pdf').hidden = !on; el.querySelector('.r-text').hidden = on;
+  el.querySelector('.r-pnav').hidden = !on;
+  const b = el.querySelector('[data-mode]'); b.setAttribute('aria-pressed', String(on)); b.textContent = on ? 'Mode teks' : 'PDF asli';
 }
 
 document.addEventListener('click', (e) => {
@@ -370,7 +388,16 @@ document.addEventListener('click', (e) => {
   if (!t || !el.contains(t)) return;
   const toc = el.querySelector('.r-toc');
   if (t.hasAttribute('data-close')) { el.hidden = true; document.body.classList.remove('lock'); }
-  else if (t.hasAttribute('data-font')) {
+  else if (t.hasAttribute('data-font') && !el.querySelector('.r-pdf').hidden) {
+    const z = Math.min(2.5, Math.max(1, Number(el.style.getPropertyValue('--pzoom')) + 0.25 * Number(t.dataset.font)));
+    el.style.setProperty('--pzoom', z);
+  } else if (t.hasAttribute('data-pg')) {
+    const pages = el.querySelectorAll('.r-page');
+    const i = Math.min(pages.length - 1, Math.max(0, currentPage(el) + Number(t.dataset.pg)));
+    const sc = el.querySelector('.r-scroll');
+    sc.scrollTop += pages[i].getBoundingClientRect().top - sc.getBoundingClientRect().top - 16;
+    el.querySelector('.r-pnav b').textContent = i + 1;
+  } else if (t.hasAttribute('data-font')) {
     pref.size = Math.min(26, Math.max(14, pref.size + 2 * Number(t.dataset.font)));
     el.style.setProperty('--rsize', pref.size + 'px');
   } else if (t.hasAttribute('data-theme')) {
@@ -380,9 +407,7 @@ document.addEventListener('click', (e) => {
   } else if (t.hasAttribute('data-toc')) {
     toc.hidden = !toc.hidden; t.setAttribute('aria-expanded', String(!toc.hidden));
   } else if (t.hasAttribute('data-mode')) {
-    const pdf = el.querySelector('.r-pdf'); const txt = el.querySelector('.r-text');
-    pdf.hidden = !pdf.hidden; txt.hidden = !pdf.hidden;
-    t.setAttribute('aria-pressed', String(!pdf.hidden)); t.textContent = pdf.hidden ? 'PDF asli' : 'Mode teks';
+    setPdfMode(el, el.querySelector('.r-pdf').hidden);
   } else if (t.hasAttribute('data-login-r')) {
     setLoggedIn(true); renderDetail(currentDetail); openReader(currentDetail, 1);
   } else if (t.closest('.r-toc')) {
@@ -390,7 +415,7 @@ document.addEventListener('click', (e) => {
     if (t.classList.contains('locked')) return;
     const sec = el.querySelector(t.getAttribute('href'));
     const sc = el.querySelector('.r-scroll');
-    el.querySelector('.r-pdf').hidden = true; el.querySelector('.r-text').hidden = false;
+    setPdfMode(el, false);
     sc.scrollTop = sec.offsetTop - 8; toc.hidden = true;
   }
 });

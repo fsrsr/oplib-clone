@@ -1,4 +1,4 @@
-// Client-side search engine for the redesigned catalog (HMW 1 & 2).
+// Client-side search engine for the redesigned catalog (HMW 1).
 // Pure functions, no DOM: runs in the browser and in `node --test`.
 //
 //  - normalisation + light Indonesian/English stemming   ("pengamanan" ~ "keamanan")
