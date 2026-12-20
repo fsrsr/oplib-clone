@@ -7,7 +7,7 @@ export const TODAY = 'Friday, 20 November 2026';
 // Placeholder page for links whose real target is outside this prototype.
 export const infoHref = (t) => `/home/info.html?t=${encodeURIComponent(t)}`;
 
-// Menu labels simplified and kept in one language (HMW 3; "bahasa tidak konsisten", Faishal R8).
+// Menu labels simplified and kept in one language (Masalah 3; "bahasa tidak konsisten", Faishal R8).
 export const NAV = [
   { label: 'Beranda', href: '/', key: 'home' },
   { label: 'Katalog', href: '/home/catalog.html', key: 'catalog' },
@@ -23,15 +23,25 @@ export const NAV = [
   },
 ];
 
-// The six most used services, shown on the redesigned home page (HMW 3).
+// The six most used services, shown on the redesigned home page (Masalah 3).
+// Same targets as the Quick Access menu on the official site: open the service itself.
+const OFF = 'https://openlibrary.telkomuniversity.ac.id';
 export const TOP_TASKS = [
-  ['Reservasi Ruangan', 'door', '#0284c7', 'Pesan ruang diskusi atau carrel'],
-  ['Unggah Karya Ilmiah', 'upload', '#0284c7', 'Skripsi, TA, Capstone, laporan KP'],
-  ['Status Bebas Pustaka', 'filecheck', '#0d9488', 'Cek syarat SBKP untuk wisuda'],
-  ['Bayar Denda', 'money', '#dc2626', 'Lihat dan lunasi denda pinjaman'],
-  ['Tanya Pustakawan', 'headset', '#0d9488', 'Chat langsung saat jam layanan'],
-  ['Akses dari Luar Kampus', 'globe', '#475569', 'Buka e-journal langganan dari rumah'],
+  ['Reservasi Ruangan', 'door', '#0284c7', 'Pesan ruang diskusi atau carrel', OFF + '/room'],
+  ['Unggah Karya Ilmiah', 'upload', '#0284c7', 'Skripsi, TA, Capstone, laporan KP', OFF + '/open'],
+  ['Status Bebas Pustaka', 'filecheck', '#0d9488', 'Cek syarat SBKP untuk wisuda', OFF + '/bebaspustaka'],
+  ['Bayar Denda', 'money', '#dc2626', 'Lihat dan lunasi denda pinjaman', OFF + '/payment'],
+  ['Laporan Magang & KP', 'briefcase', '#06b6d4', 'Unggah laporan magang atau KP', OFF + '/ereport'],
+  ['Akses dari Luar Kampus', 'globe', '#475569', 'Buka e-journal langganan dari rumah', 'https://app.myloft.xyz/'],
 ];
+
+// Official pages linked from the home sections, as on the official site.
+export const OFFICIAL = {
+  analytics: OFF + '/home/analytics.html',
+  subjectGuide: OFF + '/home/subjectguide.html',
+  subscribed: OFF + '/uploads/Subscribed_Title_List.xlsx',
+  news: OFF + '/home/information.html',
+};
 
 export const QUICK = [
   ['Reservasi Ruangan', 'door', '#0284c7'],
@@ -48,7 +58,7 @@ export const QUICK = [
   ['Repository Kampus', 'archive', '#0284c7'],
   ['University Press', 'bookfill', '#ef4444'],
   ['Akses Data Finansial', 'chart', '#0284c7'],
-  ['User Education', 'cap', '#0d9488'],
+  ['Pendidikan Pemustaka', 'cap', '#0d9488'],
   ['Kelas Literasi', 'easel', '#475569'],
   ['Openlibrary Mobile App Android', 'play', '#0284c7'],
   ['Openlibrary Mobile App iOS', 'apple', '#334155'],
@@ -56,7 +66,7 @@ export const QUICK = [
   ['Wordcloud', 'cloud', '#06b6d4'],
   ['Usulan Pengajuan Bahan Pustaka', 'noteplus', '#dc2626'],
   ['Suggestion Box', 'chat', '#f59e0b'],
-  ['Ask a Librarian', 'headset', '#0d9488'],
+  ['Tanya Pustakawan', 'headset', '#0d9488'],
   ['Tanya Jawab (FAQ)', 'help', '#334155'],
 ];
 
@@ -71,15 +81,15 @@ const T = [
 export const LATEST = T.map((t) => ({ title: t, date: '19/11' }));
 
 export const LOCATIONS = [
-  { region: 'UTARA', name: 'Kampus Utara - Gedung Pustaka Lantai 5', short: 'Kampus Utara - Gedung Pustaka Lantai 5', addr: ['Jl. Contoh Raya No. 1 - Ters. Kota', 'Kota Contoh 40257 Indonesia'], wa: '0800-1000-110', emails: ['library@example.ac.id', 'bebaspustaka@example.ac.id'], hours: [['Monday - Friday', '08:00 - 19:30'], ['Saturday', '08:00 - 13:00']], open: '08:00 - 19:30', tg: true },
-  { region: 'UTARA', name: 'Kampus Utara - Gedung Fakultas Kesehatan Lantai 3', addr: ['Jl. Contoh Raya No. 1 - Ters. Kota', 'Kota Contoh 40257 Indonesia'], wa: '0800-1000-110', emails: ['library@example.ac.id', 'bebaspustaka@example.ac.id'], hours: [['Monday - Friday', '08:00 - 16:30']], open: '08:00 - 16:30', tg: true },
-  { region: 'UTARA', name: 'Kampus Utara - Gedung Teknik Lantai 1', addr: ['Jl. Contoh Raya No. 1 - Ters. Kota', 'Kota Contoh 40257 Indonesia'], wa: '0800-1000-110', emails: ['library@example.ac.id', 'bebaspustaka@example.ac.id'], hours: [['Monday - Friday', '08:00 - 16:30']], open: '08:00 - 16:30', tg: true },
-  { region: 'UTARA', name: 'Kampus Utara - Kampus Bukit Hijau', addr: ['Jl. Bukit Hijau No. 1', 'Kota Contoh Indonesia'], wa: '0800-1000-110', emails: ['library@example.ac.id', 'bebaspustaka@example.ac.id'], hours: [['Monday - Friday', '08:00 - 16:30']], open: '08:00 - 16:30', tg: true },
-  { region: 'BARAT', name: 'Kampus Barat -<br class="dbr">Gedung Stasiun Riset', addr: ['Jl. Contoh Barat KM. 13, Kelurahan Contoh Timur, Kecamatan Contoh, RT.6/RW.4, Kelurahan Sampel Kali, RT.1/RW.4, Kelurahan Sampel Kali, Kota, Kecamatan Contoh, Kota Contoh Barat, Daerah Contoh Ibukota 11730'], wa: '0800-2000-0294', fax: '(021)-000-1697', emails: ['librarybarat@example.ac.id'], hours: [['Monday - Friday', '08:00 - 16:30']], open: '08:00 - 16:30' },
-  { region: 'BARAT', name: 'Kampus Barat - Kampus Melati', addr: ['Jalan Melati Raya Nomor 2A, RT 010, RW 006, Kelurahan Contoh, Kecamatan Sampel, Kota Contoh Selatan, Provinsi Contoh'], wa: '0800-2000-0294', fax: '(021)-000-1697', emails: ['librarybarat@example.ac.id'], hours: [['Monday - Friday', '08:00 - 16:30']], open: '08:00 - 16:30' },
-  { region: 'BARAT', name: 'Kampus Barat - Kampus Kenanga', addr: ['Jalan Kenanga Barat No.50, RT.1/RW.1, Ps. Sampel, Kecamatan Contoh, Kota Contoh Selatan, Provinsi Contoh 12970'], wa: '0800-2000-0294', fax: '(021)-000-1697', emails: ['librarybarat@example.ac.id'], hours: [['Monday - Friday', '08:00 - 16:30']], open: '08:00 - 16:30' },
-  { region: 'TENGAH', name: 'Kampus Tengah - Gedung Rektorat Lantai 1', addr: ['Jl. Pahlawan No. 128 Kota Tengah'], wa: '0800-3000-1393', emails: ['library-tengah@example.ac.id'], hours: [['Monday - Friday', '08:00 - 16:30']], open: '08:00 - 16:30' },
-  { region: 'TIMUR', name: 'Kampus Timur', addr: ['Jl. Contoh No.156, Kelurahan Sampel, Kec. Contoh, Kota Timur, Provinsi Contoh 60231'], wa: '0800-4000-2311', emails: ['librarytimur@example.ac.id'], hours: [['Monday - Friday', '08:00 - 16:30']], open: '08:00 - 16:30' },
+  { region: 'UTARA', name: 'Kampus Utara - Gedung Pustaka Lantai 5', short: 'Kampus Utara - Gedung Pustaka Lantai 5', addr: ['Jl. Contoh Raya No. 1 - Ters. Kota', 'Kota Contoh 40257 Indonesia'], wa: '0800-1000-110', emails: ['library@example.ac.id', 'bebaspustaka@example.ac.id'], hours: [['Senin - Jumat', '08:00 - 19:30'], ['Sabtu', '08:00 - 13:00']], open: '08:00 - 19:30', tg: true },
+  { region: 'UTARA', name: 'Kampus Utara - Gedung Fakultas Kesehatan Lantai 3', addr: ['Jl. Contoh Raya No. 1 - Ters. Kota', 'Kota Contoh 40257 Indonesia'], wa: '0800-1000-110', emails: ['library@example.ac.id', 'bebaspustaka@example.ac.id'], hours: [['Senin - Jumat', '08:00 - 16:30']], open: '08:00 - 16:30', tg: true },
+  { region: 'UTARA', name: 'Kampus Utara - Gedung Teknik Lantai 1', addr: ['Jl. Contoh Raya No. 1 - Ters. Kota', 'Kota Contoh 40257 Indonesia'], wa: '0800-1000-110', emails: ['library@example.ac.id', 'bebaspustaka@example.ac.id'], hours: [['Senin - Jumat', '08:00 - 16:30']], open: '08:00 - 16:30', tg: true },
+  { region: 'UTARA', name: 'Kampus Utara - Kampus Bukit Hijau', addr: ['Jl. Bukit Hijau No. 1', 'Kota Contoh Indonesia'], wa: '0800-1000-110', emails: ['library@example.ac.id', 'bebaspustaka@example.ac.id'], hours: [['Senin - Jumat', '08:00 - 16:30']], open: '08:00 - 16:30', tg: true },
+  { region: 'BARAT', name: 'Kampus Barat -<br class="dbr">Gedung Stasiun Riset', addr: ['Jl. Contoh Barat KM. 13, Kelurahan Contoh Timur, Kecamatan Contoh, RT.6/RW.4, Kelurahan Sampel Kali, RT.1/RW.4, Kelurahan Sampel Kali, Kota, Kecamatan Contoh, Kota Contoh Barat, Daerah Contoh Ibukota 11730'], wa: '0800-2000-0294', fax: '(021)-000-1697', emails: ['librarybarat@example.ac.id'], hours: [['Senin - Jumat', '08:00 - 16:30']], open: '08:00 - 16:30' },
+  { region: 'BARAT', name: 'Kampus Barat - Kampus Melati', addr: ['Jalan Melati Raya Nomor 2A, RT 010, RW 006, Kelurahan Contoh, Kecamatan Sampel, Kota Contoh Selatan, Provinsi Contoh'], wa: '0800-2000-0294', fax: '(021)-000-1697', emails: ['librarybarat@example.ac.id'], hours: [['Senin - Jumat', '08:00 - 16:30']], open: '08:00 - 16:30' },
+  { region: 'BARAT', name: 'Kampus Barat - Kampus Kenanga', addr: ['Jalan Kenanga Barat No.50, RT.1/RW.1, Ps. Sampel, Kecamatan Contoh, Kota Contoh Selatan, Provinsi Contoh 12970'], wa: '0800-2000-0294', fax: '(021)-000-1697', emails: ['librarybarat@example.ac.id'], hours: [['Senin - Jumat', '08:00 - 16:30']], open: '08:00 - 16:30' },
+  { region: 'TENGAH', name: 'Kampus Tengah - Gedung Rektorat Lantai 1', addr: ['Jl. Pahlawan No. 128 Kota Tengah'], wa: '0800-3000-1393', emails: ['library-tengah@example.ac.id'], hours: [['Senin - Jumat', '08:00 - 16:30']], open: '08:00 - 16:30' },
+  { region: 'TIMUR', name: 'Kampus Timur', addr: ['Jl. Contoh No.156, Kelurahan Sampel, Kec. Contoh, Kota Timur, Provinsi Contoh 60231'], wa: '0800-4000-2311', emails: ['librarytimur@example.ac.id'], hours: [['Senin - Jumat', '08:00 - 16:30']], open: '08:00 - 16:30' },
 ];
 
 export const NEWS = [
@@ -164,25 +174,25 @@ export const REVIEWS = [
 export const SUBJECTS = [['#N/A', 3797], ['TUGAS AKHIR', 3130], ['WEB PROGRAMMING', 1936], ['NOVELS', 1658], ['Machine Learning', 1614], ['ACCOUNTING', 1483], ['ARTIFICIAL INTELLIGENCE', 1472], ['Transmisi Telekomunikasi', 1285], ['Rekayasa Perangkat Lunak', 1238], ['SCIENCE FICTION', 1228]];
 
 export const SERVICES = [
-  { icon: 'laptop', title: 'Akademik & Riset Digital', badge: 'AKADEMIK', hl: ['Aplikasi NOVA AI (Openlibrary Resume & Comparison AI)', 'AI', 'robot'], cols: 2, links: ['Unggah & Approval Karya Ilmiah', 'Unggah Laporan KP', 'Unggah Laporan Capstone', 'Cek Similarity (Plagiasi)', 'Akses Koleksi Digital', 'Open Educational Resources', 'Open Courseware', 'Uni Press & ISBN'] },
-  { icon: 'notebook', title: 'Administrasi & Sirkulasi', badge: 'SIRKULASI', cols: 1, links: ['Layanan Sirkulasi', 'Pembayaran Denda Online', 'Surat Bebas Pustaka (SBKP)', 'Book Delivery Service', 'Daftar Non-Sivitas Akademika'] },
-  { icon: 'headset', title: 'Bantuan & Edukasi', badge: 'EDUKASI', hl: ['AI Assistant (Chatbot 24/7)', 'BOT', 'robot'], cols: 2, links: ['Ask a Librarian', 'Layanan Referensi', 'Document Delivery (DDS)', 'Document Selection Info', 'Layanan Kelas Literasi', 'User Education (Maba)', 'Layanan Library Tour', 'Lokasi & Jam Operasional', ['Layanan Lost & Found', 'full']] },
+  { icon: 'laptop', title: 'Akademik & Riset Digital', badge: 'AKADEMIK', hl: ['Aplikasi NOVA AI (Openlibrary Resume & Comparison AI)', 'AI', 'robot'], cols: 2, links: ['Unggah & Approval Karya Ilmiah', 'Unggah Laporan KP', 'Unggah Laporan Capstone', 'Cek Similarity (Plagiasi)', 'Akses Koleksi Digital', 'Sumber Belajar Terbuka (OER)', 'Materi Kuliah Terbuka', 'Penerbitan Kampus & ISBN'] },
+  { icon: 'notebook', title: 'Administrasi & Sirkulasi', badge: 'SIRKULASI', cols: 1, links: ['Layanan Sirkulasi', 'Pembayaran Denda Online', 'Surat Bebas Pustaka (SBKP)', 'Layanan Antar Buku', 'Daftar Non-Sivitas Akademika'] },
+  { icon: 'headset', title: 'Bantuan & Edukasi', badge: 'EDUKASI', hl: ['Asisten AI (Chatbot 24 jam)', 'BOT', 'robot'], cols: 2, links: ['Tanya Pustakawan', 'Layanan Referensi', 'Pengiriman Dokumen (DDS)', 'Info Seleksi Dokumen', 'Layanan Kelas Literasi', 'Pendidikan Pemustaka (Maba)', 'Tur Perpustakaan', 'Lokasi & Jam Operasional', ['Barang Hilang & Temuan', 'full']] },
   { icon: 'star', title: 'Layanan Eksklusif Dosen', badge: 'DOSEN', cols: 1, links: ['Aplikasi Point Dosen'] },
 ];
 
 export const FACILITIES = [
   { icon: 'hotel', title: 'Ruang Belajar & Diskusi', badge: 'RUANGAN', cols: 1, links: ['Ruang Diskusi', 'Area Baca Utama', 'Mini Teater', 'Ruang Belajar Mandiri'] },
-  { icon: 'pc', title: 'Area Digital & Tematik', badge: 'DIGITAL', cols: 1, links: ['PC Pengunjung', 'Kindle & E-Reader', 'Wi-Fi Kampus', 'Self Service Printing'] },
-  { icon: 'accessfill', title: 'Fasilitas Penunjang', badge: 'INKLUSI', cols: 1, links: ['Assistive Technology', 'Akses Kursi Roda'] },
+  { icon: 'pc', title: 'Area Digital & Tematik', badge: 'DIGITAL', cols: 1, links: ['PC Pengunjung', 'Kindle & Pembaca E-book', 'Wi-Fi Kampus', 'Cetak Mandiri'] },
+  { icon: 'accessfill', title: 'Fasilitas Penunjang', badge: 'INKLUSI', cols: 1, links: ['Teknologi Asistif', 'Akses Kursi Roda'] },
 ];
 
 export const GUIDES = [
-  { icon: 'bookfill', title: 'Layanan Buku', badge: 'SIRKULASI', cols: 2, links: ['Peminjaman', 'Pengembalian', 'Perpanjangan', 'Pembayaran Denda', 'Book Delivery Services'] },
-  { icon: 'lockopen', title: 'Akses E-Resources', badge: 'E-LIBRARY', cols: 2, links: ['Akses Karya Ilmiah', 'Akses E-book', 'Akses Data Finansial', 'Akses Remote', 'Indexa', 'Indexa AI', 'QuestDocs', 'Document Delivery (DDS)'] },
+  { icon: 'bookfill', title: 'Layanan Buku', badge: 'SIRKULASI', cols: 2, links: ['Peminjaman', 'Pengembalian', 'Perpanjangan', 'Pembayaran Denda', 'Layanan Antar Buku'] },
+  { icon: 'lockopen', title: 'Akses E-Resources', badge: 'E-LIBRARY', cols: 2, links: ['Akses Karya Ilmiah', 'Akses E-book', 'Akses Data Finansial', 'Akses dari Luar Kampus', 'Indexa', 'Indexa AI', 'QuestDocs', 'Document Delivery (DDS)'] },
   { icon: 'gradcap', title: 'SBKP & Karya Ilmiah', badge: 'TUGAS AKHIR', cols: 1, links: ['Prosedur SBKP', 'Ketentuan File Karya Ilmiah', 'Unggah Karya Ilmiah', 'Approval Karya Ilmiah (Dosen)'] },
   { icon: 'sparkle', title: 'Riset & AI', badge: 'INOVASI', cols: 1, hl: ['NOVA AI (Openlibrary Resume & Comparison AI)', 'NEW', 'cpu'], links: [] },
   { icon: 'hotel', title: 'Ruangan', badge: 'FASILITAS', cols: 1, links: ['Reservasi Online'] },
-  { icon: 'accessfill', title: 'Aksesibilitas & Inklusi', badge: 'INKLUSI', cols: 1, links: ['Assistive Technology'] },
+  { icon: 'accessfill', title: 'Aksesibilitas & Inklusi', badge: 'INKLUSI', cols: 1, links: ['Teknologi Asistif'] },
   { icon: 'boxes', title: 'Magang, KP & Capstone', badge: 'AKADEMIK', cols: 1, links: ['Unggah Laporan Magang & KP', 'Approval Laporan (Dosen)', 'Laporan Capstone'] },
   { icon: 'person', title: 'Karya Dosen', badge: 'PUBLIKASI', cols: 1, links: ['Unggah Buku Dosen', 'Point Dosen'] },
   { icon: 'search', title: 'Cek Plagiasi', badge: 'VERIFIKASI', cols: 1, links: ['simcheck', 'iCheck'] },
@@ -215,7 +225,7 @@ export const GALLERY = [
   { k: 'cap', t: 'Kegiatan 1 Dekade University Literacy Event', mt: 10 },
   { k: 'img', v: 'g', mt: 20 },
   { k: 'empty', mt: 20 },
-  { k: 'cap', t: 'Kegiatan Kelas Literasi dan User Education Tahun 2023', mt: 10 },
+  { k: 'cap', t: 'Kegiatan Kelas Literasi dan Pendidikan Pemustaka Tahun 2023', mt: 10 },
   { k: 'img', v: 'h', mt: 19 },
   { k: 'empty', mt: 20 },
   { k: 'cap', t: 'Prestasi dan Penghargaan Pustakawan dan Perpustakaan Tahun 2023', mt: 10 },

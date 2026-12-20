@@ -7,21 +7,29 @@
 <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body class="pg-home v2">
-<div class="ab-ribbon"><span><b>Prototipe redesign</b> · berdasarkan HMW</span><a href="https://openlibrary.telkomuniversity.ac.id/" target="_blank" rel="noopener">Bandingkan dengan situs resmi &#8599;</a></div>
-<header class="topbar wrap">
-  <a class="brand" href="/" aria-label="Open Library home"><span class="logo "><svg class="logo-owl" viewBox="0 0 40 40" aria-hidden="true">
+<header class="site-head"><div class="topbar wrap">
+  <a class="brand" href="/" aria-label="Beranda Open Library"><span class="logo "><svg class="logo-owl" viewBox="0 0 40 40" aria-hidden="true">
 <circle cx="20" cy="21" r="17" fill="#f59e0b"/><circle cx="20" cy="24" r="13" fill="#16a34a"/>
 <circle cx="13.5" cy="16" r="6" fill="#fff" stroke="#b91c1c" stroke-width="2"/><circle cx="26.5" cy="16" r="6" fill="#fff" stroke="#b91c1c" stroke-width="2"/>
 <circle cx="13.5" cy="16" r="2.5" fill="#111"/><circle cx="26.5" cy="16" r="2.5" fill="#111"/>
 <path d="M9 26h22v10H9z" fill="#dc2626"/><path d="M20 26v10" stroke="#fff" stroke-width="1.5"/><path d="M5 6l6 4M35 6l-6 4" stroke="#0ea5e9" stroke-width="3" stroke-linecap="round"/></svg>
 <span class="logo-text"><span>University</span><span>Open Library</span></span></span></a>
-  <nav class="mainnav"><ul class="nav"><li class="nav-item"><a class="nav-link" href="/">Beranda</a></li><li class="nav-item"><a class="nav-link" href="/home/catalog.html">Katalog</a></li><li class="nav-item"><a class="nav-link" href="/home/servicesandfacilities.html">Layanan</a></li><li class="nav-item"><a class="nav-link" href="/home/infografis.html">Panduan</a></li><li class="nav-item has-dd"><button class="nav-link" type="button" aria-expanded="false" aria-haspopup="true">Tentang<svg class="ic caret" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 9h12l-6 7z"/></svg></button><ul class="dd"><li><a href="/home/gallery.html">Galeri</a></li><li><a href="/home/info.html?t=Berita%20%26%20Informasi">Berita & Informasi</a></li><li><a href="/home/info.html?t=Profil%20Perpustakaan">Profil Perpustakaan</a></li><li><a href="/home/info.html?t=Inovasi%20%26%20Prestasi">Inovasi & Prestasi</a></li></ul></li></ul></nav>
+  <nav class="mainnav" aria-label="Menu utama"><ul class="nav"><li class="nav-item"><a class="nav-link" href="/">Beranda</a></li><li class="nav-item"><a class="nav-link" href="/home/catalog.html">Katalog</a></li><li class="nav-item"><a class="nav-link" href="/home/servicesandfacilities.html">Layanan</a></li><li class="nav-item"><a class="nav-link" href="/home/infografis.html">Panduan</a></li><li class="nav-item has-dd"><button class="nav-link" type="button" aria-expanded="false" aria-haspopup="true">Tentang<svg class="ic caret" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 9h12l-6 7z"/></svg></button><ul class="dd"><li><a href="/home/gallery.html">Galeri</a></li><li><a href="/home/info.html?t=Berita%20%26%20Informasi">Berita & Informasi</a></li><li><a href="/home/info.html?t=Profil%20Perpustakaan">Profil Perpustakaan</a></li><li><a href="/home/info.html?t=Inovasi%20%26%20Prestasi">Inovasi & Prestasi</a></li></ul></li></ul></nav>
   <div class="actions">
     <button class="pill-btn green sso-btn" type="button">Masuk (SSO)</button>
     <div class="lang"><a href="#" class="on" aria-current="true">ID</a><span>|</span><a href="#" data-lang="en">EN</a></div>
   </div>
-  <button class="burger" type="button" aria-label="Menu" aria-expanded="false"><svg class="ic " width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-</header>
+  <button class="burger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="drawer"><svg class="ic " width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</div></header>
+<div class="dr-backdrop" hidden></div>
+<nav class="drawer" id="drawer" aria-label="Menu" hidden>
+  <div class="dr-head"><b>Menu</b><button type="button" class="dr-close" aria-label="Tutup menu"><svg class="ic " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <ul class="dr-list"><li><a href="/">Beranda</a></li><li><a href="/home/catalog.html">Katalog</a></li><li><a href="/home/servicesandfacilities.html">Layanan</a></li><li><a href="/home/infografis.html">Panduan</a></li><li><span class="dr-group">Tentang</span><ul><li><a href="/home/gallery.html">Galeri</a></li><li><a href="/home/info.html?t=Berita%20%26%20Informasi">Berita & Informasi</a></li><li><a href="/home/info.html?t=Profil%20Perpustakaan">Profil Perpustakaan</a></li><li><a href="/home/info.html?t=Inovasi%20%26%20Prestasi">Inovasi & Prestasi</a></li></ul></li></ul>
+  <div class="dr-foot">
+    <button class="btn primary sso-btn" type="button">Masuk (SSO)</button>
+    <div class="lang dr-lang"><a href="#" class="on" aria-current="true">ID</a><span>|</span><a href="#" data-lang="en">EN</a></div>
+  </div>
+</nav>
 <main class="wrap sheet info2" id="info">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/"><svg class="ic " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 9-7 9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg>Beranda</a><svg class="ic chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><b>Informasi</b></nav>
   <h1 data-t>Informasi</h1>
@@ -38,135 +46,163 @@
   </div>
 </main>
 <footer class="site-footer">
-  <div class="foot-inner">
-    <h4 class="foot-title">LIBRARY LOCATIONS</h4>
-    <div class="locs"><div class="loc">
+  <div class="foot-inner wrap">
+    <h4 class="foot-title">Lokasi Perpustakaan</h4>
+    <p class="loc-hint">9 lokasi · geser ke samping untuk lokasi lain</p>
+    <ul class="locs2" aria-label="Lokasi perpustakaan"><li class="loc2">
   <h5>Kampus Utara - Gedung Pustaka Lantai 5</h5>
-  <div class="addr">Jl. Contoh Raya No. 1 - Ters. Kota<br>Kota Contoh 40257 Indonesia</div>
-  <ul class="contact">
-    <li><svg class="ic wa" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg><a href="/home/info.html?t=WhatsApp%20Layanan%20Perpustakaan">0800-1000-110</a></li>
-    
-    <li><svg class="ic red mail" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg><span><a href="mailto:library@example.ac.id">library@example.ac.id</a><br><a href="mailto:bebaspustaka@example.ac.id">bebaspustaka@example.ac.id</a></span></li>
-  </ul>
-  <div class="ophead">OPERATIONAL HOURS</div>
-  <table class="optable"><tr><th>Monday - Friday</th><td>08:00 - 19:30</td></tr><tr><th>Saturday</th><td>08:00 - 13:00</td></tr></table>
-  <div class="socials">
-    <a class="soc ig" href="/home/info.html?t=Instagram%20Perpustakaan"><svg class="ic " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>Instagram</a>
-    <a class="soc tg" href="/home/info.html?t=Telegram%20Perpustakaan"><svg class="ic " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor" stroke="none"/><path fill="#16202a" stroke="none" d="m6.5 11.8 10-3.9c.5-.2.9.1.8.8l-1.7 8c-.1.6-.5.7-1 .4l-2.6-1.9-1.3 1.2c-.1.1-.3.3-.6.3l.2-2.7 4.9-4.4c.2-.2 0-.3-.3-.1l-6 3.8-2.6-.8c-.6-.2-.6-.6.2-.7z"/></svg>Telegram</a>
+  <p class="loc2-open"><svg class="ic " width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2"/></svg>Senin - Jumat 08:00 - 19:30</p>
+  <div class="loc2-act">
+    <a class="soc wa2" href="/home/info.html?t=WhatsApp%20Layanan%20Perpustakaan"><svg class="ic " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg>WhatsApp</a>
+    <a class="soc" href="mailto:library@example.ac.id"><svg class="ic " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg>Email</a>
   </div>
-</div><div class="loc">
+  <details class="loc2-more"><summary>Alamat &amp; jam lengkap</summary>
+    <div class="addr">Jl. Contoh Raya No. 1 - Ters. Kota<br>Kota Contoh 40257 Indonesia</div>
+    <ul class="contact">
+      <li><svg class="ic wa" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg><span>0800-1000-110</span></li>
+      
+      <li><svg class="ic red mail" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg><span><a href="mailto:library@example.ac.id">library@example.ac.id</a><br><a href="mailto:bebaspustaka@example.ac.id">bebaspustaka@example.ac.id</a></span></li>
+    </ul>
+    <div class="ophead">Jam operasional</div>
+    <table class="optable"><tr><th>Senin - Jumat</th><td>08:00 - 19:30</td></tr><tr><th>Sabtu</th><td>08:00 - 13:00</td></tr></table>
+  </details>
+</li><li class="loc2">
   <h5>Kampus Utara - Gedung Fakultas Kesehatan Lantai 3</h5>
-  <div class="addr">Jl. Contoh Raya No. 1 - Ters. Kota<br>Kota Contoh 40257 Indonesia</div>
-  <ul class="contact">
-    <li><svg class="ic wa" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg><a href="/home/info.html?t=WhatsApp%20Layanan%20Perpustakaan">0800-1000-110</a></li>
-    
-    <li><svg class="ic red mail" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg><span><a href="mailto:library@example.ac.id">library@example.ac.id</a><br><a href="mailto:bebaspustaka@example.ac.id">bebaspustaka@example.ac.id</a></span></li>
-  </ul>
-  <div class="ophead">OPERATIONAL HOURS</div>
-  <table class="optable"><tr><th>Monday - Friday</th><td>08:00 - 16:30</td></tr></table>
-  <div class="socials">
-    <a class="soc ig" href="/home/info.html?t=Instagram%20Perpustakaan"><svg class="ic " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>Instagram</a>
-    <a class="soc tg" href="/home/info.html?t=Telegram%20Perpustakaan"><svg class="ic " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor" stroke="none"/><path fill="#16202a" stroke="none" d="m6.5 11.8 10-3.9c.5-.2.9.1.8.8l-1.7 8c-.1.6-.5.7-1 .4l-2.6-1.9-1.3 1.2c-.1.1-.3.3-.6.3l.2-2.7 4.9-4.4c.2-.2 0-.3-.3-.1l-6 3.8-2.6-.8c-.6-.2-.6-.6.2-.7z"/></svg>Telegram</a>
+  <p class="loc2-open"><svg class="ic " width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2"/></svg>Senin - Jumat 08:00 - 16:30</p>
+  <div class="loc2-act">
+    <a class="soc wa2" href="/home/info.html?t=WhatsApp%20Layanan%20Perpustakaan"><svg class="ic " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg>WhatsApp</a>
+    <a class="soc" href="mailto:library@example.ac.id"><svg class="ic " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg>Email</a>
   </div>
-</div><div class="loc">
+  <details class="loc2-more"><summary>Alamat &amp; jam lengkap</summary>
+    <div class="addr">Jl. Contoh Raya No. 1 - Ters. Kota<br>Kota Contoh 40257 Indonesia</div>
+    <ul class="contact">
+      <li><svg class="ic wa" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg><span>0800-1000-110</span></li>
+      
+      <li><svg class="ic red mail" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg><span><a href="mailto:library@example.ac.id">library@example.ac.id</a><br><a href="mailto:bebaspustaka@example.ac.id">bebaspustaka@example.ac.id</a></span></li>
+    </ul>
+    <div class="ophead">Jam operasional</div>
+    <table class="optable"><tr><th>Senin - Jumat</th><td>08:00 - 16:30</td></tr></table>
+  </details>
+</li><li class="loc2">
   <h5>Kampus Utara - Gedung Teknik Lantai 1</h5>
-  <div class="addr">Jl. Contoh Raya No. 1 - Ters. Kota<br>Kota Contoh 40257 Indonesia</div>
-  <ul class="contact">
-    <li><svg class="ic wa" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg><a href="/home/info.html?t=WhatsApp%20Layanan%20Perpustakaan">0800-1000-110</a></li>
-    
-    <li><svg class="ic red mail" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg><span><a href="mailto:library@example.ac.id">library@example.ac.id</a><br><a href="mailto:bebaspustaka@example.ac.id">bebaspustaka@example.ac.id</a></span></li>
-  </ul>
-  <div class="ophead">OPERATIONAL HOURS</div>
-  <table class="optable"><tr><th>Monday - Friday</th><td>08:00 - 16:30</td></tr></table>
-  <div class="socials">
-    <a class="soc ig" href="/home/info.html?t=Instagram%20Perpustakaan"><svg class="ic " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>Instagram</a>
-    <a class="soc tg" href="/home/info.html?t=Telegram%20Perpustakaan"><svg class="ic " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor" stroke="none"/><path fill="#16202a" stroke="none" d="m6.5 11.8 10-3.9c.5-.2.9.1.8.8l-1.7 8c-.1.6-.5.7-1 .4l-2.6-1.9-1.3 1.2c-.1.1-.3.3-.6.3l.2-2.7 4.9-4.4c.2-.2 0-.3-.3-.1l-6 3.8-2.6-.8c-.6-.2-.6-.6.2-.7z"/></svg>Telegram</a>
+  <p class="loc2-open"><svg class="ic " width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2"/></svg>Senin - Jumat 08:00 - 16:30</p>
+  <div class="loc2-act">
+    <a class="soc wa2" href="/home/info.html?t=WhatsApp%20Layanan%20Perpustakaan"><svg class="ic " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg>WhatsApp</a>
+    <a class="soc" href="mailto:library@example.ac.id"><svg class="ic " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg>Email</a>
   </div>
-</div><div class="loc">
+  <details class="loc2-more"><summary>Alamat &amp; jam lengkap</summary>
+    <div class="addr">Jl. Contoh Raya No. 1 - Ters. Kota<br>Kota Contoh 40257 Indonesia</div>
+    <ul class="contact">
+      <li><svg class="ic wa" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg><span>0800-1000-110</span></li>
+      
+      <li><svg class="ic red mail" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg><span><a href="mailto:library@example.ac.id">library@example.ac.id</a><br><a href="mailto:bebaspustaka@example.ac.id">bebaspustaka@example.ac.id</a></span></li>
+    </ul>
+    <div class="ophead">Jam operasional</div>
+    <table class="optable"><tr><th>Senin - Jumat</th><td>08:00 - 16:30</td></tr></table>
+  </details>
+</li><li class="loc2">
   <h5>Kampus Utara - Kampus Bukit Hijau</h5>
-  <div class="addr">Jl. Bukit Hijau No. 1<br>Kota Contoh Indonesia</div>
-  <ul class="contact">
-    <li><svg class="ic wa" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg><a href="/home/info.html?t=WhatsApp%20Layanan%20Perpustakaan">0800-1000-110</a></li>
-    
-    <li><svg class="ic red mail" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg><span><a href="mailto:library@example.ac.id">library@example.ac.id</a><br><a href="mailto:bebaspustaka@example.ac.id">bebaspustaka@example.ac.id</a></span></li>
-  </ul>
-  <div class="ophead">OPERATIONAL HOURS</div>
-  <table class="optable"><tr><th>Monday - Friday</th><td>08:00 - 16:30</td></tr></table>
-  <div class="socials">
-    <a class="soc ig" href="/home/info.html?t=Instagram%20Perpustakaan"><svg class="ic " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>Instagram</a>
-    <a class="soc tg" href="/home/info.html?t=Telegram%20Perpustakaan"><svg class="ic " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor" stroke="none"/><path fill="#16202a" stroke="none" d="m6.5 11.8 10-3.9c.5-.2.9.1.8.8l-1.7 8c-.1.6-.5.7-1 .4l-2.6-1.9-1.3 1.2c-.1.1-.3.3-.6.3l.2-2.7 4.9-4.4c.2-.2 0-.3-.3-.1l-6 3.8-2.6-.8c-.6-.2-.6-.6.2-.7z"/></svg>Telegram</a>
+  <p class="loc2-open"><svg class="ic " width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2"/></svg>Senin - Jumat 08:00 - 16:30</p>
+  <div class="loc2-act">
+    <a class="soc wa2" href="/home/info.html?t=WhatsApp%20Layanan%20Perpustakaan"><svg class="ic " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg>WhatsApp</a>
+    <a class="soc" href="mailto:library@example.ac.id"><svg class="ic " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg>Email</a>
   </div>
-</div><div class="loc">
-  <h5>Kampus Barat -<br class="dbr">Gedung Stasiun Riset</h5>
-  <div class="addr">Jl. Contoh Barat KM. 13, Kelurahan Contoh Timur, Kecamatan Contoh, RT.6/RW.4, Kelurahan Sampel Kali, RT.1/RW.4, Kelurahan Sampel Kali, Kota, Kecamatan Contoh, Kota Contoh Barat, Daerah Contoh Ibukota 11730</div>
-  <ul class="contact">
-    <li><svg class="ic wa" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg><a href="/home/info.html?t=WhatsApp%20Layanan%20Perpustakaan">0800-2000-0294</a></li>
-    <li><svg class="ic red" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="2" y="9" width="20" height="8" rx="2"/><path d="M6 14h12v7H6z"/></svg><span>(021)-000-1697</span></li>
-    <li><svg class="ic red mail" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg><span><a href="mailto:librarybarat@example.ac.id">librarybarat@example.ac.id</a></span></li>
-  </ul>
-  <div class="ophead">OPERATIONAL HOURS</div>
-  <table class="optable"><tr><th>Monday - Friday</th><td>08:00 - 16:30</td></tr></table>
-  <div class="socials one">
-    <a class="soc ig" href="/home/info.html?t=Instagram%20Perpustakaan"><svg class="ic " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>Instagram</a>
-    
+  <details class="loc2-more"><summary>Alamat &amp; jam lengkap</summary>
+    <div class="addr">Jl. Bukit Hijau No. 1<br>Kota Contoh Indonesia</div>
+    <ul class="contact">
+      <li><svg class="ic wa" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg><span>0800-1000-110</span></li>
+      
+      <li><svg class="ic red mail" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg><span><a href="mailto:library@example.ac.id">library@example.ac.id</a><br><a href="mailto:bebaspustaka@example.ac.id">bebaspustaka@example.ac.id</a></span></li>
+    </ul>
+    <div class="ophead">Jam operasional</div>
+    <table class="optable"><tr><th>Senin - Jumat</th><td>08:00 - 16:30</td></tr></table>
+  </details>
+</li><li class="loc2">
+  <h5>Kampus Barat - Gedung Stasiun Riset</h5>
+  <p class="loc2-open"><svg class="ic " width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2"/></svg>Senin - Jumat 08:00 - 16:30</p>
+  <div class="loc2-act">
+    <a class="soc wa2" href="/home/info.html?t=WhatsApp%20Layanan%20Perpustakaan"><svg class="ic " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg>WhatsApp</a>
+    <a class="soc" href="mailto:librarybarat@example.ac.id"><svg class="ic " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg>Email</a>
   </div>
-</div><div class="loc">
+  <details class="loc2-more"><summary>Alamat &amp; jam lengkap</summary>
+    <div class="addr">Jl. Contoh Barat KM. 13, Kelurahan Contoh Timur, Kecamatan Contoh, RT.6/RW.4, Kelurahan Sampel Kali, RT.1/RW.4, Kelurahan Sampel Kali, Kota, Kecamatan Contoh, Kota Contoh Barat, Daerah Contoh Ibukota 11730</div>
+    <ul class="contact">
+      <li><svg class="ic wa" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg><span>0800-2000-0294</span></li>
+      <li><svg class="ic red" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="2" y="9" width="20" height="8" rx="2"/><path d="M6 14h12v7H6z"/></svg><span>(021)-000-1697</span></li>
+      <li><svg class="ic red mail" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg><span><a href="mailto:librarybarat@example.ac.id">librarybarat@example.ac.id</a></span></li>
+    </ul>
+    <div class="ophead">Jam operasional</div>
+    <table class="optable"><tr><th>Senin - Jumat</th><td>08:00 - 16:30</td></tr></table>
+  </details>
+</li><li class="loc2">
   <h5>Kampus Barat - Kampus Melati</h5>
-  <div class="addr">Jalan Melati Raya Nomor 2A, RT 010, RW 006, Kelurahan Contoh, Kecamatan Sampel, Kota Contoh Selatan, Provinsi Contoh</div>
-  <ul class="contact">
-    <li><svg class="ic wa" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg><a href="/home/info.html?t=WhatsApp%20Layanan%20Perpustakaan">0800-2000-0294</a></li>
-    <li><svg class="ic red" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="2" y="9" width="20" height="8" rx="2"/><path d="M6 14h12v7H6z"/></svg><span>(021)-000-1697</span></li>
-    <li><svg class="ic red mail" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg><span><a href="mailto:librarybarat@example.ac.id">librarybarat@example.ac.id</a></span></li>
-  </ul>
-  <div class="ophead">OPERATIONAL HOURS</div>
-  <table class="optable"><tr><th>Monday - Friday</th><td>08:00 - 16:30</td></tr></table>
-  <div class="socials one">
-    <a class="soc ig" href="/home/info.html?t=Instagram%20Perpustakaan"><svg class="ic " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>Instagram</a>
-    
+  <p class="loc2-open"><svg class="ic " width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2"/></svg>Senin - Jumat 08:00 - 16:30</p>
+  <div class="loc2-act">
+    <a class="soc wa2" href="/home/info.html?t=WhatsApp%20Layanan%20Perpustakaan"><svg class="ic " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg>WhatsApp</a>
+    <a class="soc" href="mailto:librarybarat@example.ac.id"><svg class="ic " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg>Email</a>
   </div>
-</div><div class="loc">
+  <details class="loc2-more"><summary>Alamat &amp; jam lengkap</summary>
+    <div class="addr">Jalan Melati Raya Nomor 2A, RT 010, RW 006, Kelurahan Contoh, Kecamatan Sampel, Kota Contoh Selatan, Provinsi Contoh</div>
+    <ul class="contact">
+      <li><svg class="ic wa" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg><span>0800-2000-0294</span></li>
+      <li><svg class="ic red" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="2" y="9" width="20" height="8" rx="2"/><path d="M6 14h12v7H6z"/></svg><span>(021)-000-1697</span></li>
+      <li><svg class="ic red mail" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg><span><a href="mailto:librarybarat@example.ac.id">librarybarat@example.ac.id</a></span></li>
+    </ul>
+    <div class="ophead">Jam operasional</div>
+    <table class="optable"><tr><th>Senin - Jumat</th><td>08:00 - 16:30</td></tr></table>
+  </details>
+</li><li class="loc2">
   <h5>Kampus Barat - Kampus Kenanga</h5>
-  <div class="addr">Jalan Kenanga Barat No.50, RT.1/RW.1, Ps. Sampel, Kecamatan Contoh, Kota Contoh Selatan, Provinsi Contoh 12970</div>
-  <ul class="contact">
-    <li><svg class="ic wa" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg><a href="/home/info.html?t=WhatsApp%20Layanan%20Perpustakaan">0800-2000-0294</a></li>
-    <li><svg class="ic red" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="2" y="9" width="20" height="8" rx="2"/><path d="M6 14h12v7H6z"/></svg><span>(021)-000-1697</span></li>
-    <li><svg class="ic red mail" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg><span><a href="mailto:librarybarat@example.ac.id">librarybarat@example.ac.id</a></span></li>
-  </ul>
-  <div class="ophead">OPERATIONAL HOURS</div>
-  <table class="optable"><tr><th>Monday - Friday</th><td>08:00 - 16:30</td></tr></table>
-  <div class="socials one">
-    <a class="soc ig" href="/home/info.html?t=Instagram%20Perpustakaan"><svg class="ic " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>Instagram</a>
-    
+  <p class="loc2-open"><svg class="ic " width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2"/></svg>Senin - Jumat 08:00 - 16:30</p>
+  <div class="loc2-act">
+    <a class="soc wa2" href="/home/info.html?t=WhatsApp%20Layanan%20Perpustakaan"><svg class="ic " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg>WhatsApp</a>
+    <a class="soc" href="mailto:librarybarat@example.ac.id"><svg class="ic " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg>Email</a>
   </div>
-</div><div class="loc">
+  <details class="loc2-more"><summary>Alamat &amp; jam lengkap</summary>
+    <div class="addr">Jalan Kenanga Barat No.50, RT.1/RW.1, Ps. Sampel, Kecamatan Contoh, Kota Contoh Selatan, Provinsi Contoh 12970</div>
+    <ul class="contact">
+      <li><svg class="ic wa" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg><span>0800-2000-0294</span></li>
+      <li><svg class="ic red" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="2" y="9" width="20" height="8" rx="2"/><path d="M6 14h12v7H6z"/></svg><span>(021)-000-1697</span></li>
+      <li><svg class="ic red mail" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg><span><a href="mailto:librarybarat@example.ac.id">librarybarat@example.ac.id</a></span></li>
+    </ul>
+    <div class="ophead">Jam operasional</div>
+    <table class="optable"><tr><th>Senin - Jumat</th><td>08:00 - 16:30</td></tr></table>
+  </details>
+</li><li class="loc2">
   <h5>Kampus Tengah - Gedung Rektorat Lantai 1</h5>
-  <div class="addr">Jl. Pahlawan No. 128 Kota Tengah</div>
-  <ul class="contact">
-    <li><svg class="ic wa" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg><a href="/home/info.html?t=WhatsApp%20Layanan%20Perpustakaan">0800-3000-1393</a></li>
-    
-    <li><svg class="ic red mail" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg><span><a href="mailto:library-tengah@example.ac.id">library-tengah@example.ac.id</a></span></li>
-  </ul>
-  <div class="ophead">OPERATIONAL HOURS</div>
-  <table class="optable"><tr><th>Monday - Friday</th><td>08:00 - 16:30</td></tr></table>
-  <div class="socials one">
-    <a class="soc ig" href="/home/info.html?t=Instagram%20Perpustakaan"><svg class="ic " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>Instagram</a>
-    
+  <p class="loc2-open"><svg class="ic " width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2"/></svg>Senin - Jumat 08:00 - 16:30</p>
+  <div class="loc2-act">
+    <a class="soc wa2" href="/home/info.html?t=WhatsApp%20Layanan%20Perpustakaan"><svg class="ic " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg>WhatsApp</a>
+    <a class="soc" href="mailto:library-tengah@example.ac.id"><svg class="ic " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg>Email</a>
   </div>
-</div><div class="loc">
+  <details class="loc2-more"><summary>Alamat &amp; jam lengkap</summary>
+    <div class="addr">Jl. Pahlawan No. 128 Kota Tengah</div>
+    <ul class="contact">
+      <li><svg class="ic wa" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg><span>0800-3000-1393</span></li>
+      
+      <li><svg class="ic red mail" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg><span><a href="mailto:library-tengah@example.ac.id">library-tengah@example.ac.id</a></span></li>
+    </ul>
+    <div class="ophead">Jam operasional</div>
+    <table class="optable"><tr><th>Senin - Jumat</th><td>08:00 - 16:30</td></tr></table>
+  </details>
+</li><li class="loc2">
   <h5>Kampus Timur</h5>
-  <div class="addr">Jl. Contoh No.156, Kelurahan Sampel, Kec. Contoh, Kota Timur, Provinsi Contoh 60231</div>
-  <ul class="contact">
-    <li><svg class="ic wa" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg><a href="/home/info.html?t=WhatsApp%20Layanan%20Perpustakaan">0800-4000-2311</a></li>
-    
-    <li><svg class="ic red mail" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg><span><a href="mailto:librarytimur@example.ac.id">librarytimur@example.ac.id</a></span></li>
-  </ul>
-  <div class="ophead">OPERATIONAL HOURS</div>
-  <table class="optable"><tr><th>Monday - Friday</th><td>08:00 - 16:30</td></tr></table>
-  <div class="socials one">
-    <a class="soc ig" href="/home/info.html?t=Instagram%20Perpustakaan"><svg class="ic " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>Instagram</a>
-    
+  <p class="loc2-open"><svg class="ic " width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2"/></svg>Senin - Jumat 08:00 - 16:30</p>
+  <div class="loc2-act">
+    <a class="soc wa2" href="/home/info.html?t=WhatsApp%20Layanan%20Perpustakaan"><svg class="ic " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg>WhatsApp</a>
+    <a class="soc" href="mailto:librarytimur@example.ac.id"><svg class="ic " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg>Email</a>
   </div>
-</div></div>
+  <details class="loc2-more"><summary>Alamat &amp; jam lengkap</summary>
+    <div class="addr">Jl. Contoh No.156, Kelurahan Sampel, Kec. Contoh, Kota Timur, Provinsi Contoh 60231</div>
+    <ul class="contact">
+      <li><svg class="ic wa" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg><span>0800-4000-2311</span></li>
+      
+      <li><svg class="ic red mail" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7M2 18l7-6M22 18l-7-6"/></svg><span><a href="mailto:librarytimur@example.ac.id">librarytimur@example.ac.id</a></span></li>
+    </ul>
+    <div class="ophead">Jam operasional</div>
+    <table class="optable"><tr><th>Senin - Jumat</th><td>08:00 - 16:30</td></tr></table>
+  </details>
+</li></ul>
     <div class="foot-bottom">
       <div class="foot-logos"><span class="uni-mark"><b>U</b><span>University<small>Campus</small></span></span><i class="sep"></i><span class="logo foot"><svg class="logo-owl" viewBox="0 0 40 40" aria-hidden="true">
 <circle cx="20" cy="21" r="17" fill="#f59e0b"/><circle cx="20" cy="24" r="13" fill="#16a34a"/>
@@ -176,6 +212,7 @@
 <span class="logo-text"><span>University</span><span>Open Library</span></span></span></div>
       <h4>University Open Library</h4>
       <div class="npp">NPP : 0000000D0000000</div>
+      <p class="foot-proto">Prototipe redesign berbasis HMW · <a href="https://openlibrary.telkomuniversity.ac.id/" target="_blank" rel="noopener">Bandingkan dengan situs resmi &#8599;</a></p>
     </div>
   </div>
   <p class="cc"><span class="cc-badge"><b>cc</b><i>BY</i><i>NC</i></span></p>

@@ -1,4 +1,4 @@
-// Client-side search engine for the redesigned catalog (HMW 1).
+// Client-side search engine for the redesigned catalog (Masalah 1).
 // Pure functions, no DOM: runs in the browser and in `node --test`.
 //
 //  - normalisation + light Indonesian/English stemming   ("pengamanan" ~ "keamanan")
@@ -429,6 +429,13 @@ export function snippet(text, terms, max = 190) {
 }
 
 // Autocomplete: topic phrases + top titles.
+// Recent searches, newest first, case-insensitive de-dupe, empty queries ignored.
+export function pushRecent(list, q, max = 5) {
+  const v = String(q || '').trim();
+  if (!v) return list.slice(0, max);
+  return [v, ...list.filter((x) => x.toLowerCase() !== v.toLowerCase())].slice(0, max);
+}
+
 export function suggest(index, input, limit = 6) {
   const q = normalize(input);
   if (q.length < 2) return { topics: [], titles: [] };

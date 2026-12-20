@@ -22,46 +22,64 @@ export function header(active) {
       : `<a class="nav-link${active === n.key ? ' active' : ''}" href="${n.href}">${n.label}</a>`;
     return `<li class="nav-item${n.menu ? ' has-dd' : ''}">${link}${menu}</li>`;
   }).join('');
-  return `<header class="topbar wrap">
-  <a class="brand" href="/" aria-label="Open Library home">${logo()}</a>
-  <nav class="mainnav"><ul class="nav">${items}</ul></nav>
+  const drawerItems = NAV.map((n) => n.menu
+    ? `<li><span class="dr-group">${n.label}</span><ul>${n.menu.map(([l, h]) => `<li><a href="${h}">${l}</a></li>`).join('')}</ul></li>`
+    : `<li><a href="${n.href}"${active === n.key ? ' aria-current="page"' : ''}>${n.label}</a></li>`).join('');
+  return `<header class="site-head"><div class="topbar wrap">
+  <a class="brand" href="/" aria-label="Beranda Open Library">${logo()}</a>
+  <nav class="mainnav" aria-label="Menu utama"><ul class="nav">${items}</ul></nav>
   <div class="actions">
     <button class="pill-btn green sso-btn" type="button">Masuk (SSO)</button>
     <div class="lang"><a href="#" class="on" aria-current="true">ID</a><span>|</span><a href="#" data-lang="en">EN</a></div>
   </div>
-  <button class="burger" type="button" aria-label="Menu" aria-expanded="false">${icon('menu', 26)}</button>
-</header>`;
+  <button class="burger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="drawer">${icon('menu', 26)}</button>
+</div></header>
+<div class="dr-backdrop" hidden></div>
+<nav class="drawer" id="drawer" aria-label="Menu" hidden>
+  <div class="dr-head"><b>Menu</b><button type="button" class="dr-close" aria-label="Tutup menu">${icon('x', 18)}</button></div>
+  <ul class="dr-list">${drawerItems}</ul>
+  <div class="dr-foot">
+    <button class="btn primary sso-btn" type="button">Masuk (SSO)</button>
+    <div class="lang dr-lang"><a href="#" class="on" aria-current="true">ID</a><span>|</span><a href="#" data-lang="en">EN</a></div>
+  </div>
+</nav>`;
 }
 
+// Compact card (respondent R15: the full cards stacked too much). Full address and hours on demand.
 function locCard(l) {
   const emails = l.emails.map((e) => `<a href="mailto:${e}">${e}</a>`).join('<br>');
   const hours = l.hours.map(([d, t]) => `<tr><th>${d}</th><td>${t}</td></tr>`).join('');
-  return `<div class="loc">
-  <h5>${l.name}</h5>
-  <div class="addr">${l.addr.join('<br>')}</div>
-  <ul class="contact">
-    <li>${icon('whatsapp', 17, 'wa')}<a href="${infoHref('WhatsApp Layanan Perpustakaan')}">${l.wa}</a></li>
-    ${l.fax ? `<li>${icon('printer', 16, 'red')}<span>${l.fax}</span></li>` : ''}
-    <li>${icon('mail', 16, 'red mail')}<span>${emails}</span></li>
-  </ul>
-  <div class="ophead">OPERATIONAL HOURS</div>
-  <table class="optable">${hours}</table>
-  <div class="socials${l.tg ? '' : ' one'}">
-    <a class="soc ig" href="${infoHref('Instagram Perpustakaan')}">${icon('instagram', 13)}Instagram</a>
-    ${l.tg ? `<a class="soc tg" href="${infoHref('Telegram Perpustakaan')}">${icon('telegram', 13)}Telegram</a>` : ''}
+  return `<li class="loc2">
+  <h5>${l.name.replace(/<br[^>]*>/, ' ')}</h5>
+  <p class="loc2-open">${icon('clock', 14)}Senin - Jumat ${l.open}</p>
+  <div class="loc2-act">
+    <a class="soc wa2" href="${infoHref('WhatsApp Layanan Perpustakaan')}">${icon('whatsapp', 15)}WhatsApp</a>
+    <a class="soc" href="mailto:${l.emails[0]}">${icon('mail', 15)}Email</a>
   </div>
-</div>`;
+  <details class="loc2-more"><summary>Alamat &amp; jam lengkap</summary>
+    <div class="addr">${l.addr.join('<br>')}</div>
+    <ul class="contact">
+      <li>${icon('whatsapp', 17, 'wa')}<span>${l.wa}</span></li>
+      ${l.fax ? `<li>${icon('printer', 16, 'red')}<span>${l.fax}</span></li>` : ''}
+      <li>${icon('mail', 16, 'red mail')}<span>${emails}</span></li>
+    </ul>
+    <div class="ophead">Jam operasional</div>
+    <table class="optable">${hours}</table>
+  </details>
+</li>`;
 }
 
-export function footer() {
+export function footer(path = '/') {
   return `<footer class="site-footer">
-  <div class="foot-inner">
-    <h4 class="foot-title">LIBRARY LOCATIONS</h4>
-    <div class="locs">${LOCATIONS.map(locCard).join('')}</div>
+  <div class="foot-inner wrap">
+    <h4 class="foot-title">Lokasi Perpustakaan</h4>
+    <p class="loc-hint">${LOCATIONS.length} lokasi · geser ke samping untuk lokasi lain</p>
+    <ul class="locs2" aria-label="Lokasi perpustakaan">${LOCATIONS.map(locCard).join('')}</ul>
     <div class="foot-bottom">
       <div class="foot-logos"><span class="uni-mark"><b>U</b><span>University<small>Campus</small></span></span><i class="sep"></i>${logo('foot')}</div>
       <h4>${ORG}</h4>
       <div class="npp">${NPP}</div>
+      <p class="foot-proto">Prototipe redesign berbasis HMW · <a href="https://openlibrary.telkomuniversity.ac.id${path}" target="_blank" rel="noopener">Bandingkan dengan situs resmi &#8599;</a></p>
     </div>
   </div>
   <p class="cc"><span class="cc-badge"><b>cc</b><i>BY</i><i>NC</i></span></p>
@@ -91,11 +109,6 @@ export function footer() {
 <div class="toast" id="gtoast" role="status" hidden></div>`;
 }
 
-// Thin bar that links each page to the same page on the official site, for before/after demos.
-function ribbon(path) {
-  return `<div class="ab-ribbon"><span><b>Prototipe redesign</b> · berdasarkan HMW</span><a href="https://openlibrary.telkomuniversity.ac.id${path}" target="_blank" rel="noopener">Bandingkan dengan situs resmi &#8599;</a></div>`;
-}
-
 export function page({ title, active, body, path = '/', modules = [] }) {
   return `<!doctype html>
 <html lang="id">
@@ -106,10 +119,9 @@ export function page({ title, active, body, path = '/', modules = [] }) {
 <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body class="pg-${active || 'home'} v2">
-${ribbon(path)}
 ${header(active)}
 ${body}
-${footer()}
+${footer(path)}
 <div class="gt-widget" aria-hidden="true"><a href="/">Pilih Bahasa&#8203;&#9660;</a></div>
 <script src="/assets/main.js" defer></script>
 ${modules.map((m) => `<script type="module" src="/assets/${m}"></script>`).join('\n')}

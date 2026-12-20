@@ -1,8 +1,8 @@
-// Redesigned home page (HMW 3): one clear job above the fold (search),
+// Redesigned home page (Masalah 3): one clear job above the fold (search),
 // then the few tasks people actually come for. Secondary content is
 // moved down and collapsed instead of competing for attention.
 import { icon } from '../icons.mjs';
-import { TOP_TASKS, QUICK, LOCATIONS, NEWS, ERES, NETWORKS, ANALYTICS, TODAY, infoHref } from '../data.mjs';
+import { TOP_TASKS, QUICK, LOCATIONS, NEWS, ERES, NETWORKS, ANALYTICS, TODAY, OFFICIAL, infoHref } from '../data.mjs';
 import { CATALOG_ITEMS } from '../catalog-data.mjs';
 import { ACCESS as ACCESS_LABEL } from '../search.mjs';
 import { searchBox } from './sub.mjs';
@@ -22,7 +22,7 @@ function hero() {
 function tasks() {
   return `<section class="wrap h2-sec" aria-labelledby="t-tasks">
   <div class="h2-head"><h2 id="t-tasks">Layanan yang sering dipakai</h2><a class="link" href="/home/servicesandfacilities.html">Semua layanan (${QUICK.length}) ${icon('arrow', 12)}</a></div>
-  <div class="tasks">${TOP_TASKS.map(([l, ic, c, d]) => `<a class="task" href="/home/servicesandfacilities.html"><span class="task-ic" style="color:${c}">${icon(ic, 24)}</span><span><b>${l}</b><small>${d}</small></span></a>`).join('')}</div>
+  <div class="tasks">${TOP_TASKS.map(([l, ic, c, d, url]) => `<a class="task" href="${url}" target="_blank" rel="noopener"><span class="task-ic" style="color:${c}">${icon(ic, 24)}</span><span><b>${l}</b><small>${d}</small></span><span class="task-ext" aria-hidden="true">&#8599;</span><span class="sr-only">(buka di tab baru)</span></a>`).join('')}</div>
 </section>`;
 }
 
@@ -53,28 +53,41 @@ function infoRow() {
   <div class="h2-card">
     <h2>${icon('news', 18, 'red')}Berita terbaru</h2>
     <ul class="news2">${news}</ul>
-    <a class="link" href="${infoHref('Berita & Informasi')}">Semua berita ${icon('arrow', 12)}</a>
+    <a class="link" href="${OFFICIAL.news}" target="_blank" rel="noopener">Semua berita &#8599;</a>
   </div>
 </section>`;
 }
 
-// Kept, but folded away: useful for some users, noise for most first-time visitors.
-function secondary() {
-  const eres = ERES.map(([, k], i) => `<a class="er${k ? ' ' + k : ''}" href="${infoHref('E-Resource ' + (i + 1))}"><img src="/assets/logos/e${i}.svg" alt="E-resource ${i + 1}" width="109" height="41" loading="lazy"></a>`).join('');
-  const net = (arr, p) => arr.map((h, i) => `<a class="nw" href="${infoHref('Jaringan perpustakaan')}"><img src="/assets/logos/${p}${i}.svg" alt="Logo jaringan" width="115" height="36" loading="lazy"></a>`).join('');
-  const tot = ANALYTICS.total.map(([ic, n, l]) => `<div class="tstat"><span class="tic">${icon(ic, 16)}</span><span><b>${n}</b><small>${l}</small></span></div>`).join('');
-  return `<section class="wrap h2-sec h2-fold">
-  <details class="fold">
-    <summary><span>${icon('globe', 18, 'red')}<b>E-Resources &amp; jaringan perpustakaan</b><small>Database jurnal langganan, repositori, dan mitra</small></span>${icon('caret', 12)}</summary>
-    <div class="fold-body"><div class="er-grid">${eres}</div>
-      <div class="nets2">${net(NETWORKS.campus, 'campus')}${net(NETWORKS.integ, 'integ')}${net(NETWORKS.natl, 'natl')}</div></div>
-  </details>
-  <details class="fold">
-    <summary><span>${icon('pulse', 18, 'red')}<b>Statistik hari ini</b><small>Kunjungan, peminjaman, dan akses digital</small></span>${icon('caret', 12)}</summary>
-    <div class="fold-body"><div class="tstats">${tot}</div></div>
-  </details>
-</section>
-<section class="wrap h2-survey"><a href="${infoHref('Survei Kepuasan Pengguna 2026')}">${icon('chat', 18)}<span><b>Survei Kepuasan Pengguna 2026</b> · bantu kami memperbaiki layanan (±3 menit)</span>${icon('arrow', 12)}</a></section>`;
+// Shown open, as on the official site (respondent R23: folded sections hid the information).
+function eresources() {
+  const eres = ERES.map(([, k], i) => `<li><a class="er${k ? ' ' + k : ''}" href="${infoHref('E-Resource ' + (i + 1))}"><img src="/assets/logos/e${i}.svg" alt="E-resource ${i + 1}" width="109" height="41" loading="lazy"></a></li>`).join('');
+  const net = (title, arr, p) => `<div class="net-g"><h3>${title}</h3><div>${arr.map((h, i) => `<a class="nw" href="${infoHref('Jaringan perpustakaan')}"><img src="/assets/logos/${p}${i}.svg" alt="Logo jaringan ${title}" width="115" height="36" loading="lazy"></a>`).join('')}</div></div>`;
+  const ext = 'target="_blank" rel="noopener"';
+  return `<section class="wrap h2-sec p2-card" aria-labelledby="t-eres">
+  <div class="p2-head"><h2 id="t-eres">${icon('globe', 18, 'red')}E-Resource &amp; jaringan perpustakaan</h2>
+    <div class="p2-links"><a class="btn ghost sm" href="${OFFICIAL.subjectGuide}" ${ext}>Panduan subjek &#8599;</a><a class="btn ghost sm" href="${OFFICIAL.subscribed}" ${ext}>Daftar judul langganan &#8599;</a></div></div>
+  <p class="p2-hint">Database jurnal yang dilanggan kampus. <span class="only-hp">Geser ke samping untuk melihat semua.</span></p>
+  <ul class="er-rail" aria-label="Daftar e-resource">${eres}</ul>
+  <div class="nets3">${net('Kampus', NETWORKS.campus, 'campus')}${net('Terintegrasi', NETWORKS.integ, 'integ')}${net('Nasional', NETWORKS.natl, 'natl')}</div>
+</section>`;
+}
+
+// Shown open with large numbers; per-campus detail in tabs instead of four stacked cards.
+function stats() {
+  const tot = ANALYTICS.total.map(([ic, n, l]) => `<div class="st-card"><span class="st-ic">${icon(ic, 20)}</span><b>${n}</b><small>${l}</small></div>`).join('');
+  const labels = ['Kunjungan', 'Pinjam', 'Kembali', 'Ruangan'];
+  const tabs = ANALYTICS.campus.map(([n], i) => `<button type="button" role="tab" class="st-tab${i ? '' : ' on'}" aria-selected="${!i}" data-st="${i}">${n}</button>`).join('');
+  const panes = ANALYTICS.campus.map(([n, v], i) => `<div class="st-pane" role="tabpanel" data-stp="${i}"${i ? ' hidden' : ''}>${v.map((x, j) => `<div><b${x === 'N/A' ? ' class="na"' : ''}>${x === 'N/A' ? '–' : x}</b><small>${labels[j]}</small></div>`).join('')}</div>`).join('');
+  return `<section class="wrap h2-sec p2-card" aria-labelledby="t-stat">
+  <div class="p2-head"><h2 id="t-stat">${icon('pulse', 18, 'red')}Statistik hari ini <small>${TODAY.replace('Friday', 'Jumat')}</small></h2>
+    <div class="p2-links"><a class="btn ghost sm" href="${OFFICIAL.analytics}" target="_blank" rel="noopener">Lihat statistik lengkap &#8599;</a></div></div>
+  <p class="p2-sub">Semua kampus</p>
+  <div class="st-grid">${tot}</div>
+  <p class="p2-sub">Per kampus</p>
+  <div class="st-tabs" role="tablist" aria-label="Pilih kampus">${tabs}</div>
+  ${panes}
+  <p class="p2-hint">Angka contoh. Tanda – berarti layanan tidak tersedia di kampus itu.</p>
+</section>`;
 }
 
 export function homeBody() {
@@ -82,7 +95,9 @@ export function homeBody() {
 ${hero()}
 ${tasks()}
 ${latest()}
+${eresources()}
+${stats()}
 ${infoRow()}
-${secondary()}
+<section class="wrap h2-survey"><a href="${infoHref('Survei Kepuasan Pengguna 2026')}">${icon('chat', 18)}<span><b>Survei Kepuasan Pengguna 2026</b> · bantu kami memperbaiki layanan (±3 menit)</span>${icon('arrow', 12)}</a></section>
 </main>`;
 }

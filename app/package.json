@@ -6,7 +6,8 @@
   "scripts": {
     "build": "node build.mjs",
     "preview": "node serve.mjs",
-    "test": "node --test test/search.test.mjs"
+    "test": "node --test test/search.test.mjs test/sus.test.mjs",
+    "sus": "node tools/sus-score.mjs"
   },
   "dependencies": {
     "@fontsource/plus-jakarta-sans": "^5.1.0"

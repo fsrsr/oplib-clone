@@ -1,6 +1,6 @@
 // Browser UI for the redesigned search, results, detail page and mobile reader.
 import {
-  buildIndex, search, suggest, didYouMean, highlight, snippet, escapeHtml, citeAPA, FILTERS, SORTS, ACCESS,
+  buildIndex, search, suggest, pushRecent, didYouMean, highlight, snippet, escapeHtml, citeAPA, FILTERS, SORTS, ACCESS,
 } from './search.mjs';
 
 const esc = escapeHtml;
@@ -10,6 +10,7 @@ const ic = {
   x: '<svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>',
   search: '<svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
   book: '<svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5c3-1.5 6.5-1.5 10 1 3.5-2.5 7-2.5 10-1v14c-3-1.5-6.5-1.5-10 1-3.5-2.5-7-2.5-10-1z"/><path d="M12 6v14"/></svg>',
+  clock: '<svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2"/></svg>',
   chev: '<svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>',
 };
 
@@ -35,7 +36,11 @@ document.querySelectorAll('.sso-btn').forEach((b) => b.addEventListener('click',
 }));
 setLoggedIn(loggedIn());
 
-// ------------------------------------------------------------------ autocomplete (HMW 1)
+// ------------------------------------------------------------------ autocomplete (Masalah 1)
+const recent = {
+  get: () => { try { return JSON.parse(localStorage.getItem('ol-recent')) || []; } catch { return []; } },
+  add: (q) => localStorage.setItem('ol-recent', JSON.stringify(pushRecent(recent.get(), q))),
+};
 function autocomplete(form) {
   const input = form.querySelector('input[name=q]');
   const list = form.querySelector('.ac');
@@ -44,9 +49,29 @@ function autocomplete(form) {
   let active = -1;
   const close = () => { list.hidden = true; input.setAttribute('aria-expanded', 'false'); active = -1; input.removeAttribute('aria-activedescendant'); };
   const syncClear = () => { if (clear) clear.hidden = !input.value; };
+  function render() {
+    let i = 0;
+    list.innerHTML = opts.map((o) => (o.group ? `<li class="ac-group" role="presentation">${o.group}</li>` : `<li id="${list.id}-${i}" role="option" data-i="${i++}">${o.html}</li>`)).join('');
+    opts = opts.filter((o) => !o.group);
+    list.hidden = false;
+    input.setAttribute('aria-expanded', 'true');
+    active = -1;
+  }
   async function update() {
     syncClear();
     const v = input.value.trim();
+    // Empty box: recent searches and popular topics (R16, R21 "rekomendasi pencarian").
+    if (!v) {
+      const rec = recent.get();
+      const pop = POPULAR.filter((q) => !rec.some((r) => r.toLowerCase() === q)).slice(0, 6);
+      opts = [
+        ...(rec.length ? [{ group: 'Pencarian terakhir' }] : []),
+        ...rec.map((q) => ({ kind: 'topic', q, html: `${ic.clock}<span>${esc(q)}</span>` })),
+        { group: 'Topik populer' },
+        ...pop.map((q) => ({ kind: 'topic', q, html: `${ic.search}<span>${esc(q)}</span><em>populer</em>` })),
+      ];
+      return render();
+    }
     if (v.length < 2) return close();
     await load();
     const s = suggest(index, v, 6);
@@ -56,10 +81,7 @@ function autocomplete(form) {
       ...s.titles.map((it) => ({ kind: 'item', id: it.id, html: `${ic.book}<span>${highlight(it.title, terms)}</span><em>${esc(it.typeLabel)} · ${it.year}</em>` })),
     ];
     if (!opts.length) return close();
-    list.innerHTML = opts.map((o, i) => `<li id="${list.id}-${i}" role="option" data-i="${i}">${o.html}</li>`).join('');
-    list.hidden = false;
-    input.setAttribute('aria-expanded', 'true');
-    active = -1;
+    render();
   }
   function pick(i) {
     const o = opts[i];
@@ -70,7 +92,7 @@ function autocomplete(form) {
   function move(d) {
     if (list.hidden) return;
     active = (active + d + opts.length) % opts.length;
-    list.querySelectorAll('li').forEach((li, i) => li.classList.toggle('on', i === active));
+    list.querySelectorAll('[role=option]').forEach((li, i) => li.classList.toggle('on', i === active));
     input.setAttribute('aria-activedescendant', `${list.id}-${active}`);
   }
   let t;
@@ -81,14 +103,16 @@ function autocomplete(form) {
     else if (e.key === 'Escape') close();
     else if (e.key === 'Enter' && active >= 0) { e.preventDefault(); pick(active); }
   });
-  list.addEventListener('mousedown', (e) => { const li = e.target.closest('li'); if (li) { e.preventDefault(); pick(Number(li.dataset.i)); } });
+  list.addEventListener('mousedown', (e) => { const li = e.target.closest('[role=option]'); if (li) { e.preventDefault(); pick(Number(li.dataset.i)); } else e.preventDefault(); });
+  input.addEventListener('focus', update);
+  form.addEventListener('submit', () => recent.add(input.value));
   input.addEventListener('blur', () => setTimeout(close, 100));
   if (clear) clear.addEventListener('click', () => { input.value = ''; syncClear(); close(); input.focus(); });
   syncClear();
 }
 document.querySelectorAll('form.sbox').forEach(autocomplete);
 
-// ------------------------------------------------------------------ results page (HMW 1, 3)
+// ------------------------------------------------------------------ results page (Masalah 1, 3)
 function readState() {
   const p = new URLSearchParams(location.search);
   const filters = {};
@@ -152,7 +176,7 @@ async function renderResults() {
   const pages = Math.max(1, Math.ceil(r.total / PER_PAGE));
   const page = Math.min(st.page, pages);
 
-  // Notices: spelling correction + synonym transparency (HMW 1)
+  // Notices: spelling correction + synonym transparency (Masalah 1)
   const notice = [];
   if (r.correctedQuery && r.total) notice.push(`<p class="note fix">Menampilkan hasil untuk <b>${esc(r.correctedQuery)}</b>. <a href="${link({ exact: true })}">Cari persis “${esc(st.q)}”</a></p>`);
   if (st.exact) notice.push(`<p class="note">Pencarian persis tanpa koreksi ejaan dan sinonim. <a href="${link({ exact: false })}">Aktifkan pencarian pintar</a></p>`);
@@ -232,7 +256,7 @@ function initResults() {
 }
 initResults();
 
-// ------------------------------------------------------------------ detail page (HMW 2)
+// ------------------------------------------------------------------ detail page (Masalah 2)
 let currentDetail = null;
 const canRead = (it) => it.access === 'download' || (it.access === 'sso' && loggedIn());
 
@@ -317,7 +341,7 @@ document.addEventListener('click', async (e) => {
   else openReader(it, Number(b.dataset.read));
 });
 
-// ------------------------------------------------------------------ mobile reader (HMW 2)
+// ------------------------------------------------------------------ mobile reader (Masalah 2)
 const pref = {
   get size() { return Number(localStorage.getItem('ol-rsize')) || 18; },
   set size(v) { localStorage.setItem('ol-rsize', v); },

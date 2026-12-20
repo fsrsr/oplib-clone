@@ -1,13 +1,31 @@
 (function () {
-  // Phone menu
-  var bar = document.querySelector('.topbar');
+  // Phone menu: side drawer from the right (respondent R07), closed by X, backdrop or Escape.
   var burger = document.querySelector('.burger');
-  if (bar && burger) {
-    burger.addEventListener('click', function () {
-      var open = bar.classList.toggle('open');
-      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
-    });
+  var drawer = document.getElementById('drawer');
+  var backdrop = document.querySelector('.dr-backdrop');
+  function setDrawer(open) {
+    if (!drawer) return;
+    drawer.hidden = !open; backdrop.hidden = !open;
+    document.body.classList.toggle('lock', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    requestAnimationFrame(function () { drawer.classList.toggle('in', open); });
+    (open ? drawer.querySelector('.dr-close') : burger).focus();
   }
+  if (burger && drawer) {
+    burger.addEventListener('click', function () { setDrawer(true); });
+    drawer.querySelector('.dr-close').addEventListener('click', function () { setDrawer(false); });
+    backdrop.addEventListener('click', function () { setDrawer(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !drawer.hidden) setDrawer(false); });
+  }
+
+  // Home statistics: campus tabs
+  var stTabs = document.querySelectorAll('[data-st]');
+  stTabs.forEach(function (t) {
+    t.addEventListener('click', function () {
+      stTabs.forEach(function (x) { var on = x === t; x.classList.toggle('on', on); x.setAttribute('aria-selected', on ? 'true' : 'false'); });
+      document.querySelectorAll('[data-stp]').forEach(function (p) { p.hidden = p.getAttribute('data-stp') !== t.getAttribute('data-st'); });
+    });
+  });
 
   // Generic dot carousel: slides switched by class or by translating a track.
   function carousel(opts) {

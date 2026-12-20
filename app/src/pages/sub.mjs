@@ -17,7 +17,7 @@ export function searchBox({ big = false, value = '' } = {}) {
 </form>`;
 }
 
-// Catalog = search results page (HMW 1, 3). Results are rendered by catalog-ui.mjs.
+// Catalog = search results page (Masalah 1, 3). Results are rendered by catalog-ui.mjs.
 export function catalogBody() {
   return `<main class="wrap sheet catalog2">
   ${crumbs('Katalog')}
@@ -46,7 +46,7 @@ export function catalogBody() {
 </main>`;
 }
 
-// Detail page shell, filled by catalog-ui.mjs from ?id= (HMW 2).
+// Detail page shell, filled by catalog-ui.mjs from ?id= (Masalah 2).
 export function detailBody() {
   return `<main class="wrap sheet detail2" id="detail">
   ${crumbs([['Katalog', '/home/catalog.html'], 'Detail koleksi'])}

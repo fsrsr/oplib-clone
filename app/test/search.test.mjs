@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { CATALOG_ITEMS } from '../src/catalog-data.mjs';
-import { buildIndex, search, stem, editDistance, highlight, snippet, suggest, didYouMean } from '../src/search.mjs';
+import { buildIndex, search, stem, editDistance, highlight, snippet, suggest, didYouMean, pushRecent } from '../src/search.mjs';
 
 const index = buildIndex(CATALOG_ITEMS);
 const titles = (r, n = 5) => r.results.slice(0, n).map((x) => x.item.title);
@@ -120,4 +120,10 @@ test('a word inside a synonym phrase is not expanded on its own', () => {
   assert.ok(search(index, 'pengalaman pengguna').total <= 15);
   // "usability" must not drag in "menggunakan" either.
   assert.ok(search(index, 'usability').total <= 15);
+});
+
+test('recent searches: newest first, no duplicates, max 5 (SUS 1 feedback: rekomendasi pencarian)', () => {
+  let r = [];
+  for (const q of ['python', 'cyber', 'UMKM', ' ', 'Python', 'cloud', 'cobit', 'iot']) r = pushRecent(r, q);
+  assert.deepEqual(r, ['iot', 'cobit', 'cloud', 'Python', 'UMKM']);
 });
