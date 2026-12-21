@@ -30,7 +30,7 @@ export function header(active) {
   <nav class="mainnav" aria-label="Menu utama"><ul class="nav">${items}</ul></nav>
   <div class="actions">
     <button class="pill-btn green sso-btn" type="button">Masuk (SSO)</button>
-    <div class="lang"><a href="#" class="on" aria-current="true">ID</a><span>|</span><a href="#" data-lang="en">EN</a></div>
+    <div class="lang"><a href="#" class="on" aria-current="true" data-lang="id" lang="id" aria-label="Bahasa Indonesia">ID</a><span>|</span><a href="#" data-lang="en" lang="en" aria-label="English">EN</a></div>
   </div>
   <button class="burger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="drawer">${icon('menu', 26)}</button>
 </div></header>
@@ -40,7 +40,7 @@ export function header(active) {
   <ul class="dr-list">${drawerItems}</ul>
   <div class="dr-foot">
     <button class="btn primary sso-btn" type="button">Masuk (SSO)</button>
-    <div class="lang dr-lang"><a href="#" class="on" aria-current="true">ID</a><span>|</span><a href="#" data-lang="en">EN</a></div>
+    <div class="lang dr-lang"><a href="#" class="on" aria-current="true" data-lang="id" lang="id" aria-label="Bahasa Indonesia">ID</a><span>|</span><a href="#" data-lang="en" lang="en" aria-label="English">EN</a></div>
   </div>
 </nav>`;
 }
@@ -123,6 +123,7 @@ ${header(active)}
 ${body}
 ${footer(path)}
 <div class="gt-widget" aria-hidden="true"><a href="/">Pilih Bahasa&#8203;&#9660;</a></div>
+<script src="/assets/i18n.js" defer></script>
 <script src="/assets/main.js" defer></script>
 ${modules.map((m) => `<script type="module" src="/assets/${m}"></script>`).join('\n')}
 </body>

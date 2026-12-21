@@ -151,11 +151,7 @@
   });
   document.addEventListener('click', function (e) { if (!e.target.closest('.has-dd')) closeDd(); });
 
-  // Language switch: only Indonesian exists in this prototype
-  document.querySelectorAll('[data-lang]').forEach(function (a) {
-    a.addEventListener('click', function (e) { e.preventDefault(); say('Versi bahasa Inggris belum tersedia di prototipe ini.'); });
-  });
-  document.querySelectorAll('.lang a.on').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); }); });
+  window.olSay = say; // language switch (i18n.js) announces through the same toast
 
   // Floating panels (accessibility, help)
   var panels = document.querySelectorAll('.fl-panel');

@@ -1013,7 +1013,7 @@ body.v2 { padding-top: 0; }
 /* Open sections: E-Resource and statistics (R23) */
 .p2-card { padding: 20px 22px; border-radius: var(--r-xl); background: #fff; box-shadow: var(--sh-card); }
 .p2-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; padding-bottom: 12px; border-bottom: 2px solid var(--red); }
-.p2-head h2 { display: grid; grid-template-columns: auto auto; justify-content: start; align-items: center; column-gap: 8px; margin: 0; color: var(--ink); font-size: 20px; font-weight: 800; }
+.p2-head h2 { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin: 0; color: var(--ink); font-size: 20px; font-weight: 800; }
 .p2-head h2 small { color: var(--muted); font-size: 14px; font-weight: 600; }
 .loc-hint { display: none; }
 .p2-links { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -1081,8 +1081,7 @@ body.v2 { padding-top: 0; }
   .st-grid { grid-template-columns: 1fr 1fr; }
   .st-card:last-child { grid-column: 1 / -1; }
   .st-pane { grid-template-columns: 1fr 1fr; }
-  .p2-head h2 { grid-template-columns: auto 1fr; }
-  .p2-head h2 small { grid-column: 2; }
+  .p2-head h2 small { flex-basis: 100%; padding-left: 26px; }
   /* swipe row instead of 9 stacked cards (R15) */
   .loc-hint { display: block; margin: 8px 0 0; color: #94a3b8; font-size: 14px; }
   .locs2 { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 14px -15px 0; padding: 0 15px 8px; scrollbar-color: #555 transparent; }

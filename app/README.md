@@ -11,7 +11,7 @@ Semua konten (nama, alamat, judul, jurnal, logo) adalah **data dummy**.
 npm install        # sekali saja
 npm run build      # membuat situs ke folder dist/
 npm run preview    # buka http://localhost:8081
-npm test           # tes skenario pencarian dan perhitungan SUS
+npm test           # tes pencarian, perhitungan SUS, dan terjemahan ID/EN
 npm run sus -- jawaban.csv   # hitung skor SUS dari ekspor CSV Google Form
 ```
 > Jangan membuka `dist/index.html` dengan klik dua kali. Situs harus dijalankan lewat server (`npm run preview`).
@@ -36,6 +36,7 @@ Penomoran 6 HMW mengikuti laporan: HMW 1–2 untuk masalah 1, HMW 3–4 untuk ma
 | R23 statistik | Terbuka, angka kecil, 4 kartu kampus | Dilipat | Terbuka, 5 angka besar, kampus dalam tab, "Lihat statistik lengkap" |
 | R23 header/footer tidak penuh | Selebar layar | Header berbingkai, footer berbingkai | Selebar layar |
 | R15 lokasi menumpuk | HP: geser samping | HP: 9 kartu bertumpuk (4.362px) | Kartu ringkas, HP: geser samping (707px) |
+| R02 lanjutan: tombol ID \| EN | Google Translate, sebagian teks tetap Indonesia | Tombol EN hanya memunculkan pesan "belum tersedia" | Semua label antarmuka berganti (`src/i18n.js`), pilihan disimpan di `localStorage` (`ol-lang`) |
 | R07 menu hamburger | Dropdown ke bawah | Dropdown ke bawah | Panel samping kanan, tutup dengan ×, latar, atau Esc |
 
 ## Skenario uji SUS 2 (Tahap 12.4)
@@ -86,6 +87,7 @@ src/search.mjs         mesin pencari (tanpa DOM, dites dengan node --test)
 src/catalog-ui.mjs     UI di browser: autocomplete, hasil, filter, detail, pembaca
 src/pages/             isi halaman versi baru
 src/layout.mjs         header, panel menu HP, footer
+src/i18n.js            ganti bahasa ID/EN untuk label antarmuka (test/i18n.test.mjs)
 src/style.css          gaya clone + bagian "REDESIGN (v2)" + "PROTOTYPE 2"
 test/search.test.mjs   skenario uji dari wawancara
 tools/sus-score.mjs    hitung skor SUS dari CSV (test/sus.test.mjs)

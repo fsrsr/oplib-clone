@@ -6,7 +6,7 @@
   "scripts": {
     "build": "node build.mjs",
     "preview": "node serve.mjs",
-    "test": "node --test test/search.test.mjs test/sus.test.mjs",
+    "test": "node --test test/search.test.mjs test/sus.test.mjs test/i18n.test.mjs",
     "sus": "node tools/sus-score.mjs"
   },
   "dependencies": {

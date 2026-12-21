@@ -25,6 +25,7 @@ for (const w of [400, 500]) {
 
 writeFileSync(join(out, 'assets', 'style.css'), readFileSync(join(root, 'src', 'style.css')));
 writeFileSync(join(out, 'assets', 'main.js'), readFileSync(join(root, 'src', 'main.js')));
+writeFileSync(join(out, 'assets', 'i18n.js'), readFileSync(join(root, 'src', 'i18n.js')));
 for (const f of ['search.mjs', 'catalog-ui.mjs']) writeFileSync(join(out, 'assets', f), readFileSync(join(root, 'src', f)));
 writeFileSync(join(out, 'assets', 'catalog.json'), JSON.stringify(CATALOG_ITEMS));
 

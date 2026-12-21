@@ -75,7 +75,7 @@ function eresources() {
 // Shown open with large numbers; per-campus detail in tabs instead of four stacked cards.
 function stats() {
   const tot = ANALYTICS.total.map(([ic, n, l]) => `<div class="st-card"><span class="st-ic">${icon(ic, 20)}</span><b>${n}</b><small>${l}</small></div>`).join('');
-  const labels = ['Kunjungan', 'Pinjam', 'Kembali', 'Ruangan'];
+  const labels = ['Kunjungan', 'Pinjam', 'Dikembalikan', 'Ruangan'];
   const tabs = ANALYTICS.campus.map(([n], i) => `<button type="button" role="tab" class="st-tab${i ? '' : ' on'}" aria-selected="${!i}" data-st="${i}">${n}</button>`).join('');
   const panes = ANALYTICS.campus.map(([n, v], i) => `<div class="st-pane" role="tabpanel" data-stp="${i}"${i ? ' hidden' : ''}>${v.map((x, j) => `<div><b${x === 'N/A' ? ' class="na"' : ''}>${x === 'N/A' ? '–' : x}</b><small>${labels[j]}</small></div>`).join('')}</div>`).join('');
   return `<section class="wrap h2-sec p2-card" aria-labelledby="t-stat">
